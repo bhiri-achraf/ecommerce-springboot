@@ -1,15 +1,20 @@
 package com.shop.ecommerce.product;
 
+import com.shop.ecommerce.tag.TagResponse;
 import com.shop.ecommerce.unit.Unit;
+
+import java.util.Comparator;
+import java.util.List;
 
 public record ProductResponse(
         Integer id, Integer categoryId, String label, String slug, String summary, String description,
-        String brand, ProductStatus status, Integer unitId, Integer saleUnitId, int minOrderQty
+        String brand, ProductStatus status, Integer unitId, Integer saleUnitId, int minOrderQty, List<TagResponse> tags
 ) {
     public static ProductResponse from(Product p) {
         return new ProductResponse(
                 p.getId(), p.getCategory().getId(), p.getLabel(), p.getSlug(), p.getSummary(), p.getDescription(),
-                p.getBrand(), p.getStatus(), idOf(p.getUnit()), idOf(p.getSaleUnit()), p.getMinOrderQty()
+                p.getBrand(), p.getStatus(), idOf(p.getUnit()), idOf(p.getSaleUnit()), p.getMinOrderQty(),
+                p.getTags().stream().map(TagResponse::from).sorted(Comparator.comparing(TagResponse::label)).toList()
         );
     }
 

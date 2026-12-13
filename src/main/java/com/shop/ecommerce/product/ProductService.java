@@ -5,6 +5,8 @@ import com.shop.ecommerce.category.CategoryRepository;
 import com.shop.ecommerce.common.ConflictException;
 import com.shop.ecommerce.common.NotFoundException;
 import com.shop.ecommerce.common.PageResponse;
+import com.shop.ecommerce.tag.Tag;
+import com.shop.ecommerce.tag.TagRepository;
 import com.shop.ecommerce.unit.Unit;
 import com.shop.ecommerce.unit.UnitRepository;
 import org.springframework.data.domain.PageRequest;
@@ -13,7 +15,9 @@ import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 
 @Service
 @Transactional(readOnly = true)
@@ -22,13 +26,16 @@ public class ProductService {
     private final ProductRepository productRepository;
     private final CategoryRepository categoryRepository;
     private final UnitRepository unitRepository;
+    private final TagRepository tagRepository;
 
     public ProductService(ProductRepository productRepository,
                           CategoryRepository categoryRepository,
-                          UnitRepository unitRepository) {
+                          UnitRepository unitRepository,
+                          TagRepository tagRepository) {
         this.productRepository = productRepository;
         this.categoryRepository = categoryRepository;
         this.unitRepository = unitRepository;
+        this.tagRepository = tagRepository;
     }
 
     public List<ProductResponse> findAll() {
@@ -82,6 +89,7 @@ public class ProductService {
         product.setCategory(getCategoryOrThrow(request.categoryId()));
         product.setUnit(getUnitOrNull(request.unitId()));
         product.setSaleUnit(getUnitOrNull(request.saleUnitId()));
+        product.setTags(getTagsOrThrow(request.tagIds()));
         product.setLabel(request.label());
         product.setSlug(request.slug());
         product.setSummary(request.summary());
@@ -109,5 +117,15 @@ public class ProductService {
         if (unitId == null) return null;
         return unitRepository.findById(unitId)
                 .orElseThrow(() -> new NotFoundException("Unit not found: " + unitId));
+    }
+
+    // no ids sent: no tags. One wrong id: 404
+    private Set<Tag> getTagsOrThrow(Set<Integer> tagIds) {
+        if (tagIds == null) return new HashSet<>();
+        Set<Tag> tags = new HashSet<>(tagRepository.findAllById(tagIds));
+        if (tags.size() != tagIds.size()) {
+            throw new NotFoundException("One or more tags not found: " + tagIds);
+        }
+        return tags;
     }
 }

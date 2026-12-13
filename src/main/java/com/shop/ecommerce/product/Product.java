@@ -2,8 +2,12 @@ package com.shop.ecommerce.product;
 
 import com.shop.ecommerce.category.Category;
 import com.shop.ecommerce.common.BaseEntity;
+import com.shop.ecommerce.tag.Tag;
 import com.shop.ecommerce.unit.Unit;
 import jakarta.persistence.*;
+
+import java.util.HashSet;
+import java.util.Set;
 
 @Entity
 @Table(name = "product")
@@ -39,6 +43,15 @@ public class Product extends BaseEntity {
 
     @Column(nullable = false)
     private int minOrderQty = 1;
+
+    @ManyToMany
+    @JoinTable(name = "product_tag",
+            joinColumns = @JoinColumn(name = "product_id"),
+            inverseJoinColumns = @JoinColumn(name = "tag_id"))
+    private Set<Tag> tags = new HashSet<>();
+
+    public Set<Tag> getTags() { return tags; }
+    public void setTags(Set<Tag> tags) { this.tags = tags; }
 
     public Category getCategory() { return category; }
     public void setCategory(Category category) { this.category = category; }

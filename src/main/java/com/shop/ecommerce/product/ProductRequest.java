@@ -2,6 +2,8 @@ package com.shop.ecommerce.product;
 
 import jakarta.validation.constraints.*;
 
+import java.util.Set;
+
 public record ProductRequest(
 
         @NotNull Integer categoryId,
@@ -15,6 +17,7 @@ public record ProductRequest(
         ProductStatus status,
         Integer unitId,
         Integer saleUnitId,
-        @Min(1) Integer minOrderQty
+        @Min(1) Integer minOrderQty,
+        Set<@NotNull Integer> tagIds
 ) {
 }
