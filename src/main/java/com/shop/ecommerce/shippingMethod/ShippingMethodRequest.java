@@ -7,7 +7,7 @@ import jakarta.validation.constraints.Size;
 
 public record ShippingMethodRequest(
        @NotBlank @Size(max = 255) String label,
-       @NotNull @PositiveOrZero long price,
+       @NotNull @PositiveOrZero Long price,
        @PositiveOrZero Long freeAbove,
         Boolean active
 ) {

@@ -15,21 +15,21 @@ public class ShippingMethodController {
     public ShippingMethodController(ShippingMethodService shippingMethodService) {
         this.shippingMethodService = shippingMethodService;
     }
-    @GetMapping("/shipping-method")
+    @GetMapping("/shipping-methods")
     public List<ShippingMethodResponse> findVisible(){return shippingMethodService.findVisible();}
 
-    @GetMapping("/admin/shipping-method")
+    @GetMapping("/admin/shipping-methods")
     public List<ShippingMethodResponse> findAll(){return shippingMethodService.findAll();}
 
-    @GetMapping("/admin/shipping-method/{id}")
+    @GetMapping("/admin/shipping-methods/{id}")
     public ShippingMethodResponse findById(@PathVariable Integer id){return shippingMethodService.findById(id);}
 
-    @PostMapping("/admin/shipping-method")
+    @PostMapping("/admin/shipping-methods")
     @ResponseStatus(HttpStatus.CREATED)
     public ShippingMethodResponse create(@Valid @RequestBody ShippingMethodRequest shippingMethodRequest){
         return shippingMethodService.create(shippingMethodRequest);
     }
-    @PutMapping("/admin/shipping-method/{id}")
+    @PutMapping("/admin/shipping-methods/{id}")
     public ShippingMethodResponse update(@PathVariable Integer id, @Valid @RequestBody ShippingMethodRequest shippingMethodRequest){
         return shippingMethodService.update(id, shippingMethodRequest);
     }
