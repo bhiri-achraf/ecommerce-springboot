@@ -1,0 +1,96 @@
+package com.shop.ecommerce.product;
+
+import com.shop.ecommerce.category.Category;
+import com.shop.ecommerce.category.CategoryRepository;
+import com.shop.ecommerce.common.ConflictException;
+import com.shop.ecommerce.common.NotFoundException;
+import com.shop.ecommerce.unit.Unit;
+import com.shop.ecommerce.unit.UnitRepository;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import java.util.List;
+
+@Service
+@Transactional(readOnly = true)
+public class ProductService {
+
+    private final ProductRepository productRepository;
+    private final CategoryRepository categoryRepository;
+    private final UnitRepository unitRepository;
+
+    public ProductService(ProductRepository productRepository,
+                          CategoryRepository categoryRepository,
+                          UnitRepository unitRepository) {
+        this.productRepository = productRepository;
+        this.categoryRepository = categoryRepository;
+        this.unitRepository = unitRepository;
+    }
+
+    public List<ProductResponse> findAll() {
+        return productRepository.findAllByOrderByLabelAsc().stream().map(ProductResponse::from).toList();
+    }
+
+    public ProductResponse findById(Integer id) {
+        return ProductResponse.from(getOrThrow(id));
+    }
+
+    @Transactional
+    public ProductResponse create(ProductRequest request) {
+        if (productRepository.existsBySlug(request.slug())) {
+            throw new ConflictException("Slug already used: " + request.slug());
+        }
+        Product product = new Product();
+        apply(product, request);
+        return ProductResponse.from(productRepository.save(product));
+    }
+
+    @Transactional
+    public ProductResponse update(Integer id, ProductRequest request) {
+        Product product = getOrThrow(id);
+        if (productRepository.existsBySlugAndIdNot(request.slug(), id)) {
+            throw new ConflictException("Slug already used: " + request.slug());
+        }
+        apply(product, request);
+        return ProductResponse.from(product);
+    }
+
+    // never deleted from the table: only hidden
+    @Transactional
+    public void archive(Integer id) {
+        getOrThrow(id).setStatus(ProductStatus.ARCHIVED);
+    }
+
+    private void apply(Product product, ProductRequest request) {
+        product.setCategory(getCategoryOrThrow(request.categoryId()));
+        product.setUnit(getUnitOrNull(request.unitId()));
+        product.setSaleUnit(getUnitOrNull(request.saleUnitId()));
+        product.setLabel(request.label());
+        product.setSlug(request.slug());
+        product.setSummary(request.summary());
+        product.setDescription(request.description());
+        product.setBrand(request.brand());
+        product.setMinOrderQty(request.minOrderQty() == null ? 1 : request.minOrderQty());
+        // no status sent: keep the current one (DRAFT for a new product)
+        if (request.status() != null) {
+            product.setStatus(request.status());
+        }
+    }
+
+    private Product getOrThrow(Integer id) {
+        return productRepository.findById(id)
+                .orElseThrow(() -> new NotFoundException("Product not found: " + id));
+    }
+
+    private Category getCategoryOrThrow(Integer categoryId) {
+        return categoryRepository.findById(categoryId)
+                .orElseThrow(() -> new NotFoundException("Category not found: " + categoryId));
+    }
+
+    // no id sent: no unit. Wrong id sent: 404
+    private Unit getUnitOrNull(Integer unitId) {
+        if (unitId == null) return null;
+        return unitRepository.findById(unitId)
+                .orElseThrow(() -> new NotFoundException("Unit not found: " + unitId));
+    }
+}

@@ -1,0 +1,20 @@
+package com.shop.ecommerce.product;
+
+import jakarta.validation.constraints.*;
+
+public record ProductRequest(
+
+        @NotNull Integer categoryId,
+        @NotBlank @Size(max=255) String label,
+        @NotBlank @Size(max = 255)
+        @Pattern(regexp = "^[a-z0-9]+(-[a-z0-9]+)*$", message = "must look like running-shoes")
+        String slug,
+        @Size(max = 255) String summary,
+        String description,
+        @Size(max = 255) String brand,
+        ProductStatus status,
+        Integer unitId,
+        Integer saleUnitId,
+        @Min(1) Integer minOrderQty
+) {
+}
