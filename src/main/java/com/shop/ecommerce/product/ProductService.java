@@ -4,8 +4,12 @@ import com.shop.ecommerce.category.Category;
 import com.shop.ecommerce.category.CategoryRepository;
 import com.shop.ecommerce.common.ConflictException;
 import com.shop.ecommerce.common.NotFoundException;
+import com.shop.ecommerce.common.PageResponse;
 import com.shop.ecommerce.unit.Unit;
 import com.shop.ecommerce.unit.UnitRepository;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -33,6 +37,19 @@ public class ProductService {
 
     public ProductResponse findById(Integer id) {
         return ProductResponse.from(getOrThrow(id));
+    }
+
+    public PageResponse<ProductResponse> findPublic(Integer categoryId, String search, int page, int size) {
+        Pageable pageable = PageRequest.of(Math.max(page, 0), Math.clamp(size, 1, 50), Sort.by("label", "id"));
+        return PageResponse.from(
+                productRepository.search(ProductStatus.ACTIVE, categoryId, search, pageable).map(ProductResponse::from)
+        );
+    }
+
+    public ProductResponse findPublicBySlug(String slug) {
+        return productRepository.findBySlugAndStatus(slug, ProductStatus.ACTIVE)
+                .map(ProductResponse::from)
+                .orElseThrow(() -> new NotFoundException("Product not found: " + slug));
     }
 
     @Transactional
