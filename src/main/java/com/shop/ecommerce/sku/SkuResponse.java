@@ -26,7 +26,7 @@ public record SkuResponse(
     }
 
     // what the customer pays: remove the discount, add the TVA, round to 1 millime
-    static long priceTtc(Sku s) {
+    public static long priceTtc(Sku s) {
         BigDecimal discount = s.getDiscountRate() == null ? BigDecimal.ZERO : s.getDiscountRate();
         return BigDecimal.valueOf(s.getPriceHt())
                 .multiply(HUNDRED.subtract(discount)).divide(HUNDRED)
