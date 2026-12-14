@@ -4,14 +4,17 @@ import com.shop.ecommerce.attributeValue.AttributeValue;
 import com.shop.ecommerce.common.BaseEntity;
 import com.shop.ecommerce.product.Product;
 import jakarta.persistence.*;
+import org.hibernate.annotations.DynamicUpdate;
 
 import java.math.BigDecimal;
 import java.util.HashSet;
 import java.util.Set;
 
 // preorder_start, preorder_end and weight_grams exist in the table but are not used yet
+// DynamicUpdate: only save the columns that changed, so editing a SKU never overwrites the stock
 @Entity
 @Table(name = "sku")
+@DynamicUpdate
 public class Sku extends BaseEntity {
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)

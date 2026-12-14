@@ -100,7 +100,6 @@ public class SkuService {
         sku.setAllowOrder(request.allowOrder() == null || request.allowOrder());
         sku.setValues(values);
         // not sent: keep the current value
-        if (request.stockQuantity() != null) sku.setStockQuantity(request.stockQuantity());
         if (request.active() != null) sku.setActive(request.active());
         sku.setAvailability(availabilityOf(request.availability(), sku.getStockQuantity()));
     }

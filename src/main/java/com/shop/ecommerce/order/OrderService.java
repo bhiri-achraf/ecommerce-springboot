@@ -8,12 +8,17 @@ import com.shop.ecommerce.cart.CartItemRepository;
 import com.shop.ecommerce.cart.CartRepository;
 import com.shop.ecommerce.common.ConflictException;
 import com.shop.ecommerce.common.NotFoundException;
+import com.shop.ecommerce.coupon.Coupon;
+import com.shop.ecommerce.coupon.CouponService;
+import com.shop.ecommerce.orderStatusEvent.OrderStatusEvent;
+import com.shop.ecommerce.orderStatusEvent.OrderStatusEventRepository;
+import com.shop.ecommerce.payment.PaymentService;
 import com.shop.ecommerce.product.ProductStatus;
 import com.shop.ecommerce.shippingMethod.ShippingMethod;
 import com.shop.ecommerce.shippingMethod.ShippingMethodRespository;
 import com.shop.ecommerce.sku.Sku;
-import com.shop.ecommerce.sku.SkuRepository;
 import com.shop.ecommerce.sku.SkuResponse;
+import com.shop.ecommerce.stockMovement.StockMovementService;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -34,7 +39,10 @@ public class OrderService {
     private final CartItemRepository cartItemRepository;
     private final AddressRepository addressRepository;
     private final ShippingMethodRespository shippingMethodRepository;
-    private final SkuRepository skuRepository;
+    private final StockMovementService stockMovementService;
+    private final CouponService couponService;
+    private final PaymentService paymentService;
+    private final OrderStatusEventRepository orderStatusEventRepository;
 
     public OrderService(OrderRepository orderRepository,
                         OrderItemRepository orderItemRepository,
@@ -42,14 +50,20 @@ public class OrderService {
                         CartItemRepository cartItemRepository,
                         AddressRepository addressRepository,
                         ShippingMethodRespository shippingMethodRepository,
-                        SkuRepository skuRepository) {
+                        StockMovementService stockMovementService,
+                        CouponService couponService,
+                        PaymentService paymentService,
+                        OrderStatusEventRepository orderStatusEventRepository) {
         this.orderRepository = orderRepository;
         this.orderItemRepository = orderItemRepository;
         this.cartRepository = cartRepository;
         this.cartItemRepository = cartItemRepository;
         this.addressRepository = addressRepository;
         this.shippingMethodRepository = shippingMethodRepository;
-        this.skuRepository = skuRepository;
+        this.stockMovementService = stockMovementService;
+        this.couponService = couponService;
+        this.paymentService = paymentService;
+        this.orderStatusEventRepository = orderStatusEventRepository;
     }
 
     // page: my orders
@@ -85,7 +99,7 @@ public class OrderService {
         order.setCustomerEmail(cart.getUser().getEmail());
         copyAddress(order, address);
 
-        // 3. each cart item: take the stock, copy it, add up the money
+        // 3. each cart item: copy it into the order, and add up the money
         long subtotalHt = 0;
         long discountTotal = 0;
         long itemsTtc = 0;
@@ -93,7 +107,7 @@ public class OrderService {
         for (CartItem cartItem : cartItems) {
             Sku sku = cartItem.getSku();
             int quantity = cartItem.getQuantity();
-            takeStock(sku, quantity);
+            checkAvailable(sku);
 
             OrderItem orderItem = toOrderItem(order, sku, quantity);
             orderItems.add(orderItem);
@@ -103,7 +117,17 @@ public class OrderService {
             itemsTtc += orderItem.getLineTotalTtc();
         }
 
-        // 4. the totals
+        // 4. the coupon, if there is one: it lowers the price without tax and the TVA in the same proportion
+        Coupon coupon = null;
+        if (request.couponCode() != null && !request.couponCode().isBlank()) {
+            coupon = couponService.getUsable(request.couponCode(), userId, itemsTtc);
+            long saved = couponService.discount(coupon, itemsTtc);
+            discountTotal += withoutTva(saved, subtotalHt - discountTotal, itemsTtc);
+            itemsTtc -= saved;
+            order.setCouponCode(coupon.getCode());
+        }
+
+        // 5. the totals
         long shippingPrice = shippingPrice(shippingMethod, itemsTtc);
         order.setSubtotalHt(subtotalHt);
         order.setDiscountTotal(discountTotal);
@@ -112,9 +136,22 @@ public class OrderService {
         order.setShippingPrice(shippingPrice);
         order.setGrandTotal(itemsTtc + shippingPrice);
 
-        // 5. save the order, then empty the cart
+        // 6. save the order, its items and the first line of its history
         orderRepository.save(order);
         orderItemRepository.saveAll(orderItems);
+        OrderStatusEvent event = new OrderStatusEvent();
+        event.setOrder(order);
+        event.setStatus(order.getStatus());
+        orderStatusEventRepository.save(event);
+
+        // 7. the coupon is used, the payment starts, the stock goes down, the cart is empty
+        if (coupon != null) {
+            couponService.redeem(coupon, order, order.getUser());
+        }
+        paymentService.start(order, request.paymentProvider());
+        for (OrderItem item : orderItems) {
+            stockMovementService.sell(item.getSku(), item.getQuantity(), order);
+        }
         cartItemRepository.deleteAll(cartItems);
         return OrderResponse.from(order, orderItems);
     }
@@ -125,13 +162,21 @@ public class OrderService {
         return OrderResponse.from(order, orderItemRepository.findByOrderIdOrderByIdAsc(order.getId()));
     }
 
-    private void takeStock(Sku sku, int quantity) {
+    private void checkAvailable(Sku sku) {
         if (!sku.isActive() || !sku.isAllowOrder() || sku.getProduct().getStatus() != ProductStatus.ACTIVE) {
             throw new ConflictException("This item is not available: " + sku.getCode());
         }
-        if (skuRepository.takeStock(sku.getId(), quantity) == 0) {
-            throw new ConflictException("Not enough stock for " + sku.getCode());
+    }
+
+    // the part of a TTC amount that is not TVA: 11900 TTC = 10000 HT + 1900 TVA
+    private long withoutTva(long amountTtc, long itemsHt, long itemsTtc) {
+        if (itemsTtc == 0) {
+            return 0;
         }
+        return BigDecimal.valueOf(amountTtc)
+                .multiply(BigDecimal.valueOf(itemsHt))
+                .divide(BigDecimal.valueOf(itemsTtc), 0, RoundingMode.HALF_UP)
+                .longValueExact();
     }
 
     private OrderItem toOrderItem(Order order, Sku sku, int quantity) {
