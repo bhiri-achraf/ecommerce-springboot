@@ -55,6 +55,9 @@ public class UserService  {
         if(userRepository.existsByEmailAndIdNot(userRequest.email(),id)){
             throw new ConflictException("Email already exists");
         }
+        if (!user.getEmail().equals(userRequest.email())) {
+            user.setEmailVerifiedAt(null);
+        }
         apply(user,userRequest);
         return UserResponse.from(user);
     }
