@@ -24,6 +24,14 @@ public class CartController {
     public CartItemResponse createCartItem(@PathVariable Integer userId,@Valid @RequestBody CartItemRequest cartItemRequest) {
         return cartService.add(userId,cartItemRequest);
     }
+
+    @PutMapping("/{skuId}")
+    public CartItemResponse changeQuantity(@PathVariable Integer userId,
+                                           @PathVariable Integer skuId,
+                                           @Valid @RequestBody CartQuantityRequest request) {
+        return cartService.changeQuantity(userId, skuId, request.quantity());
+    }
+
     @DeleteMapping("/{skuId}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     public void deleteCartItem(@PathVariable Integer userId,@PathVariable Integer skuId) {

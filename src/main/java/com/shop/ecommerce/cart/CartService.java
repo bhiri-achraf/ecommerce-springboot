@@ -55,6 +55,13 @@ public List<CartItemResponse> findItems(Integer userId) {
 public void remove(Integer userId,Integer skuId){
     cartItemRepository.delete(getItemOrThrow(userId,skuId));
 }
+    @Transactional
+    public CartItemResponse changeQuantity(Integer userId, Integer skuId, int quantity) {
+        CartItem cartItem = getItemOrThrow(userId, skuId);
+        checkStock(cartItem.getSku(), quantity);
+        cartItem.setQuantity(quantity);
+        return CartItemResponse.from(cartItem);
+    }
 
 // Helpers
     private Cart getOrCreateCart(Integer userId) {
