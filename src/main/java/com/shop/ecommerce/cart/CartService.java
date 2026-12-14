@@ -2,6 +2,7 @@ package com.shop.ecommerce.cart;
 
 import com.shop.ecommerce.common.ConflictException;
 import com.shop.ecommerce.common.NotFoundException;
+import com.shop.ecommerce.product.ProductStatus;
 import com.shop.ecommerce.sku.Sku;
 import com.shop.ecommerce.sku.SkuRepository;
 import com.shop.ecommerce.user.User;
@@ -86,10 +87,13 @@ public void remove(Integer userId,Integer skuId){
                 .flatMap(cart -> cartItemRepository.findByCartIdAndSkuId(cart.getId(), skuId))
                 .orElseThrow(() -> new NotFoundException("This SKU is not in the cart: " + skuId));
     }
-    private void checkStock(Sku sku,Integer newQuantity){
-    if(!sku.isActive() || newQuantity > sku.getStockQuantity()){
-        throw new ConflictException("Not enough stock");
-    }
+    private void checkStock(Sku sku, int newQuantity) {
+        if (!sku.isActive() || sku.getProduct().getStatus() != ProductStatus.ACTIVE) {
+            throw new ConflictException("This item is not available: " + sku.getCode());
+        }
+        if (newQuantity > sku.getStockQuantity()) {
+            throw new ConflictException("Not enough stock for " + sku.getCode());
+        }
     }
 
 
