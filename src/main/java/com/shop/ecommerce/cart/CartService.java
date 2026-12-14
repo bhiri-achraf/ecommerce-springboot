@@ -1,0 +1,89 @@
+package com.shop.ecommerce.cart;
+
+import com.shop.ecommerce.common.ConflictException;
+import com.shop.ecommerce.common.NotFoundException;
+import com.shop.ecommerce.sku.Sku;
+import com.shop.ecommerce.sku.SkuRepository;
+import com.shop.ecommerce.user.User;
+import com.shop.ecommerce.user.UserRepository;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import java.util.List;
+import java.util.Optional;
+
+@Service
+@Transactional(readOnly = true)
+public class CartService {
+private final CartRepository cartRepository;
+private final CartItemRepository cartItemRepository;
+private final UserRepository userRepository;
+private final SkuRepository skuRepository;
+public CartService(CartRepository cartRepository,CartItemRepository cartItemRepository,UserRepository userRepository,SkuRepository skuRepository) {
+    this.cartRepository = cartRepository;
+    this.cartItemRepository = cartItemRepository;
+    this.userRepository = userRepository;
+    this.skuRepository = skuRepository;
+}
+public List<CartItemResponse> findItems(Integer userId) {
+    Optional<Cart> cart = cartRepository.findByUserId(userId);
+    if(cart.isEmpty()){
+        return List.of();
+    }
+    return cartItemRepository.findByCartIdOrderByIdAsc(cart.get().getId()).stream().map(CartItemResponse::from).toList();
+}
+@Transactional
+    public CartItemResponse add(Integer userId, CartItemRequest cartItemRequest) {
+    Cart cart = getOrCreateCart(userId);
+    Sku sku = getSkuOrThrow(cartItemRequest.skuId());
+    Optional<CartItem> existing = cartItemRepository.findByCartIdAndSkuId(cart.getId(), sku.getId());
+    if(existing.isPresent()){
+        CartItem cartItem = existing.get();
+        Integer newQuantity = cartItem.getQuantity() + cartItemRequest.quantity();
+        checkStock(sku,newQuantity);
+        cartItem.setQuantity(newQuantity);
+        return CartItemResponse.from(cartItem);
+    }
+    checkStock(sku, cartItemRequest.quantity());
+    CartItem item = new CartItem();
+    item.setCart(cart);
+    item.setSku(sku);
+    item.setQuantity(cartItemRequest.quantity());
+    return CartItemResponse.from(cartItemRepository.save(item));
+}
+@Transactional
+public void remove(Integer userId,Integer skuId){
+    cartItemRepository.delete(getItemOrThrow(userId,skuId));
+}
+
+// Helpers
+    private Cart getOrCreateCart(Integer userId) {
+    Optional<Cart> existingCart = cartRepository.findByUserId(userId);
+    if(existingCart.isPresent()){
+        return existingCart.get();
+    }
+
+    Cart cart = new Cart();
+    cart.setUser(getUserOrThrow(userId));
+    return cartRepository.save(cart);
+    }
+
+    private User getUserOrThrow(Integer userId){
+    return userRepository.findById(userId).orElseThrow(()-> new NotFoundException("user not found"));
+    }
+    private Sku getSkuOrThrow(Integer skuId){
+    return skuRepository.findById(skuId).orElseThrow(()->new NotFoundException("Sku not found"));
+    }
+    private CartItem getItemOrThrow(Integer userId, Integer skuId) {
+        return cartRepository.findByUserId(userId)
+                .flatMap(cart -> cartItemRepository.findByCartIdAndSkuId(cart.getId(), skuId))
+                .orElseThrow(() -> new NotFoundException("This SKU is not in the cart: " + skuId));
+    }
+    private void checkStock(Sku sku,Integer newQuantity){
+    if(!sku.isActive() || newQuantity > sku.getStockQuantity()){
+        throw new ConflictException("Not enough stock");
+    }
+    }
+
+
+}

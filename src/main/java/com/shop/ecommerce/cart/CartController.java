@@ -1,0 +1,33 @@
+package com.shop.ecommerce.cart;
+
+import jakarta.validation.Valid;
+import org.springframework.http.HttpStatus;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/users/{userId}/cart/items")
+
+public class CartController {
+    private  final CartService cartService;
+    public CartController(CartService cartService) {
+        this.cartService = cartService;
+    }
+
+    @GetMapping
+    public List<CartItemResponse> getCartItems(@PathVariable Integer userId) {
+       return cartService.findItems(userId);
+    }
+    @PostMapping
+    @ResponseStatus(HttpStatus.CREATED)
+    public CartItemResponse createCartItem(@PathVariable Integer userId,@Valid @RequestBody CartItemRequest cartItemRequest) {
+        return cartService.add(userId,cartItemRequest);
+    }
+    @DeleteMapping("/{skuId}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void deleteCartItem(@PathVariable Integer userId,@PathVariable Integer skuId) {
+         cartService.remove(userId,skuId);
+    }
+
+}
