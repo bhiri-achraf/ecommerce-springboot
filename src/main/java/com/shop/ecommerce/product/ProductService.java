@@ -5,19 +5,29 @@ import com.shop.ecommerce.category.CategoryRepository;
 import com.shop.ecommerce.common.ConflictException;
 import com.shop.ecommerce.common.NotFoundException;
 import com.shop.ecommerce.common.PageResponse;
+import com.shop.ecommerce.common.Paging;
+import com.shop.ecommerce.media.Media;
+import com.shop.ecommerce.media.MediaKind;
+import com.shop.ecommerce.media.MediaRepository;
+import com.shop.ecommerce.sku.Sku;
+import com.shop.ecommerce.sku.SkuRepository;
 import com.shop.ecommerce.tag.Tag;
 import com.shop.ecommerce.tag.TagRepository;
 import com.shop.ecommerce.unit.Unit;
 import com.shop.ecommerce.unit.UnitRepository;
+import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
+import java.util.stream.Collectors;
 
 @Service
 @Transactional(readOnly = true)
@@ -27,19 +37,64 @@ public class ProductService {
     private final CategoryRepository categoryRepository;
     private final UnitRepository unitRepository;
     private final TagRepository tagRepository;
+    private final SkuRepository skuRepository;
+    private final MediaRepository mediaRepository;
+
+    // what the admin table can sort on: name sent by the front -> entity field
+    private static final Map<String, String> ADMIN_SORTS = Map.of(
+            "label", "label", "category", "category.label", "status", "status", "createdAt", "createdAt");
 
     public ProductService(ProductRepository productRepository,
                           CategoryRepository categoryRepository,
                           UnitRepository unitRepository,
-                          TagRepository tagRepository) {
+                          TagRepository tagRepository,
+                          SkuRepository skuRepository,
+                          MediaRepository mediaRepository) {
         this.productRepository = productRepository;
         this.categoryRepository = categoryRepository;
         this.unitRepository = unitRepository;
         this.tagRepository = tagRepository;
+        this.skuRepository = skuRepository;
+        this.mediaRepository = mediaRepository;
     }
 
     public List<ProductResponse> findAll() {
         return productRepository.findAllByOrderByLabelAsc().stream().map(ProductResponse::from).toList();
+    }
+
+    // ---- admin table ----
+
+    public PageResponse<ProductListItem> findAdmin(String search, ProductStatus status, Integer categoryId,
+                                                   StockLevel stock, int page, int size, String sort) {
+        Pageable pageable = Paging.of(page, size, sort, ADMIN_SORTS, Sort.by("label"));
+        Page<Product> products = productRepository.adminSearch(search.trim(), status, categoryId,
+                stock == null ? null : stock.min(), stock == null ? null : stock.max(), pageable);
+
+        // 2 queries for the whole page, not 2 per row
+        List<Integer> ids = products.map(Product::getId).getContent();
+        Map<Integer, List<Sku>> skus = new HashMap<>();
+        Map<Integer, String> covers = new HashMap<>();
+        if (!ids.isEmpty()) {
+            skus = skuRepository.findByProductIdInAndActiveTrueOrderByCodeAsc(ids).stream()
+                    .collect(Collectors.groupingBy(s -> s.getProduct().getId()));
+            for (Media m : mediaRepository.findByProductIdInAndKindOrderByPositionAscIdAsc(ids, MediaKind.IMAGE)) {
+                covers.putIfAbsent(m.getProduct().getId(), m.getUrl()); // the first one is the cover
+            }
+        }
+        Map<Integer, List<Sku>> skusById = skus;
+        return PageResponse.from(products.map(p ->
+                ProductListItem.from(p, skusById.getOrDefault(p.getId(), List.of()), covers.get(p.getId()))));
+    }
+
+    public ProductStats stats() {
+        long activeOutOfStock = productRepository.adminSearch("", ProductStatus.ACTIVE, null,
+                StockLevel.OUT_OF_STOCK.min(), StockLevel.OUT_OF_STOCK.max(), Pageable.ofSize(1)).getTotalElements();
+        return new ProductStats(
+                productRepository.count(),
+                productRepository.countByStatus(ProductStatus.ACTIVE),
+                productRepository.countByStatus(ProductStatus.DRAFT),
+                productRepository.countByStatus(ProductStatus.ARCHIVED),
+                activeOutOfStock);
     }
 
     public ProductResponse findById(Integer id) {

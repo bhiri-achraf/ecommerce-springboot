@@ -4,7 +4,7 @@ import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
-import java.util.List;
+import com.shop.ecommerce.common.PageResponse;
 
 @RestController
 @RequestMapping("/api/admin/coupons")
@@ -17,8 +17,17 @@ public class CouponController {
     }
 
     @GetMapping
-    public List<CouponResponse> findAll() {
-        return couponService.findAll();
+    public PageResponse<CouponResponse> findAll(@RequestParam(defaultValue = "") String search,
+                                                @RequestParam(required = false) CouponState state,
+                                                @RequestParam(defaultValue = "0") int page,
+                                                @RequestParam(defaultValue = "10") int size,
+                                                @RequestParam(required = false) String sort) {
+        return couponService.findAdmin(search, state, page, size, sort);
+    }
+
+    @GetMapping("/stats")
+    public CouponStats stats() {
+        return couponService.stats();
     }
 
     @GetMapping("/{id}")

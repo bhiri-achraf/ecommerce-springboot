@@ -4,6 +4,10 @@ import com.shop.ecommerce.common.ConflictException;
 import com.shop.ecommerce.common.NotFoundException;
 import com.shop.ecommerce.order.Order;
 import com.shop.ecommerce.user.User;
+import com.shop.ecommerce.common.PageResponse;
+import com.shop.ecommerce.common.Paging;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -11,6 +15,7 @@ import java.math.BigDecimal;
 import java.math.RoundingMode;
 import java.time.Instant;
 import java.util.List;
+import java.util.Map;
 import java.util.Locale;
 
 @Service
@@ -27,6 +32,28 @@ public class CouponService {
     }
 
     // ---- admin ----
+
+    private static final Map<String, String> ADMIN_SORTS = Map.of(
+            "code", "code", "createdAt", "createdAt", "startsAt", "startsAt", "endsAt", "endsAt");
+
+    public PageResponse<CouponResponse> findAdmin(String search, CouponState state, int page, int size, String sort) {
+        Pageable pageable = Paging.of(page, size, sort, ADMIN_SORTS, Sort.by(Sort.Direction.DESC, "createdAt"));
+        return PageResponse.from(couponRepository.adminSearch(search.trim(), state == null ? null : state.name(),
+                Instant.now(), pageable).map(CouponResponse::from));
+    }
+
+    public CouponStats stats() {
+        Instant now = Instant.now();
+        return new CouponStats(
+                couponRepository.count(),
+                countIn(CouponState.LIVE, now),
+                countIn(CouponState.SCHEDULED, now),
+                countIn(CouponState.EXPIRED, now) + countIn(CouponState.OFF, now));
+    }
+
+    private long countIn(CouponState state, Instant now) {
+        return couponRepository.adminSearch("", state.name(), now, Pageable.ofSize(1)).getTotalElements();
+    }
 
     public List<CouponResponse> findAll() {
         return couponRepository.findAllByOrderByIdDesc()

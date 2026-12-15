@@ -2,6 +2,7 @@ package com.shop.ecommerce.attribute;
 
 import com.shop.ecommerce.common.ConflictException;
 import com.shop.ecommerce.common.NotFoundException;
+import com.shop.ecommerce.sku.SkuRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -12,9 +13,11 @@ import java.util.List;
 public class AttributeService {
 
     private final AttributeRepository attributeRepository;
+    private final SkuRepository skuRepository;
 
-    public AttributeService(AttributeRepository attributeRepository) {
+    public AttributeService(AttributeRepository attributeRepository, SkuRepository skuRepository) {
         this.attributeRepository = attributeRepository;
+        this.skuRepository = skuRepository;
     }
 
     // entities from the database -> responses for the client
@@ -53,7 +56,12 @@ public class AttributeService {
 
     @Transactional
     public void delete(Integer id) {
-        attributeRepository.delete(getOrThrow(id));
+        Attribute attribute = getOrThrow(id);
+        // its values go with it (ON DELETE CASCADE), and would be removed from the SKUs
+        if (skuRepository.existsByValuesAttributeId(id)) {
+            throw new ConflictException("Attribute used by a product variant: " + attribute.getName());
+        }
+        attributeRepository.delete(attribute);
     }
 
     // copies the request into the entity, used by create and update

@@ -8,10 +8,15 @@ import com.shop.ecommerce.common.NotFoundException;
 import com.shop.ecommerce.product.Product;
 import com.shop.ecommerce.product.ProductRepository;
 import com.shop.ecommerce.product.ProductStatus;
+import com.shop.ecommerce.common.PageResponse;
+import com.shop.ecommerce.common.Paging;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;
+import java.util.Map;
 
 @Service
 @Transactional(readOnly = true)
@@ -32,7 +37,26 @@ public class MediaService {
         this.categoryRepository = categoryRepository;
     }
 
-    // admin: all the media, or only those of one product
+    private static final Map<String, String> ADMIN_SORTS = Map.of(
+            "position", "position", "createdAt", "createdAt", "kind", "kind");
+
+    // admin table
+    public PageResponse<MediaResponse> findAdmin(Integer productId, MediaKind kind, String search,
+                                                 int page, int size, String sort) {
+        Pageable pageable = Paging.of(page, size, sort, ADMIN_SORTS, Sort.by(Sort.Direction.DESC, "createdAt"));
+        return PageResponse.from(
+                mediaRepository.adminSearch(productId, kind, search.trim(), pageable).map(MediaResponse::from));
+    }
+
+    public MediaStats stats() {
+        return new MediaStats(
+                mediaRepository.count(),
+                mediaRepository.countByKind(MediaKind.IMAGE),
+                mediaRepository.countByKind(MediaKind.PDF),
+                mediaRepository.countByProductIsNotNullAndKind(MediaKind.IMAGE));
+    }
+
+    // all the media, or only those of one product
     public List<MediaResponse> findAll(Integer productId) {
         List<Media> media = productId == null
                 ? mediaRepository.findAllByOrderByPositionAscIdAsc()

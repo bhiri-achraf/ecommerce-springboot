@@ -4,7 +4,7 @@ import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
-import java.util.List;
+import com.shop.ecommerce.common.PageResponse;
 
 @RestController
 @RequestMapping("/api/admin/products")
@@ -16,9 +16,21 @@ public class ProductController {
         this.productService = productService;
     }
 
+    // /api/admin/products?search=shirt&status=ACTIVE&categoryId=2&stock=LOW_STOCK&page=0&size=10&sort=label,asc
     @GetMapping
-    public List<ProductResponse> findAll() {
-        return productService.findAll();
+    public PageResponse<ProductListItem> findAll(@RequestParam(defaultValue = "") String search,
+                                                 @RequestParam(required = false) ProductStatus status,
+                                                 @RequestParam(required = false) Integer categoryId,
+                                                 @RequestParam(required = false) StockLevel stock,
+                                                 @RequestParam(defaultValue = "0") int page,
+                                                 @RequestParam(defaultValue = "10") int size,
+                                                 @RequestParam(required = false) String sort) {
+        return productService.findAdmin(search, status, categoryId, stock, page, size, sort);
+    }
+
+    @GetMapping("/stats")
+    public ProductStats stats() {
+        return productService.stats();
     }
 
     @GetMapping("/{id}")

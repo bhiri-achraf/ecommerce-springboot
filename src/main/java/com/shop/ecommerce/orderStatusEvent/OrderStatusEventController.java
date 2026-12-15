@@ -1,5 +1,6 @@
 package com.shop.ecommerce.orderStatusEvent;
 
+import com.shop.ecommerce.auth.CurrentUserId;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
@@ -17,8 +18,8 @@ public class OrderStatusEventController {
     }
 
     // customer: follow my order
-    @GetMapping("/users/{userId}/orders/{orderId}/status")
-    public List<OrderStatusEventResponse> findMine(@PathVariable Integer userId, @PathVariable Integer orderId) {
+    @GetMapping("/me/orders/{orderId}/status")
+    public List<OrderStatusEventResponse> findMine(@CurrentUserId Integer userId, @PathVariable Integer orderId) {
         return orderStatusEventService.findByUserAndOrder(userId, orderId);
     }
 

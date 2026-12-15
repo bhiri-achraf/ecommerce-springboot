@@ -1,5 +1,6 @@
 package com.shop.ecommerce.cart;
 
+import com.shop.ecommerce.auth.CurrentUserId;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
@@ -7,7 +8,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
-@RequestMapping("/api/users/{userId}/cart/items")
+@RequestMapping("/api/me/{userId}/cart/items")
 
 public class CartController {
     private  final CartService cartService;
@@ -16,17 +17,17 @@ public class CartController {
     }
 
     @GetMapping
-    public List<CartItemResponse> getCartItems(@PathVariable Integer userId) {
+    public List<CartItemResponse> getCartItems(@CurrentUserId Integer userId) {
        return cartService.findItems(userId);
     }
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
-    public CartItemResponse createCartItem(@PathVariable Integer userId,@Valid @RequestBody CartItemRequest cartItemRequest) {
+    public CartItemResponse createCartItem(@CurrentUserId  Integer userId,@Valid @RequestBody CartItemRequest cartItemRequest) {
         return cartService.add(userId,cartItemRequest);
     }
 
     @PutMapping("/{skuId}")
-    public CartItemResponse changeQuantity(@PathVariable Integer userId,
+    public CartItemResponse changeQuantity(@CurrentUserId  Integer userId,
                                            @PathVariable Integer skuId,
                                            @Valid @RequestBody CartQuantityRequest request) {
         return cartService.changeQuantity(userId, skuId, request.quantity());
@@ -34,7 +35,7 @@ public class CartController {
 
     @DeleteMapping("/{skuId}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
-    public void deleteCartItem(@PathVariable Integer userId,@PathVariable Integer skuId) {
+    public void deleteCartItem(@CurrentUserId  Integer userId,@PathVariable Integer skuId) {
          cartService.remove(userId,skuId);
     }
 

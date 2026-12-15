@@ -6,6 +6,7 @@ import jakarta.validation.constraints.Email;
 import jdk.jfr.Timestamp;
 
 import java.time.Instant;
+import java.util.Locale;
 
 @Entity
 
@@ -21,7 +22,8 @@ public class User extends BaseEntity {
 
     @Column(nullable = false)
     private String username;
-
+    // never put this field in a response
+    private String passwordHash;
 
     private String phoneNumber;
 
@@ -45,7 +47,7 @@ public class User extends BaseEntity {
         return email;
     }
     public void setEmail(String email) {
-        this.email = email;
+        this.email = email.toLowerCase(Locale.ROOT);
     }
     public Instant getEmailVerifiedAt() {
         return emailVerifiedAt;
@@ -94,5 +96,12 @@ public class User extends BaseEntity {
     }
     public void setActive(boolean active) {
         this.active = active;
+    }
+
+    public String getPasswordHash() {
+        return passwordHash;
+    }
+    public void setPasswordHash(String passwordHash) {
+        this.passwordHash = passwordHash;
     }
 }

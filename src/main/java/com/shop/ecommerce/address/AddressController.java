@@ -1,6 +1,7 @@
 package com.shop.ecommerce.address;
 
 
+import com.shop.ecommerce.auth.CurrentUserId;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
@@ -15,30 +16,30 @@ public class AddressController {
         this.addressService = addressService;
     }
     @GetMapping
-    public List<AddressResponse> findAll(@PathVariable Integer userId) {
+    public List<AddressResponse> findAll(@PathVariable  Integer userId) {
         return addressService.findAll(userId);
     }
     @GetMapping("/{id}")
-    public AddressResponse findById(@PathVariable Integer userId, @PathVariable Integer id) {
+    public AddressResponse findById(@PathVariable   Integer userId, @PathVariable Integer id) {
         return addressService.findById(userId, id);
     }
 
 
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
-    public AddressResponse create(@PathVariable Integer userId, @Valid @RequestBody AddressRequest request) {
+    public AddressResponse create(@PathVariable   Integer userId, @Valid @RequestBody AddressRequest request) {
         return addressService.create(userId, request);
     }
 
     @PutMapping("/{id}")
-    public AddressResponse update(@PathVariable Integer userId, @PathVariable Integer id,
+    public AddressResponse update(@PathVariable   Integer userId, @PathVariable Integer id,
                                   @Valid @RequestBody AddressRequest request) {
         return addressService.update(userId, id, request);
     }
 
     @DeleteMapping("/{id}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
-    public void delete(@PathVariable Integer userId, @PathVariable Integer id) {
+    public void delete(@PathVariable   Integer userId, @PathVariable Integer id) {
         addressService.delete(userId, id);
     }
 

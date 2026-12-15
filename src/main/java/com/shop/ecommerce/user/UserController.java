@@ -4,6 +4,8 @@ import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
+import com.shop.ecommerce.common.PageResponse;
+
 import java.util.List;
 
 @RestController
@@ -17,9 +19,21 @@ public class UserController {
 
     // ---- lists ----
 
+    // /api/admin/users?search=ali&role=CLIENT&active=true&verified=false&page=0&size=10&sort=username,asc
     @GetMapping
-    public List<UserResponse> findAll(){
-        return userService.findAll();
+    public PageResponse<UserResponse> findAll(@RequestParam(defaultValue = "") String search,
+                                              @RequestParam(required = false) UserRole role,
+                                              @RequestParam(required = false) Boolean active,
+                                              @RequestParam(required = false) Boolean verified,
+                                              @RequestParam(defaultValue = "0") int page,
+                                              @RequestParam(defaultValue = "10") int size,
+                                              @RequestParam(required = false) String sort){
+        return userService.findAdmin(search, role, active, verified, page, size, sort);
+    }
+
+    @GetMapping("/stats")
+    public UserStats stats(){
+        return userService.stats();
     }
 
     // /find-by-role?role=ADMIN

@@ -1,10 +1,11 @@
 package com.shop.ecommerce.review;
 
+import com.shop.ecommerce.auth.CurrentUserId;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
-import java.util.List;
+import com.shop.ecommerce.common.PageResponse;
 
 @RestController
 @RequestMapping("/api")
@@ -25,34 +26,45 @@ public class ReviewController {
     }
 
     // customer
-    @GetMapping("/users/{userId}/products/{productId}/review")
-    public ReviewResponse findMine(@PathVariable Integer userId, @PathVariable Integer productId) {
+    @GetMapping("/me/products/{productId}/review")
+    public ReviewResponse findMine(@CurrentUserId Integer userId, @PathVariable Integer productId) {
         return reviewService.findMine(userId, productId);
     }
 
-    @PostMapping("/users/{userId}/products/{productId}/review")
+    @PostMapping("/me/products/{productId}/review")
     @ResponseStatus(HttpStatus.CREATED)
-    public ReviewResponse create(@PathVariable Integer userId, @PathVariable Integer productId,
+    public ReviewResponse create(@CurrentUserId  Integer userId, @PathVariable Integer productId,
                                  @Valid @RequestBody ReviewRequest request) {
         return reviewService.create(userId, productId, request);
     }
 
-    @PutMapping("/users/{userId}/products/{productId}/review")
-    public ReviewResponse update(@PathVariable Integer userId, @PathVariable Integer productId,
+    @PutMapping("/me/products/{productId}/review")
+    public ReviewResponse update(@CurrentUserId  Integer userId, @PathVariable Integer productId,
                                  @Valid @RequestBody ReviewRequest request) {
         return reviewService.update(userId, productId, request);
     }
 
-    @DeleteMapping("/users/{userId}/products/{productId}/review")
+    @DeleteMapping("/me/products/{productId}/review")
     @ResponseStatus(HttpStatus.NO_CONTENT)
-    public void deleteMine(@PathVariable Integer userId, @PathVariable Integer productId) {
+    public void deleteMine(@CurrentUserId  Integer userId, @PathVariable Integer productId) {
         reviewService.deleteMine(userId, productId);
     }
 
     // admin
+    // /admin/reviews?approved=false&rating=1&search=size&page=0&size=10&sort=createdAt,desc
     @GetMapping("/admin/reviews")
-    public List<ReviewResponse> findByApproved(@RequestParam(defaultValue = "false") boolean approved) {
-        return reviewService.findByApproved(approved);
+    public PageResponse<ReviewResponse> findAdmin(@RequestParam(defaultValue = "false") boolean approved,
+                                                  @RequestParam(required = false) Integer rating,
+                                                  @RequestParam(defaultValue = "") String search,
+                                                  @RequestParam(defaultValue = "0") int page,
+                                                  @RequestParam(defaultValue = "10") int size,
+                                                  @RequestParam(required = false) String sort) {
+        return reviewService.findAdmin(approved, rating, search, page, size, sort);
+    }
+
+    @GetMapping("/admin/reviews/stats")
+    public ReviewStats stats() {
+        return reviewService.stats();
     }
 
     @PutMapping("/admin/reviews/{id}/approve")

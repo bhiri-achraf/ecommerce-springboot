@@ -12,7 +12,8 @@ public record CouponResponse(
         Instant endsAt,
         Integer maxUses,
         int maxUsesPerUser,
-        boolean active
+        boolean active,
+        CouponState state
 ) {
     public static CouponResponse from(Coupon coupon) {
         return new CouponResponse(
@@ -25,7 +26,8 @@ public record CouponResponse(
                 coupon.getEndsAt(),
                 coupon.getMaxUses(),
                 coupon.getMaxUsesPerUser(),
-                coupon.isActive()
+                coupon.isActive(),
+                CouponState.of(coupon, Instant.now())
         );
     }
 }

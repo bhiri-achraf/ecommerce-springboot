@@ -1,5 +1,6 @@
 package com.shop.ecommerce.payment;
 
+import com.shop.ecommerce.auth.CurrentUserId;
 import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.*;
 
@@ -14,7 +15,7 @@ public class PaymentController {
     }
 
     @GetMapping("/users/{userId}/orders/{orderId}/payment")
-    public PaymentResponse findMine(@PathVariable Integer userId, @PathVariable Integer orderId) {
+    public PaymentResponse findMine(@CurrentUserId Integer userId, @PathVariable Integer orderId) {
         return paymentService.findByUserAndOrder(userId, orderId);
     }
 

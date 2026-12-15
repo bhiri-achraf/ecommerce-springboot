@@ -5,6 +5,7 @@ import java.time.Instant;
 public record ReviewResponse(
         Integer id,
         Integer productId,
+        String productLabel,
         String username,
         int rating,
         String title,
@@ -17,6 +18,7 @@ public record ReviewResponse(
         return new ReviewResponse(
                 review.getId(),
                 review.getProduct().getId(),
+                review.getProduct().getLabel(),
                 review.getUser().getUsername(),
                 review.getRating(),
                 review.getTitle(),

@@ -9,12 +9,16 @@ import com.shop.ecommerce.product.ProductRepository;
 import com.shop.ecommerce.product.ProductStatus;
 import com.shop.ecommerce.user.User;
 import com.shop.ecommerce.user.UserRepository;
+import com.shop.ecommerce.common.PageResponse;
+import com.shop.ecommerce.common.Paging;
 import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Sort;
 import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;
+import java.util.Map;
 
 @Service
 @Transactional(readOnly = true)
@@ -92,6 +96,24 @@ public class ReviewService {
     public List<ReviewResponse> findByApproved(boolean approved) {
         return reviewRepository.findByApprovedOrderByIdDesc(approved)
                 .stream().map(ReviewResponse::from).toList();
+    }
+
+    private static final Map<String, String> ADMIN_SORTS = Map.of(
+            "createdAt", "createdAt", "rating", "rating");
+
+    public PageResponse<ReviewResponse> findAdmin(boolean approved, Integer rating, String search,
+                                                  int page, int size, String sort) {
+        Pageable pageable = Paging.of(page, size, sort, ADMIN_SORTS, Sort.by(Sort.Direction.DESC, "createdAt"));
+        return PageResponse.from(
+                reviewRepository.adminSearch(approved, rating, search.trim(), pageable).map(ReviewResponse::from));
+    }
+
+    public ReviewStats stats() {
+        return new ReviewStats(
+                reviewRepository.countByApproved(false),
+                reviewRepository.countByApproved(true),
+                reviewRepository.averageApprovedRating(),
+                reviewRepository.countByOrderItemIsNotNull());
     }
 
     @Transactional

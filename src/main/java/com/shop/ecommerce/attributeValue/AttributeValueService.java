@@ -4,6 +4,7 @@ import com.shop.ecommerce.attribute.Attribute;
 import com.shop.ecommerce.attribute.AttributeRepository;
 import com.shop.ecommerce.common.ConflictException;
 import com.shop.ecommerce.common.NotFoundException;
+import com.shop.ecommerce.sku.SkuRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -15,10 +16,13 @@ public class AttributeValueService {
 
     private final AttributeValueRepository valueRepository;
     private final AttributeRepository attributeRepository;
+    private final SkuRepository skuRepository;
 
-    public AttributeValueService(AttributeValueRepository valueRepository, AttributeRepository attributeRepository) {
+    public AttributeValueService(AttributeValueRepository valueRepository, AttributeRepository attributeRepository,
+                                 SkuRepository skuRepository) {
         this.valueRepository = valueRepository;
         this.attributeRepository = attributeRepository;
+        this.skuRepository = skuRepository;
     }
 
     // check the attribute exists -> list its values
@@ -60,7 +64,12 @@ public class AttributeValueService {
 
     @Transactional
     public void delete(Integer attributeId, Integer id) {
-        valueRepository.delete(getOrThrow(attributeId, id));
+        AttributeValue value = getOrThrow(attributeId, id);
+        // the database would quietly remove it from the SKUs (ON DELETE CASCADE): "Red / 42" would become "42"
+        if (skuRepository.existsByValuesId(id)) {
+            throw new ConflictException("Value used by a product variant: " + value.getLabel());
+        }
+        valueRepository.delete(value);
     }
 
     // the attribute is not here: a value never changes parent

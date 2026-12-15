@@ -4,6 +4,8 @@ import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
+import com.shop.ecommerce.common.PageResponse;
+
 import java.util.List;
 
 @RestController
@@ -22,10 +24,20 @@ public class MediaController {
         return mediaService.findPublic(slug);
     }
 
-    // admin: /admin/media or /admin/media?productId=1
+    // admin: /admin/media?productId=1&kind=IMAGE&search=front&page=0&size=10&sort=createdAt,desc
     @GetMapping("/admin/media")
-    public List<MediaResponse> findAll(@RequestParam(required = false) Integer productId) {
-        return mediaService.findAll(productId);
+    public PageResponse<MediaResponse> findAll(@RequestParam(required = false) Integer productId,
+                                               @RequestParam(required = false) MediaKind kind,
+                                               @RequestParam(defaultValue = "") String search,
+                                               @RequestParam(defaultValue = "0") int page,
+                                               @RequestParam(defaultValue = "10") int size,
+                                               @RequestParam(required = false) String sort) {
+        return mediaService.findAdmin(productId, kind, search, page, size, sort);
+    }
+
+    @GetMapping("/admin/media/stats")
+    public MediaStats stats() {
+        return mediaService.stats();
     }
 
     @GetMapping("/admin/media/{id}")

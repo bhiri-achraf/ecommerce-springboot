@@ -2,11 +2,16 @@ package com.shop.ecommerce.user;
 
 import com.shop.ecommerce.common.ConflictException;
 import com.shop.ecommerce.common.NotFoundException;
+import com.shop.ecommerce.common.PageResponse;
+import com.shop.ecommerce.common.Paging;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.time.Instant;
 import java.util.List;
+import java.util.Map;
 
 @Service
 @Transactional(readOnly = true)
@@ -19,6 +24,27 @@ public class UserService  {
 
     public List<UserResponse> findAll(){
         return userRepository.findAllByOrderByUsernameAscIdAsc().stream().map(UserResponse::from).toList();
+    }
+
+    // ---- admin table ----
+
+    private static final Map<String, String> ADMIN_SORTS = Map.of(
+            "username", "username", "email", "email", "role", "userRole", "createdAt", "createdAt");
+
+    public PageResponse<UserResponse> findAdmin(String search, UserRole role, Boolean active, Boolean verified,
+                                                int page, int size, String sort) {
+        Pageable pageable = Paging.of(page, size, sort, ADMIN_SORTS, Sort.by("username"));
+        return PageResponse.from(
+                userRepository.adminSearch(search.trim(), role, active, verified, pageable).map(UserResponse::from));
+    }
+
+    public UserStats stats() {
+        return new UserStats(
+                userRepository.count(),
+                userRepository.countByUserRole(UserRole.CLIENT),
+                userRepository.countByUserRole(UserRole.ADMIN) + userRepository.countByUserRole(UserRole.SUPERADMIN),
+                userRepository.countByEmailVerifiedAtIsNull(),
+                userRepository.countByActiveFalse());
     }
 
     public List<UserResponse> findByEmail(String email){
