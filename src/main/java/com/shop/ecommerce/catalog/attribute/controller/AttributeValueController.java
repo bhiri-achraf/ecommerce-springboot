@@ -4,6 +4,7 @@ import com.shop.ecommerce.catalog.attribute.dto.AttributeValueRequest;
 import com.shop.ecommerce.catalog.attribute.dto.AttributeValueResponse;
 import com.shop.ecommerce.catalog.attribute.service.AttributeValueService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
@@ -11,13 +12,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/admin/attributes/{attributeId}/values")
+@RequiredArgsConstructor
 public class AttributeValueController {
 
     private final AttributeValueService valueService;
-
-    public AttributeValueController(AttributeValueService valueService) {
-        this.valueService = valueService;
-    }
 
     @GetMapping
     public List<AttributeValueResponse> findAll(@PathVariable Integer attributeId) {

@@ -5,17 +5,16 @@ import com.shop.ecommerce.sales.payment.dto.PaymentPaidRequest;
 import com.shop.ecommerce.sales.payment.dto.PaymentResponse;
 import com.shop.ecommerce.sales.payment.service.PaymentService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api")
+@RequiredArgsConstructor
 public class PaymentController {
 
     private final PaymentService paymentService;
 
-    public PaymentController(PaymentService paymentService) {
-        this.paymentService = paymentService;
-    }
 
     @GetMapping("/users/{userId}/orders/{orderId}/payment")
     public PaymentResponse findMine(@CurrentUserId Integer userId, @PathVariable Integer orderId) {

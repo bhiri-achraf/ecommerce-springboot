@@ -8,19 +8,18 @@ import com.shop.ecommerce.content.review.dto.ReviewResponse;
 import com.shop.ecommerce.content.review.dto.ReviewStats;
 import com.shop.ecommerce.content.review.service.ReviewService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
 
 @RestController
 @RequestMapping("/api")
+@RequiredArgsConstructor
 public class ReviewController {
 
     private final ReviewService reviewService;
 
-    public ReviewController(ReviewService reviewService) {
-        this.reviewService = reviewService;
-    }
 
     // everyone
     @GetMapping("/products/{slug}/reviews")

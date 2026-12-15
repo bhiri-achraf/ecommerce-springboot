@@ -4,6 +4,7 @@ import com.shop.ecommerce.catalog.product.dto.AttachmentRequest;
 import com.shop.ecommerce.catalog.product.dto.AttachmentResponse;
 import com.shop.ecommerce.catalog.product.service.AttachmentService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
@@ -11,13 +12,11 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/admin/products/{productId}/attachments")
+@RequiredArgsConstructor
 public class AttachmentController {
 
     private final AttachmentService attachmentService;
 
-    public AttachmentController(AttachmentService attachmentService) {
-        this.attachmentService = attachmentService;
-    }
 
     @GetMapping
     public List<AttachmentResponse> findAll(@PathVariable Integer productId) {

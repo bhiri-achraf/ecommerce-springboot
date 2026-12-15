@@ -11,6 +11,7 @@ import com.shop.ecommerce.customer.user.entity.User;
 import com.shop.ecommerce.customer.user.entity.UserRole;
 import com.shop.ecommerce.customer.user.entity.UserType;
 import com.shop.ecommerce.customer.user.repository.UserRepository;
+import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
@@ -22,12 +23,10 @@ import java.util.Map;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class UserService  {
 
     private final UserRepository userRepository;
-    public UserService(UserRepository userRepository) {
-        this.userRepository = userRepository;
-    }
 
     public List<UserResponse> findAll(){
         return userRepository.findAllByOrderByUsernameAscIdAsc().stream().map(UserResponse::from).toList();

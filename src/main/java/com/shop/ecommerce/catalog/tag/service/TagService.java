@@ -6,6 +6,7 @@ import com.shop.ecommerce.catalog.tag.entity.Tag;
 import com.shop.ecommerce.catalog.tag.repository.TagRepository;
 import com.shop.ecommerce.common.exception.ConflictException;
 import com.shop.ecommerce.common.exception.NotFoundException;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -13,12 +14,10 @@ import java.util.List;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class TagService {
     private final TagRepository tagRepository;
 
-    public TagService(TagRepository tagRepository) {
-        this.tagRepository = tagRepository;
-    }
     public List<TagResponse> findAll(){
         return tagRepository.findAllByOrderByLabelAsc().stream().map(TagResponse::from).toList();
     }

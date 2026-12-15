@@ -3,9 +3,15 @@ package com.shop.ecommerce.sales.order.entity;
 import com.shop.ecommerce.common.entity.BaseEntity;
 import com.shop.ecommerce.customer.user.entity.User;
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
 
 @Entity
 @Table(name = "order_status_event")
+@Getter
+@Setter
+@NoArgsConstructor
 public class OrderStatusEvent extends BaseEntity {
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
@@ -21,29 +27,6 @@ public class OrderStatusEvent extends BaseEntity {
     @JoinColumn(name = "actor_id")
     private User actor;
 
-    public Order getOrder() {
-        return order;
-    }
-    public void setOrder(Order order) {
-        this.order = order;
-    }
-    public OrderStatus getStatus() {
-        return status;
-    }
-    public void setStatus(OrderStatus orderStatus) {
-        this.status = orderStatus;
-    }
-    public String getNote() {
-        return note;
-    }
-    public void setNote(String note) {
-        this.note = note;
-    }
-    public User getActor() {
-        return actor;
-    }
-    public void setActor(User actor) {
-        this.actor = actor;
-    }
+
 
 }

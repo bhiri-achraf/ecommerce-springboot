@@ -6,6 +6,7 @@ import com.shop.ecommerce.catalog.unit.entity.Unit;
 import com.shop.ecommerce.catalog.unit.repository.UnitRepository;
 import com.shop.ecommerce.common.exception.ConflictException;
 import com.shop.ecommerce.common.exception.NotFoundException;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -13,12 +14,9 @@ import java.util.List;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class UnitService {
     private final UnitRepository unitRepository;
-
-    public UnitService(UnitRepository unitRepository) {
-        this.unitRepository = unitRepository;
-    }
 
     public List<UnitResponse> findAll() {
         return unitRepository.findAllByOrderByLabelAsc().stream().map(UnitResponse::from).toList();

@@ -2,11 +2,17 @@ package com.shop.ecommerce.sales.coupon.entity;
 
 import com.shop.ecommerce.common.entity.BaseEntity;
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
 
 import java.time.Instant;
 
 @Entity
 @Table(name = "coupon")
+@Getter
+@Setter
+@NoArgsConstructor
 public class Coupon extends BaseEntity {
 
     @Column(nullable = false, unique = true)
@@ -35,75 +41,5 @@ public class Coupon extends BaseEntity {
     @Column(nullable = false)
     private boolean active = true;
 
-    public String getCode() {
-        return code;
-    }
 
-    public void setCode(String code) {
-        this.code = code;
-    }
-
-    public CouponKind getKind() {
-        return kind;
-    }
-
-    public void setKind(CouponKind kind) {
-        this.kind = kind;
-    }
-
-    public long getValue() {
-        return value;
-    }
-
-    public void setValue(long value) {
-        this.value = value;
-    }
-
-    public Long getMinSubtotal() {
-        return minSubtotal;
-    }
-
-    public void setMinSubtotal(Long minSubtotal) {
-        this.minSubtotal = minSubtotal;
-    }
-
-    public Instant getStartsAt() {
-        return startsAt;
-    }
-
-    public void setStartsAt(Instant startsAt) {
-        this.startsAt = startsAt;
-    }
-
-    public Instant getEndsAt() {
-        return endsAt;
-    }
-
-    public void setEndsAt(Instant endsAt) {
-        this.endsAt = endsAt;
-    }
-
-    public Integer getMaxUses() {
-        return maxUses;
-    }
-
-    public void setMaxUses(Integer maxUses) {
-        this.maxUses = maxUses;
-    }
-
-    public int getMaxUsesPerUser() {
-        return maxUsesPerUser;
-    }
-
-    public void setMaxUsesPerUser(int maxUsesPerUser) {
-        this.maxUsesPerUser = maxUsesPerUser;
-    }
-
-    public boolean isActive() {
-        return active;
-    }
-
-    public void setActive(boolean active) {
-        this.active = active;
-    }
 }

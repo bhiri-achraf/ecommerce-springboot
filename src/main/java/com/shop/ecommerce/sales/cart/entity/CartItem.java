@@ -3,9 +3,15 @@ package com.shop.ecommerce.sales.cart.entity;
 import com.shop.ecommerce.catalog.sku.entity.Sku;
 import com.shop.ecommerce.common.entity.BaseEntity;
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
 
 @Entity
 @Table(name = "cart_item")
+@Getter
+@Setter
+@NoArgsConstructor
 public class CartItem extends BaseEntity
 {
     @ManyToOne(fetch = FetchType.LAZY,optional = false)
@@ -19,23 +25,5 @@ public class CartItem extends BaseEntity
     @Column(nullable = false)
     private int quantity;
 
-    public Cart getCart() {
-        return cart;
-    }
-    public void setCart(Cart cart) {
-        this.cart = cart;
-    }
-    public Sku getSku() {
-        return sku;
-    }
-    public void setSku(Sku sku) {
-        this.sku = sku;
-    }
-    public int getQuantity() {
-        return quantity;
-    }
-    public void setQuantity(int quantity) {
-        this.quantity = quantity;
-    }
 
 }

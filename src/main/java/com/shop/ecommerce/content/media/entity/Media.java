@@ -5,10 +5,16 @@ import com.shop.ecommerce.catalog.category.entity.Category;
 import com.shop.ecommerce.catalog.product.entity.Product;
 import com.shop.ecommerce.common.entity.BaseEntity;
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
 
 // belongs to exactly one of: product, attributeValue, category
 @Entity
 @Table(name = "media")
+@Getter
+@Setter
+@NoArgsConstructor
 public class Media extends BaseEntity {
 
     @Enumerated(EnumType.STRING)
@@ -35,18 +41,5 @@ public class Media extends BaseEntity {
     @JoinColumn(name = "category_id")
     private Category category;
 
-    public MediaKind getKind() { return kind; }
-    public void setKind(MediaKind kind) { this.kind = kind; }
-    public String getUrl() { return url; }
-    public void setUrl(String url) { this.url = url; }
-    public String getAlt() { return alt; }
-    public void setAlt(String alt) { this.alt = alt; }
-    public int getPosition() { return position; }
-    public void setPosition(int position) { this.position = position; }
-    public Product getProduct() { return product; }
-    public void setProduct(Product product) { this.product = product; }
-    public AttributeValue getAttributeValue() { return attributeValue; }
-    public void setAttributeValue(AttributeValue attributeValue) { this.attributeValue = attributeValue; }
-    public Category getCategory() { return category; }
-    public void setCategory(Category category) { this.category = category; }
+
 }

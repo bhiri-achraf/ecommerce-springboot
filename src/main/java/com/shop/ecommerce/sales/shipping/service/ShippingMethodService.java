@@ -5,6 +5,7 @@ import com.shop.ecommerce.sales.shipping.dto.ShippingMethodRequest;
 import com.shop.ecommerce.sales.shipping.dto.ShippingMethodResponse;
 import com.shop.ecommerce.sales.shipping.entity.ShippingMethod;
 import com.shop.ecommerce.sales.shipping.repository.ShippingMethodRepository;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -12,11 +13,10 @@ import java.util.List;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class ShippingMethodService {
     private final ShippingMethodRepository shippingMethodRespository;
-    public ShippingMethodService(ShippingMethodRepository shippingMethodRespository) {
-        this.shippingMethodRespository = shippingMethodRespository;
-    }
+
     public List<ShippingMethodResponse> findAll(){
         return shippingMethodRespository.findAllByOrderByPriceAscIdAsc().stream().map(ShippingMethodResponse::from).toList();
     }

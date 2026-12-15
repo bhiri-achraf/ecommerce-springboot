@@ -5,19 +5,18 @@ import com.shop.ecommerce.catalog.category.dto.CategoryResponse;
 import com.shop.ecommerce.catalog.category.dto.CategoryTreeResponse;
 import com.shop.ecommerce.catalog.category.service.CategoryService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
 @RequestMapping("/api")
+@RequiredArgsConstructor
 public class CategoryController {
 
     private final CategoryService service;
 
-    public CategoryController(CategoryService service) {
-        this.service = service;
-    }
 
     @GetMapping("/categories/tree")
     public List<CategoryTreeResponse> tree() { return service.tree(); }

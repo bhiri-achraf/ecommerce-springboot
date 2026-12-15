@@ -4,6 +4,9 @@ import com.shop.ecommerce.catalog.attribute.entity.AttributeValue;
 import com.shop.ecommerce.catalog.product.entity.Product;
 import com.shop.ecommerce.common.entity.BaseEntity;
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
 import org.hibernate.annotations.DynamicUpdate;
 
 import java.math.BigDecimal;
@@ -15,6 +18,9 @@ import java.util.Set;
 @Entity
 @Table(name = "sku")
 @DynamicUpdate
+@Getter
+@Setter
+@NoArgsConstructor
 public class Sku extends BaseEntity {
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
@@ -55,26 +61,5 @@ public class Sku extends BaseEntity {
             inverseJoinColumns = @JoinColumn(name = "attribute_value_id"))
     private Set<AttributeValue> values = new HashSet<>();
 
-    public Product getProduct() { return product; }
-    public void setProduct(Product product) { this.product = product; }
-    public String getCode() { return code; }
-    public void setCode(String code) { this.code = code; }
-    public String getBarcode() { return barcode; }
-    public void setBarcode(String barcode) { this.barcode = barcode; }
-    public long getPriceHt() { return priceHt; }
-    public void setPriceHt(long priceHt) { this.priceHt = priceHt; }
-    public BigDecimal getTvaRate() { return tvaRate; }
-    public void setTvaRate(BigDecimal tvaRate) { this.tvaRate = tvaRate; }
-    public BigDecimal getDiscountRate() { return discountRate; }
-    public void setDiscountRate(BigDecimal discountRate) { this.discountRate = discountRate; }
-    public int getStockQuantity() { return stockQuantity; }
-    public void setStockQuantity(int stockQuantity) { this.stockQuantity = stockQuantity; }
-    public SkuAvailability getAvailability() { return availability; }
-    public void setAvailability(SkuAvailability availability) { this.availability = availability; }
-    public boolean isAllowOrder() { return allowOrder; }
-    public void setAllowOrder(boolean allowOrder) { this.allowOrder = allowOrder; }
-    public boolean isActive() { return active; }
-    public void setActive(boolean active) { this.active = active; }
-    public Set<AttributeValue> getValues() { return values; }
-    public void setValues(Set<AttributeValue> values) { this.values = values; }
+
 }

@@ -13,6 +13,7 @@ import com.shop.ecommerce.sales.cart.entity.Cart;
 import com.shop.ecommerce.sales.cart.entity.CartItem;
 import com.shop.ecommerce.sales.cart.repository.CartItemRepository;
 import com.shop.ecommerce.sales.cart.repository.CartRepository;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -21,17 +22,13 @@ import java.util.Optional;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class CartService {
 private final CartRepository cartRepository;
 private final CartItemRepository cartItemRepository;
 private final UserRepository userRepository;
 private final SkuRepository skuRepository;
-public CartService(CartRepository cartRepository,CartItemRepository cartItemRepository,UserRepository userRepository,SkuRepository skuRepository) {
-    this.cartRepository = cartRepository;
-    this.cartItemRepository = cartItemRepository;
-    this.userRepository = userRepository;
-    this.skuRepository = skuRepository;
-}
+
 public List<CartItemResponse> findItems(Integer userId) {
     Optional<Cart> cart = cartRepository.findByUserId(userId);
     if(cart.isEmpty()){

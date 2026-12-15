@@ -25,6 +25,7 @@ import com.shop.ecommerce.sales.order.repository.OrderStatusEventRepository;
 import com.shop.ecommerce.sales.payment.service.PaymentService;
 import com.shop.ecommerce.sales.shipping.entity.ShippingMethod;
 import com.shop.ecommerce.sales.shipping.repository.ShippingMethodRepository;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -37,6 +38,7 @@ import java.util.UUID;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class OrderService {
 
     private final OrderRepository orderRepository;
@@ -50,27 +52,7 @@ public class OrderService {
     private final PaymentService paymentService;
     private final OrderStatusEventRepository orderStatusEventRepository;
 
-    public OrderService(OrderRepository orderRepository,
-                        OrderItemRepository orderItemRepository,
-                        CartRepository cartRepository,
-                        CartItemRepository cartItemRepository,
-                        AddressRepository addressRepository,
-                        ShippingMethodRepository shippingMethodRepository,
-                        StockMovementService stockMovementService,
-                        CouponService couponService,
-                        PaymentService paymentService,
-                        OrderStatusEventRepository orderStatusEventRepository) {
-        this.orderRepository = orderRepository;
-        this.orderItemRepository = orderItemRepository;
-        this.cartRepository = cartRepository;
-        this.cartItemRepository = cartItemRepository;
-        this.addressRepository = addressRepository;
-        this.shippingMethodRepository = shippingMethodRepository;
-        this.stockMovementService = stockMovementService;
-        this.couponService = couponService;
-        this.paymentService = paymentService;
-        this.orderStatusEventRepository = orderStatusEventRepository;
-    }
+
 
     // page: my orders
     public List<OrderResponse> findAll(Integer userId) {

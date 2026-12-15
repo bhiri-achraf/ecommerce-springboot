@@ -6,6 +6,7 @@ import com.shop.ecommerce.sales.cart.dto.CartItemResponse;
 import com.shop.ecommerce.sales.cart.dto.CartQuantityRequest;
 import com.shop.ecommerce.sales.cart.service.CartService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
@@ -13,12 +14,9 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/me/{userId}/cart/items")
-
+@RequiredArgsConstructor
 public class CartController {
     private  final CartService cartService;
-    public CartController(CartService cartService) {
-        this.cartService = cartService;
-    }
 
     @GetMapping
     public List<CartItemResponse> getCartItems(@CurrentUserId Integer userId) {

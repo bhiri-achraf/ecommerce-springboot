@@ -10,6 +10,7 @@ import com.shop.ecommerce.catalog.stock.repository.StockMovementRepository;
 import com.shop.ecommerce.common.exception.ConflictException;
 import com.shop.ecommerce.common.exception.NotFoundException;
 import com.shop.ecommerce.sales.order.entity.Order;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -18,15 +19,11 @@ import java.util.List;
 // the only place that changes the stock: each change also writes a line in the history
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class StockMovementService {
 
     private final StockMovementRepository stockMovementRepository;
     private final SkuRepository skuRepository;
-
-    public StockMovementService(StockMovementRepository stockMovementRepository, SkuRepository skuRepository) {
-        this.stockMovementRepository = stockMovementRepository;
-        this.skuRepository = skuRepository;
-    }
 
     // admin: why does the stock say 3?
     public List<StockMovementResponse> findBySku(Integer skuId) {

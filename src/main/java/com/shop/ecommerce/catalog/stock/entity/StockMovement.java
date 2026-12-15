@@ -5,10 +5,16 @@ import com.shop.ecommerce.common.entity.BaseEntity;
 import com.shop.ecommerce.customer.user.entity.User;
 import com.shop.ecommerce.sales.order.entity.Order;
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
 
 // one line for each change of the stock: never edited, never deleted
 @Entity
 @Table(name = "stock_movement")
+@Getter
+@Setter
+@NoArgsConstructor
 public class StockMovement extends BaseEntity {
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
@@ -34,51 +40,5 @@ public class StockMovement extends BaseEntity {
 
     private String note;
 
-    public Sku getSku() {
-        return sku;
-    }
 
-    public void setSku(Sku sku) {
-        this.sku = sku;
-    }
-
-    public int getQuantity() {
-        return quantity;
-    }
-
-    public void setQuantity(int quantity) {
-        this.quantity = quantity;
-    }
-
-    public StockMovementReason getReason() {
-        return reason;
-    }
-
-    public void setReason(StockMovementReason reason) {
-        this.reason = reason;
-    }
-
-    public Order getOrder() {
-        return order;
-    }
-
-    public void setOrder(Order order) {
-        this.order = order;
-    }
-
-    public User getActor() {
-        return actor;
-    }
-
-    public void setActor(User actor) {
-        this.actor = actor;
-    }
-
-    public String getNote() {
-        return note;
-    }
-
-    public void setNote(String note) {
-        this.note = note;
-    }
 }

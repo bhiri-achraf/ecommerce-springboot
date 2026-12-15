@@ -4,6 +4,7 @@ import com.shop.ecommerce.content.slider.dto.SlideResponse;
 import com.shop.ecommerce.content.slider.dto.SliderRequest;
 import com.shop.ecommerce.content.slider.service.SliderService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
@@ -11,13 +12,11 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api")
+@RequiredArgsConstructor
 public class SliderController {
 
     private final SliderService sliderService;
 
-    public SliderController(SliderService sliderService) {
-        this.sliderService = sliderService;
-    }
 
     @GetMapping("/sliders")
     public List<SlideResponse> findVisible() {

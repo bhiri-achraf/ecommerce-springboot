@@ -9,19 +9,18 @@ import com.shop.ecommerce.catalog.product.entity.StockLevel;
 import com.shop.ecommerce.catalog.product.service.ProductService;
 import com.shop.ecommerce.common.web.PageResponse;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
 
 @RestController
 @RequestMapping("/api/admin/products")
+@RequiredArgsConstructor
 public class ProductController {
 
     private final ProductService productService;
 
-    public ProductController(ProductService productService) {
-        this.productService = productService;
-    }
 
     // /api/admin/products?search=shirt&status=ACTIVE&categoryId=2&stock=LOW_STOCK&page=0&size=10&sort=label,asc
     @GetMapping

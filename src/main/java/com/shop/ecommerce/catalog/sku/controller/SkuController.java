@@ -4,6 +4,7 @@ import com.shop.ecommerce.catalog.sku.dto.SkuRequest;
 import com.shop.ecommerce.catalog.sku.dto.SkuResponse;
 import com.shop.ecommerce.catalog.sku.service.SkuService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
@@ -11,11 +12,9 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/admin/products/{productId}/skus")
+@RequiredArgsConstructor
 public class SkuController {
     private final SkuService skuService;
-    public SkuController(SkuService skuService) {
-        this.skuService = skuService;
-    }
     @GetMapping()
     public List<SkuResponse> findAll(@PathVariable Integer productId) {
         return this.skuService.findAll(productId);

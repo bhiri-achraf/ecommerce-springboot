@@ -15,6 +15,7 @@ import com.shop.ecommerce.sales.refund.dto.RefundResponse;
 import com.shop.ecommerce.sales.refund.entity.Refund;
 import com.shop.ecommerce.sales.refund.entity.RefundStatus;
 import com.shop.ecommerce.sales.refund.repository.RefundRepository;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -22,6 +23,7 @@ import java.util.List;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class RefundService {
 
     private final RefundRepository refundRepository;
@@ -29,15 +31,7 @@ public class RefundService {
     private final OrderRepository orderRepository;
     private final OrderStatusEventRepository orderStatusEventRepository;
 
-    public RefundService(RefundRepository refundRepository,
-                         PaymentRepository paymentRepository,
-                         OrderRepository orderRepository,
-                         OrderStatusEventRepository orderStatusEventRepository) {
-        this.refundRepository = refundRepository;
-        this.paymentRepository = paymentRepository;
-        this.orderRepository = orderRepository;
-        this.orderStatusEventRepository = orderStatusEventRepository;
-    }
+
 
     public List<RefundResponse> findByOrder(Integer orderId) {
         Payment payment = getPaymentOrThrow(orderId);

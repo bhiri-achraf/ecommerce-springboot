@@ -7,6 +7,7 @@ import com.shop.ecommerce.content.media.dto.MediaStats;
 import com.shop.ecommerce.content.media.entity.MediaKind;
 import com.shop.ecommerce.content.media.service.MediaService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
@@ -14,13 +15,11 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api")
+@RequiredArgsConstructor
 public class MediaController {
 
     private final MediaService mediaService;
 
-    public MediaController(MediaService mediaService) {
-        this.mediaService = mediaService;
-    }
 
     // customers
     @GetMapping("/products/{slug}/media")

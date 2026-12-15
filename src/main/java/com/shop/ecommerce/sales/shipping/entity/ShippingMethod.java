@@ -4,9 +4,15 @@ import com.shop.ecommerce.common.entity.BaseEntity;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Table;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
 
 @Entity
 @Table(name = "shipping_method")
+@Getter
+@Setter
+@NoArgsConstructor
 public class ShippingMethod  extends BaseEntity {
 
     @Column(nullable = false)
@@ -21,29 +27,5 @@ public class ShippingMethod  extends BaseEntity {
     @Column(nullable = false)
     private boolean active;
 
-    public String getLabel() {
-        return label;
-    }
-    public void setLabel(String label) {
-        this.label = label;
-    }
-    public long getPrice() {
-        return price;
-    }
-    public void setPrice(long price) {
-        this.price = price;
-    }
-    public Long getFreeAbove() {
-        return freeAbove;
-    }
-    public void setFreeAbove(Long freeAbove) {
-        this.freeAbove = freeAbove;
-    }
 
-    public boolean isActive() {
-        return active;
-    }
-    public void setActive(boolean active) {
-        this.active = active;
-    }
 }

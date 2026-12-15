@@ -4,6 +4,7 @@ import com.shop.ecommerce.catalog.tag.dto.TagRequest;
 import com.shop.ecommerce.catalog.tag.dto.TagResponse;
 import com.shop.ecommerce.catalog.tag.service.TagService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
@@ -11,13 +12,11 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api")
+@RequiredArgsConstructor
 public class TagController {
 
     private final TagService tagService;
 
-    public TagController(TagService tagService) {
-        this.tagService = tagService;
-    }
 
     @GetMapping("/tags")
     public List<TagResponse> findAll() {

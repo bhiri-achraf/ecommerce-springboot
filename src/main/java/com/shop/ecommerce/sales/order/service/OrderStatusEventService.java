@@ -14,6 +14,7 @@ import com.shop.ecommerce.sales.order.repository.OrderItemRepository;
 import com.shop.ecommerce.sales.order.repository.OrderRepository;
 import com.shop.ecommerce.sales.order.repository.OrderStatusEventRepository;
 import com.shop.ecommerce.sales.payment.service.PaymentService;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -22,6 +23,7 @@ import java.util.List;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class OrderStatusEventService {
 
     private final OrderStatusEventRepository orderStatusEventRepository;
@@ -31,19 +33,7 @@ public class OrderStatusEventService {
     private final CouponService couponService;
     private final PaymentService paymentService;
 
-    public OrderStatusEventService(OrderStatusEventRepository orderStatusEventRepository,
-                                   OrderRepository orderRepository,
-                                   OrderItemRepository orderItemRepository,
-                                   StockMovementService stockMovementService,
-                                   CouponService couponService,
-                                   PaymentService paymentService) {
-        this.orderStatusEventRepository = orderStatusEventRepository;
-        this.orderRepository = orderRepository;
-        this.orderItemRepository = orderItemRepository;
-        this.stockMovementService = stockMovementService;
-        this.couponService = couponService;
-        this.paymentService = paymentService;
-    }
+
 
     // admin: the history of any order
     public List<OrderStatusEventResponse> findByOrderId(Integer orderId) {

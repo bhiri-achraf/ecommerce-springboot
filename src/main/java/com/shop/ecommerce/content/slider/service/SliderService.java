@@ -5,6 +5,7 @@ import com.shop.ecommerce.content.slider.dto.SlideResponse;
 import com.shop.ecommerce.content.slider.dto.SliderRequest;
 import com.shop.ecommerce.content.slider.entity.Slider;
 import com.shop.ecommerce.content.slider.repository.SliderRepository;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -12,11 +13,9 @@ import java.util.List;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class SliderService {
     private final SliderRepository sliderRepository;
-    public SliderService(SliderRepository sliderRepository) {
-        this.sliderRepository = sliderRepository;
-    }
 
     // admin: all sliders
     public List<SlideResponse> findAll(){

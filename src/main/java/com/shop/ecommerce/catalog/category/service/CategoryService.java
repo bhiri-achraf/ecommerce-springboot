@@ -7,6 +7,7 @@ import com.shop.ecommerce.catalog.category.entity.Category;
 import com.shop.ecommerce.catalog.category.repository.CategoryRepository;
 import com.shop.ecommerce.common.exception.ConflictException;
 import com.shop.ecommerce.common.exception.NotFoundException;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -17,11 +18,9 @@ import java.util.Map;
 
 @Service
 @Transactional(readOnly=true)
+@RequiredArgsConstructor
 public class CategoryService {
     private final CategoryRepository repository;
-    public CategoryService(CategoryRepository repository) {
-        this.repository = repository;
-    }
     public List<CategoryResponse> findAll(){
         return  repository.findAllByOrderByPositionAscLabelAsc().stream().map(CategoryResponse::from).toList();
     }

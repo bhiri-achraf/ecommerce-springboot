@@ -4,6 +4,7 @@ import com.shop.ecommerce.catalog.unit.dto.UnitRequest;
 import com.shop.ecommerce.catalog.unit.dto.UnitResponse;
 import com.shop.ecommerce.catalog.unit.service.UnitService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
@@ -11,13 +12,11 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/admin/units")
+@RequiredArgsConstructor
 public class UnitController {
 
     private final UnitService unitService;
 
-    public UnitController(UnitService unitService) {
-        this.unitService = unitService;
-    }
 
     @GetMapping
     public List<UnitResponse> findAll() {

@@ -5,6 +5,7 @@ import com.shop.ecommerce.customer.address.dto.AddressRequest;
 import com.shop.ecommerce.customer.address.dto.AddressResponse;
 import com.shop.ecommerce.customer.address.service.AddressService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
@@ -12,11 +13,9 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/me/addresses")
+@RequiredArgsConstructor
 public class MyAddressController {
     private  final AddressService addressService;
-    public MyAddressController(AddressService addressService) {
-        this.addressService = addressService;
-    }
     @GetMapping
     public List<AddressResponse> findAll(@CurrentUserId Integer userId) {
         return addressService.findAll(userId);

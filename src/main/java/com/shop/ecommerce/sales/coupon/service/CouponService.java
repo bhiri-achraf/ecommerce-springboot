@@ -15,6 +15,7 @@ import com.shop.ecommerce.sales.coupon.entity.CouponState;
 import com.shop.ecommerce.sales.coupon.repository.CouponRedemptionRepository;
 import com.shop.ecommerce.sales.coupon.repository.CouponRepository;
 import com.shop.ecommerce.sales.order.entity.Order;
+import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
@@ -29,16 +30,13 @@ import java.util.Locale;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class CouponService {
 
     private final CouponRepository couponRepository;
     private final CouponRedemptionRepository couponRedemptionRepository;
 
-    public CouponService(CouponRepository couponRepository,
-                         CouponRedemptionRepository couponRedemptionRepository) {
-        this.couponRepository = couponRepository;
-        this.couponRedemptionRepository = couponRedemptionRepository;
-    }
+
 
     // ---- admin ----
 

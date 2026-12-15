@@ -7,6 +7,7 @@ import com.shop.ecommerce.catalog.product.entity.Product;
 import com.shop.ecommerce.catalog.product.repository.AttachmentRepository;
 import com.shop.ecommerce.catalog.product.repository.ProductRepository;
 import com.shop.ecommerce.common.exception.NotFoundException;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -14,15 +15,11 @@ import java.util.List;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class AttachmentService {
 
     private final AttachmentRepository attachmentRepository;
     private final ProductRepository productRepository;
-
-    public AttachmentService(AttachmentRepository attachmentRepository, ProductRepository productRepository) {
-        this.attachmentRepository = attachmentRepository;
-        this.productRepository = productRepository;
-    }
 
     // check the product exists -> list its attachments
     public List<AttachmentResponse> findAll(Integer productId) {

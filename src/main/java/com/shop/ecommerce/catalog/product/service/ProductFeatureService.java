@@ -7,6 +7,7 @@ import com.shop.ecommerce.catalog.product.entity.ProductFeature;
 import com.shop.ecommerce.catalog.product.repository.ProductFeatureRepository;
 import com.shop.ecommerce.catalog.product.repository.ProductRepository;
 import com.shop.ecommerce.common.exception.NotFoundException;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -14,15 +15,13 @@ import java.util.List;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class ProductFeatureService {
 
     private final ProductFeatureRepository featureRepository;
     private final ProductRepository productRepository;
 
-    public ProductFeatureService(ProductFeatureRepository featureRepository, ProductRepository productRepository) {
-        this.featureRepository = featureRepository;
-        this.productRepository = productRepository;
-    }
+
 
     // check the product exists -> list its features
     public List<ProductFeatureResponse> findAll(Integer productId) {

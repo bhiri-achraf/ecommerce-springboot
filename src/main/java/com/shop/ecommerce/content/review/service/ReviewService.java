@@ -16,6 +16,7 @@ import com.shop.ecommerce.content.review.repository.ReviewRepository;
 import com.shop.ecommerce.customer.user.entity.User;
 import com.shop.ecommerce.customer.user.repository.UserRepository;
 import com.shop.ecommerce.sales.order.repository.OrderItemRepository;
+import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Sort;
 import org.springframework.data.domain.Pageable;
@@ -27,6 +28,7 @@ import java.util.Map;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class ReviewService {
 
     private final ReviewRepository reviewRepository;
@@ -34,15 +36,7 @@ public class ReviewService {
     private final UserRepository userRepository;
     private final OrderItemRepository orderItemRepository;
 
-    public ReviewService(ReviewRepository reviewRepository,
-                         ProductRepository productRepository,
-                         UserRepository userRepository,
-                         OrderItemRepository orderItemRepository) {
-        this.reviewRepository = reviewRepository;
-        this.productRepository = productRepository;
-        this.userRepository = userRepository;
-        this.orderItemRepository = orderItemRepository;
-    }
+
 
     // ---- everyone: the product page ----
 

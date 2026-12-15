@@ -4,6 +4,7 @@ import com.shop.ecommerce.catalog.stock.dto.StockMovementRequest;
 import com.shop.ecommerce.catalog.stock.dto.StockMovementResponse;
 import com.shop.ecommerce.catalog.stock.service.StockMovementService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
@@ -11,13 +12,12 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/admin/skus/{skuId}/stock")
+@RequiredArgsConstructor
 public class StockMovementController {
 
     private final StockMovementService stockMovementService;
 
-    public StockMovementController(StockMovementService stockMovementService) {
-        this.stockMovementService = stockMovementService;
-    }
+
 
     @GetMapping
     public List<StockMovementResponse> findBySku(@PathVariable Integer skuId) {

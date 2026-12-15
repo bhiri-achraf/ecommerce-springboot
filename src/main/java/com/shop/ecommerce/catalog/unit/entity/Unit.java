@@ -4,9 +4,15 @@ import com.shop.ecommerce.common.entity.BaseEntity;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Table;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
 
 @Entity
 @Table(name = "unit")
+@Getter
+@Setter
+@NoArgsConstructor
 public class Unit extends BaseEntity {
     @Column(nullable = false,unique = true)
     private String code;
@@ -16,22 +22,5 @@ public class Unit extends BaseEntity {
 
     private Integer minimalQuantity;
 
-    public  Integer getMinimalQuantity() {
-        return minimalQuantity;
-    }
-    public void setMinimalQuantity(Integer minimalQuantity) {
-        this.minimalQuantity = minimalQuantity;
-    }
-    public String getLabel() {
-        return label;
-    }
-    public void setLabel(String label) {
-        this.label = label;
-    }
-    public String getCode() {
-        return code;
-    }
-    public void setCode(String code) {
-        this.code = code;
-    }
+
 }

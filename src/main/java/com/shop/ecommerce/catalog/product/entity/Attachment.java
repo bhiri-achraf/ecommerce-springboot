@@ -2,9 +2,15 @@ package com.shop.ecommerce.catalog.product.entity;
 
 import com.shop.ecommerce.common.entity.BaseEntity;
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
 
 @Entity
 @Table(name = "attachment")
+@Getter
+@Setter
+@NoArgsConstructor
 public class Attachment extends BaseEntity {
 
     @ManyToOne(fetch = FetchType.LAZY,optional = false)
@@ -21,36 +27,7 @@ public class Attachment extends BaseEntity {
     @Column(nullable = false)
     private int position;
 
-    public void setProduct(Product product) {
-        this.product = product;
-    }
-    public void setLabel(String label) {
-        this.label = label;
-    }
-    public void setUrl(String url) {
-        this.url = url;
-    }
-    public void setExternalLink(String externalLink) {
-        this.externalLink = externalLink;
-    }
-    public void setPosition(int position) {
-        this.position = position;
-    }
-    public Product getProduct() {
-        return product;
-    }
-    public String getLabel() {
-        return label;
-    }
-    public String getUrl() {
-        return url;
-    }
-    public String getExternalLink() {
-        return externalLink;
-    }
-    public int getPosition() {
-        return position;
-    }
+
 
 
 }

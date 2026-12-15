@@ -22,6 +22,7 @@ import java.util.List;
 
 @Service
 @Transactional(readOnly = true)
+
 public class SessionService {
     public record Renewed(User user, String refreshToken) {
     }

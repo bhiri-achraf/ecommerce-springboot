@@ -8,6 +8,7 @@ import com.shop.ecommerce.customer.user.entity.UserRole;
 import com.shop.ecommerce.customer.user.entity.UserType;
 import com.shop.ecommerce.customer.user.service.UserService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
@@ -15,12 +16,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/admin/users")
+@RequiredArgsConstructor
 public class UserController {
 
     private final UserService userService;
-    public UserController(UserService userService) {
-        this.userService = userService;
-    }
 
     // ---- lists ----
 

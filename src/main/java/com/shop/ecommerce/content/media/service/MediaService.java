@@ -16,6 +16,7 @@ import com.shop.ecommerce.content.media.dto.MediaStats;
 import com.shop.ecommerce.content.media.entity.Media;
 import com.shop.ecommerce.content.media.entity.MediaKind;
 import com.shop.ecommerce.content.media.repository.MediaRepository;
+import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
@@ -26,6 +27,7 @@ import java.util.Map;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class MediaService {
 
     private final MediaRepository mediaRepository;
@@ -33,15 +35,7 @@ public class MediaService {
     private final AttributeValueRepository valueRepository;
     private final CategoryRepository categoryRepository;
 
-    public MediaService(MediaRepository mediaRepository,
-                        ProductRepository productRepository,
-                        AttributeValueRepository valueRepository,
-                        CategoryRepository categoryRepository) {
-        this.mediaRepository = mediaRepository;
-        this.productRepository = productRepository;
-        this.valueRepository = valueRepository;
-        this.categoryRepository = categoryRepository;
-    }
+
 
     private static final Map<String, String> ADMIN_SORTS = Map.of(
             "position", "position", "createdAt", "createdAt", "kind", "kind");

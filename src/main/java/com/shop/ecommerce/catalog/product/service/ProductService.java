@@ -23,6 +23,7 @@ import com.shop.ecommerce.common.web.Paging;
 import com.shop.ecommerce.content.media.entity.Media;
 import com.shop.ecommerce.content.media.entity.MediaKind;
 import com.shop.ecommerce.content.media.repository.MediaRepository;
+import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
@@ -39,6 +40,7 @@ import java.util.stream.Collectors;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class ProductService {
 
     private final ProductRepository productRepository;
@@ -51,20 +53,6 @@ public class ProductService {
     // what the admin table can sort on: name sent by the front -> entity field
     private static final Map<String, String> ADMIN_SORTS = Map.of(
             "label", "label", "category", "category.label", "status", "status", "createdAt", "createdAt");
-
-    public ProductService(ProductRepository productRepository,
-                          CategoryRepository categoryRepository,
-                          UnitRepository unitRepository,
-                          TagRepository tagRepository,
-                          SkuRepository skuRepository,
-                          MediaRepository mediaRepository) {
-        this.productRepository = productRepository;
-        this.categoryRepository = categoryRepository;
-        this.unitRepository = unitRepository;
-        this.tagRepository = tagRepository;
-        this.skuRepository = skuRepository;
-        this.mediaRepository = mediaRepository;
-    }
 
     public List<ProductResponse> findAll() {
         return productRepository.findAllByOrderByLabelAsc().stream().map(ProductResponse::from).toList();

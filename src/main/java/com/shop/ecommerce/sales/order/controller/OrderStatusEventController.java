@@ -5,6 +5,7 @@ import com.shop.ecommerce.sales.order.dto.OrderStatusEventResponse;
 import com.shop.ecommerce.sales.order.dto.OrderStatusRequest;
 import com.shop.ecommerce.sales.order.service.OrderStatusEventService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
@@ -12,13 +13,12 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api")
+@RequiredArgsConstructor
 public class OrderStatusEventController {
 
     private final OrderStatusEventService orderStatusEventService;
 
-    public OrderStatusEventController(OrderStatusEventService orderStatusEventService) {
-        this.orderStatusEventService = orderStatusEventService;
-    }
+
 
     // customer: follow my order
     @GetMapping("/me/orders/{orderId}/status")

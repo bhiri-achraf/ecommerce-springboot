@@ -4,10 +4,16 @@ import com.shop.ecommerce.common.entity.BaseEntity;
 import com.shop.ecommerce.customer.user.entity.User;
 import com.shop.ecommerce.sales.order.entity.Order;
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
 
 // one line each time a coupon is used: we count the lines to respect the limits
 @Entity
 @Table(name = "coupon_redemption")
+@Getter
+@Setter
+@NoArgsConstructor
 public class CouponRedemption extends BaseEntity {
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
@@ -22,27 +28,5 @@ public class CouponRedemption extends BaseEntity {
     @JoinColumn(name = "user_id")
     private User user;
 
-    public Coupon getCoupon() {
-        return coupon;
-    }
 
-    public void setCoupon(Coupon coupon) {
-        this.coupon = coupon;
-    }
-
-    public Order getOrder() {
-        return order;
-    }
-
-    public void setOrder(Order order) {
-        this.order = order;
-    }
-
-    public User getUser() {
-        return user;
-    }
-
-    public void setUser(User user) {
-        this.user = user;
-    }
 }

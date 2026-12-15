@@ -9,6 +9,7 @@ import com.shop.ecommerce.catalog.attribute.repository.AttributeValueRepository;
 import com.shop.ecommerce.catalog.sku.repository.SkuRepository;
 import com.shop.ecommerce.common.exception.ConflictException;
 import com.shop.ecommerce.common.exception.NotFoundException;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -16,18 +17,13 @@ import java.util.List;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class AttributeValueService {
 
     private final AttributeValueRepository valueRepository;
     private final AttributeRepository attributeRepository;
     private final SkuRepository skuRepository;
 
-    public AttributeValueService(AttributeValueRepository valueRepository, AttributeRepository attributeRepository,
-                                 SkuRepository skuRepository) {
-        this.valueRepository = valueRepository;
-        this.attributeRepository = attributeRepository;
-        this.skuRepository = skuRepository;
-    }
 
     // check the attribute exists -> list its values
     public List<AttributeValueResponse> findAll(Integer attributeId) {

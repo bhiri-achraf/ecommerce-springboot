@@ -7,6 +7,7 @@ import com.shop.ecommerce.customer.address.entity.Address;
 import com.shop.ecommerce.customer.address.repository.AddressRepository;
 import com.shop.ecommerce.customer.user.entity.User;
 import com.shop.ecommerce.customer.user.repository.UserRepository;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -14,14 +15,12 @@ import java.util.List;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class AddressService {
 
     private  final AddressRepository addressRepository;
     private  final UserRepository userRepository;
-    public AddressService(AddressRepository addressRepository, UserRepository userRepository) {
-        this.addressRepository = addressRepository;
-        this.userRepository = userRepository;
-    }
+
     public List<AddressResponse> findAll(Integer userId) {
         getUserOrThrow(userId);
         return addressRepository.findByUserIdOrderByDefaultAddressDescIdAsc(userId)

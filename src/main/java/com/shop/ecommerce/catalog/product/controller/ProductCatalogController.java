@@ -3,17 +3,16 @@ package com.shop.ecommerce.catalog.product.controller;
 import com.shop.ecommerce.catalog.product.dto.ProductResponse;
 import com.shop.ecommerce.catalog.product.service.ProductService;
 import com.shop.ecommerce.common.web.PageResponse;
+import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/products")
+@RequiredArgsConstructor
 public class ProductCatalogController {
 
     private final ProductService productService;
 
-    public ProductCatalogController(ProductService productService) {
-        this.productService = productService;
-    }
 
     @GetMapping
     public PageResponse<ProductResponse> search(@RequestParam(required = false) Integer categoryId,

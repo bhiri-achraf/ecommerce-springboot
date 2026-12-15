@@ -7,19 +7,18 @@ import com.shop.ecommerce.sales.coupon.dto.CouponStats;
 import com.shop.ecommerce.sales.coupon.entity.CouponState;
 import com.shop.ecommerce.sales.coupon.service.CouponService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
 
 @RestController
 @RequestMapping("/api/admin/coupons")
+@RequiredArgsConstructor
 public class CouponController {
 
     private final CouponService couponService;
 
-    public CouponController(CouponService couponService) {
-        this.couponService = couponService;
-    }
 
     @GetMapping
     public PageResponse<CouponResponse> findAll(@RequestParam(defaultValue = "") String search,

@@ -10,20 +10,18 @@ import com.shop.ecommerce.sales.payment.entity.Payment;
 import com.shop.ecommerce.sales.payment.entity.PaymentProvider;
 import com.shop.ecommerce.sales.payment.entity.PaymentStatus;
 import com.shop.ecommerce.sales.payment.repository.PaymentRepository;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class PaymentService {
 
     private final PaymentRepository paymentRepository;
     private final OrderRepository orderRepository;
 
-    public PaymentService(PaymentRepository paymentRepository, OrderRepository orderRepository) {
-        this.paymentRepository = paymentRepository;
-        this.orderRepository = orderRepository;
-    }
 
     // admin
     public PaymentResponse findByOrder(Integer orderId) {

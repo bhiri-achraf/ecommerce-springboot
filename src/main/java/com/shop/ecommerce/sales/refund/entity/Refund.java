@@ -4,9 +4,15 @@ import com.shop.ecommerce.common.entity.BaseEntity;
 import com.shop.ecommerce.customer.user.entity.User;
 import com.shop.ecommerce.sales.payment.entity.Payment;
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
 
 @Entity
 @Table(name = "refund")
+@Getter
+@Setter
+@NoArgsConstructor
 public class Refund extends BaseEntity {
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
@@ -30,51 +36,6 @@ public class Refund extends BaseEntity {
     @JoinColumn(name = "actor_id")
     private User actor;
 
-    public Payment getPayment() {
-        return payment;
-    }
 
-    public void setPayment(Payment payment) {
-        this.payment = payment;
-    }
 
-    public long getAmount() {
-        return amount;
-    }
-
-    public void setAmount(long amount) {
-        this.amount = amount;
-    }
-
-    public String getReason() {
-        return reason;
-    }
-
-    public void setReason(String reason) {
-        this.reason = reason;
-    }
-
-    public RefundStatus getStatus() {
-        return status;
-    }
-
-    public void setStatus(RefundStatus status) {
-        this.status = status;
-    }
-
-    public String getProviderRef() {
-        return providerRef;
-    }
-
-    public void setProviderRef(String providerRef) {
-        this.providerRef = providerRef;
-    }
-
-    public User getActor() {
-        return actor;
-    }
-
-    public void setActor(User actor) {
-        this.actor = actor;
-    }
 }

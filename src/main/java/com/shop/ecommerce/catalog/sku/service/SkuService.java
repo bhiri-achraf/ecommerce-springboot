@@ -13,6 +13,7 @@ import com.shop.ecommerce.catalog.sku.entity.SkuAvailability;
 import com.shop.ecommerce.catalog.sku.repository.SkuRepository;
 import com.shop.ecommerce.common.exception.ConflictException;
 import com.shop.ecommerce.common.exception.NotFoundException;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -23,6 +24,7 @@ import java.util.Set;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class SkuService {
 
     private static final BigDecimal DEFAULT_TVA = BigDecimal.valueOf(19);
@@ -31,13 +33,6 @@ public class SkuService {
     private final ProductRepository productRepository;
     private final AttributeValueRepository valueRepository;
 
-    public SkuService(SkuRepository skuRepository,
-                      ProductRepository productRepository,
-                      AttributeValueRepository valueRepository) {
-        this.skuRepository = skuRepository;
-        this.productRepository = productRepository;
-        this.valueRepository = valueRepository;
-    }
 
     public List<SkuResponse> findAll(Integer productId) {
         getProductOrThrow(productId);

@@ -5,12 +5,18 @@ import com.shop.ecommerce.catalog.tag.entity.Tag;
 import com.shop.ecommerce.catalog.unit.entity.Unit;
 import com.shop.ecommerce.common.entity.BaseEntity;
 import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
 
 import java.util.HashSet;
 import java.util.Set;
 
 @Entity
 @Table(name = "product")
+@Getter
+@Setter
+@NoArgsConstructor
 public class Product extends BaseEntity {
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
@@ -50,27 +56,5 @@ public class Product extends BaseEntity {
             inverseJoinColumns = @JoinColumn(name = "tag_id"))
     private Set<Tag> tags = new HashSet<>();
 
-    public Set<Tag> getTags() { return tags; }
-    public void setTags(Set<Tag> tags) { this.tags = tags; }
 
-    public Category getCategory() { return category; }
-    public void setCategory(Category category) { this.category = category; }
-    public String getLabel() { return label; }
-    public void setLabel(String label) { this.label = label; }
-    public String getSlug() { return slug; }
-    public void setSlug(String slug) { this.slug = slug; }
-    public String getSummary() { return summary; }
-    public void setSummary(String summary) { this.summary = summary; }
-    public String getDescription() { return description; }
-    public void setDescription(String description) { this.description = description; }
-    public String getBrand() { return brand; }
-    public void setBrand(String brand) { this.brand = brand; }
-    public ProductStatus getStatus() { return status; }
-    public void setStatus(ProductStatus status) { this.status = status; }
-    public Unit getUnit() { return unit; }
-    public void setUnit(Unit unit) { this.unit = unit; }
-    public Unit getSaleUnit() { return saleUnit; }
-    public void setSaleUnit(Unit saleUnit) { this.saleUnit = saleUnit; }
-    public int getMinOrderQty() { return minOrderQty; }
-    public void setMinOrderQty(int minOrderQty) { this.minOrderQty = minOrderQty; }
 }
