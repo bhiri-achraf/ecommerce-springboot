@@ -13,7 +13,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
-@RequestMapping("/api/me/{userId}/cart/items")
+@RequestMapping("/api/me/cart/items")
 @RequiredArgsConstructor
 public class CartController {
     private  final CartService cartService;

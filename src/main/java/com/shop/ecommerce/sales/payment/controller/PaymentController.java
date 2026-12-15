@@ -16,7 +16,7 @@ public class PaymentController {
     private final PaymentService paymentService;
 
 
-    @GetMapping("/users/{userId}/orders/{orderId}/payment")
+    @GetMapping("/me/orders/{orderId}/payment")
     public PaymentResponse findMine(@CurrentUserId Integer userId, @PathVariable Integer orderId) {
         return paymentService.findByUserAndOrder(userId, orderId);
     }
