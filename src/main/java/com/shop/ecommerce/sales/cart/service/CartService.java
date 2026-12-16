@@ -5,6 +5,9 @@ import com.shop.ecommerce.catalog.sku.entity.Sku;
 import com.shop.ecommerce.catalog.sku.repository.SkuRepository;
 import com.shop.ecommerce.common.exception.ConflictException;
 import com.shop.ecommerce.common.exception.NotFoundException;
+import com.shop.ecommerce.content.media.entity.Media;
+import com.shop.ecommerce.content.media.entity.MediaKind;
+import com.shop.ecommerce.content.media.repository.MediaRepository;
 import com.shop.ecommerce.customer.user.entity.User;
 import com.shop.ecommerce.customer.user.repository.UserRepository;
 import com.shop.ecommerce.sales.cart.dto.CartItemRequest;
@@ -28,13 +31,14 @@ private final CartRepository cartRepository;
 private final CartItemRepository cartItemRepository;
 private final UserRepository userRepository;
 private final SkuRepository skuRepository;
+private final MediaRepository mediaRepository;
 
 public List<CartItemResponse> findItems(Integer userId) {
     Optional<Cart> cart = cartRepository.findByUserId(userId);
     if(cart.isEmpty()){
         return List.of();
     }
-    return cartItemRepository.findByCartIdOrderByIdAsc(cart.get().getId()).stream().map(CartItemResponse::from).toList();
+    return cartItemRepository.findByCartIdOrderByIdAsc(cart.get().getId()).stream().map(this::toResponse).toList();
 }
 @Transactional
     public CartItemResponse add(Integer userId, CartItemRequest cartItemRequest) {
@@ -46,14 +50,14 @@ public List<CartItemResponse> findItems(Integer userId) {
         Integer newQuantity = cartItem.getQuantity() + cartItemRequest.quantity();
         checkStock(sku,newQuantity);
         cartItem.setQuantity(newQuantity);
-        return CartItemResponse.from(cartItem);
+        return toResponse(cartItem);
     }
     checkStock(sku, cartItemRequest.quantity());
     CartItem item = new CartItem();
     item.setCart(cart);
     item.setSku(sku);
     item.setQuantity(cartItemRequest.quantity());
-    return CartItemResponse.from(cartItemRepository.save(item));
+    return toResponse(cartItemRepository.save(item));
 }
 @Transactional
 public void remove(Integer userId,Integer skuId){
@@ -64,7 +68,7 @@ public void remove(Integer userId,Integer skuId){
         CartItem cartItem = getItemOrThrow(userId, skuId);
         checkStock(cartItem.getSku(), quantity);
         cartItem.setQuantity(quantity);
-        return CartItemResponse.from(cartItem);
+        return toResponse(cartItem);
     }
 
 // Helpers
@@ -100,4 +104,12 @@ public void remove(Integer userId,Integer skuId){
     }
 
 
+
+    // the item with the first picture of its product (a cart has few items, so one query each is fine)
+    private CartItemResponse toResponse(CartItem item) {
+        Integer productId = item.getSku().getProduct().getId();
+        String image = mediaRepository.findByProductIdInAndKindOrderByPositionAscIdAsc(List.of(productId), MediaKind.IMAGE)
+                .stream().findFirst().map(Media::getUrl).orElse(null);
+        return CartItemResponse.from(item, image);
+    }
 }

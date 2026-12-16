@@ -43,6 +43,10 @@ public class GlobalExceptionHandler {
         return ProblemDetail.forStatusAndDetail(HttpStatus.BAD_REQUEST,
                 "Invalid value for " + e.getName() + ": " + e.getValue());
     }
+    @ExceptionHandler(ForbiddenException.class)
+    public ProblemDetail forbidden(ForbiddenException e){
+        return ProblemDetail.forStatusAndDetail(HttpStatus.FORBIDDEN,e.getMessage());
+    }
     @ExceptionHandler(UnauthorizedException.class)
     public ProblemDetail unauthorized(UnauthorizedException e){
         return ProblemDetail.forStatusAndDetail(HttpStatus.UNAUTHORIZED,e.getMessage());

@@ -1,0 +1,3840 @@
+{
+ "source": "https://dummyjson.com (free test data, pictures served by its CDN)",
+ "categories": [
+  {
+   "slug": "fashion",
+   "label": "Fashion",
+   "children": [
+    {
+     "slug": "women",
+     "label": "Women",
+     "children": [
+      {
+       "slug": "women-tops",
+       "label": "Tops"
+      },
+      {
+       "slug": "women-dresses",
+       "label": "Dresses"
+      },
+      {
+       "slug": "women-shoes",
+       "label": "Shoes"
+      },
+      {
+       "slug": "women-bags",
+       "label": "Bags"
+      },
+      {
+       "slug": "women-jewellery",
+       "label": "Jewellery"
+      },
+      {
+       "slug": "women-watches",
+       "label": "Watches"
+      }
+     ]
+    },
+    {
+     "slug": "men",
+     "label": "Men",
+     "children": [
+      {
+       "slug": "men-shirts",
+       "label": "Shirts"
+      },
+      {
+       "slug": "men-shoes",
+       "label": "Shoes"
+      },
+      {
+       "slug": "men-watches",
+       "label": "Watches"
+      }
+     ]
+    },
+    {
+     "slug": "sunglasses",
+     "label": "Sunglasses"
+    }
+   ]
+  },
+  {
+   "slug": "electronics",
+   "label": "Electronics",
+   "children": [
+    {
+     "slug": "smartphones",
+     "label": "Smartphones"
+    },
+    {
+     "slug": "laptops",
+     "label": "Laptops"
+    },
+    {
+     "slug": "tablets",
+     "label": "Tablets"
+    },
+    {
+     "slug": "mobile-accessories",
+     "label": "Mobile accessories"
+    }
+   ]
+  },
+  {
+   "slug": "home-kitchen",
+   "label": "Home & Kitchen",
+   "children": [
+    {
+     "slug": "furniture",
+     "label": "Furniture"
+    },
+    {
+     "slug": "home-decoration",
+     "label": "Decoration"
+    },
+    {
+     "slug": "kitchen",
+     "label": "Kitchen"
+    }
+   ]
+  },
+  {
+   "slug": "beauty",
+   "label": "Beauty",
+   "children": [
+    {
+     "slug": "makeup",
+     "label": "Makeup"
+    },
+    {
+     "slug": "fragrances",
+     "label": "Fragrances"
+    },
+    {
+     "slug": "skin-care",
+     "label": "Skin care"
+    }
+   ]
+  },
+  {
+   "slug": "groceries",
+   "label": "Groceries"
+  },
+  {
+   "slug": "sports",
+   "label": "Sports"
+  }
+ ],
+ "slides": [
+  {
+   "title": "New season, new fits",
+   "description": "Dresses, shirts and shoes picked for the warm days ahead.",
+   "imageUrl": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/1.webp",
+   "linkUrl": "/?category=fashion"
+  },
+  {
+   "title": "Tech that keeps up",
+   "description": "Smartphones, laptops and accessories at fair prices.",
+   "imageUrl": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/1.webp",
+   "linkUrl": "/?category=electronics"
+  },
+  {
+   "title": "Make your home yours",
+   "description": "Furniture and decoration for every room.",
+   "imageUrl": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp",
+   "linkUrl": "/?category=home-kitchen"
+  }
+ ],
+ "shippingMethods": [
+  {
+   "label": "Standard delivery (2-4 days)",
+   "price": 7000,
+   "freeAbove": 150000
+  },
+  {
+   "label": "Express delivery (24 h)",
+   "price": 12000,
+   "freeAbove": null
+  }
+ ],
+ "products": [
+  {
+   "category": "makeup",
+   "label": "Essence Mascara Lash Princess",
+   "slug": "essence-mascara-lash-princess",
+   "brand": "Essence",
+   "summary": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects.",
+   "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+   "code": "BEA-ESS-ESS-001",
+   "barcode": "5784719087687",
+   "priceHt": 25210,
+   "discount": null,
+   "stock": 99,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp"
+   ]
+  },
+  {
+   "category": "makeup",
+   "label": "Eyeshadow Palette with Mirror",
+   "slug": "eyeshadow-palette-with-mirror",
+   "brand": "Glamour Beauty",
+   "summary": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks.",
+   "description": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.",
+   "code": "BEA-GLA-EYE-002",
+   "barcode": "9170275171413",
+   "priceHt": 50420,
+   "discount": 20,
+   "stock": 34,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp"
+   ]
+  },
+  {
+   "category": "makeup",
+   "label": "Powder Canister",
+   "slug": "powder-canister",
+   "brand": "Velvet Touch",
+   "summary": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine.",
+   "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
+   "code": "BEA-VEL-POW-003",
+   "barcode": "8418883906837",
+   "priceHt": 37815,
+   "discount": null,
+   "stock": 89,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp"
+   ]
+  },
+  {
+   "category": "makeup",
+   "label": "Red Lipstick",
+   "slug": "red-lipstick",
+   "brand": "Chic Cosmetics",
+   "summary": "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips.",
+   "description": "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.",
+   "code": "BEA-CHI-LIP-004",
+   "barcode": "9467746727219",
+   "priceHt": 32773,
+   "discount": 10,
+   "stock": 91,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp"
+   ]
+  },
+  {
+   "category": "makeup",
+   "label": "Red Nail Polish",
+   "slug": "red-nail-polish",
+   "brand": "Nail Couture",
+   "summary": "The Red Nail Polish offers a rich and glossy red hue for vibrant and polished nails.",
+   "description": "The Red Nail Polish offers a rich and glossy red hue for vibrant and polished nails. With a quick-drying formula, it provides a salon-quality finish at home.",
+   "code": "BEA-NAI-NAI-005",
+   "barcode": "4063010628104",
+   "priceHt": 22689,
+   "discount": null,
+   "stock": 79,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp"
+   ]
+  },
+  {
+   "category": "fragrances",
+   "label": "Calvin Klein CK One",
+   "slug": "calvin-klein-ck-one",
+   "brand": "Calvin Klein",
+   "summary": "CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent.",
+   "description": "CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent. It's a versatile fragrance suitable for everyday wear.",
+   "code": "FRA-CAL-CAL-006",
+   "barcode": "2451534060749",
+   "priceHt": 126050,
+   "discount": null,
+   "stock": 29,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp",
+    "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/2.webp",
+    "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/3.webp"
+   ]
+  },
+  {
+   "category": "fragrances",
+   "label": "Chanel Coco Noir Eau De",
+   "slug": "chanel-coco-noir-eau-de",
+   "brand": "Chanel",
+   "summary": "Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of grapefruit, rose, and sandalwood.",
+   "description": "Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of grapefruit, rose, and sandalwood. Perfect for evening occasions.",
+   "code": "FRA-CHA-CHA-007",
+   "barcode": "4091737746820",
+   "priceHt": 327731,
+   "discount": 15,
+   "stock": 58,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/1.webp",
+    "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/2.webp",
+    "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/3.webp"
+   ]
+  },
+  {
+   "category": "fragrances",
+   "label": "Dior J'adore",
+   "slug": "dior-j-adore",
+   "brand": "Dior",
+   "summary": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine.",
+   "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+   "code": "FRA-DIO-DIO-008",
+   "barcode": "1445086097250",
+   "priceHt": 226891,
+   "discount": 15,
+   "stock": 98,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp",
+    "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/2.webp",
+    "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/3.webp"
+   ]
+  },
+  {
+   "category": "fragrances",
+   "label": "Dolce Shine Eau de",
+   "slug": "dolce-shine-eau-de",
+   "brand": "Dolce & Gabbana",
+   "summary": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods.",
+   "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+   "code": "FRA-DOL-DOL-009",
+   "barcode": "3023868210708",
+   "priceHt": 176471,
+   "discount": null,
+   "stock": 4,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp",
+    "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/2.webp",
+    "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/3.webp"
+   ]
+  },
+  {
+   "category": "fragrances",
+   "label": "Gucci Bloom Eau de",
+   "slug": "gucci-bloom-eau-de",
+   "brand": "Gucci",
+   "summary": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper.",
+   "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+   "code": "FRA-GUC-GUC-010",
+   "barcode": "3170832177880",
+   "priceHt": 201681,
+   "discount": 15,
+   "stock": 91,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp",
+    "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/2.webp",
+    "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/3.webp"
+   ]
+  },
+  {
+   "category": "furniture",
+   "label": "Annibale Colombo Bed",
+   "slug": "annibale-colombo-bed",
+   "brand": "Annibale Colombo",
+   "summary": "The Annibale Colombo Bed is a luxurious and elegant bed frame, crafted with high-quality materials for a comfortable and stylish bedroom.",
+   "description": "The Annibale Colombo Bed is a luxurious and elegant bed frame, crafted with high-quality materials for a comfortable and stylish bedroom.",
+   "code": "FUR-ANN-ANN-011",
+   "barcode": "3610757456581",
+   "priceHt": 4789916,
+   "discount": null,
+   "stock": 88,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp",
+    "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/2.webp",
+    "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/3.webp"
+   ]
+  },
+  {
+   "category": "furniture",
+   "label": "Annibale Colombo Sofa",
+   "slug": "annibale-colombo-sofa",
+   "brand": "Annibale Colombo",
+   "summary": "The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room.",
+   "description": "The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room.",
+   "code": "FUR-ANN-ANN-012",
+   "barcode": "1777662847736",
+   "priceHt": 6302521,
+   "discount": 15,
+   "stock": 60,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp",
+    "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/2.webp",
+    "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/3.webp"
+   ]
+  },
+  {
+   "category": "furniture",
+   "label": "Bedside Table African Cherry",
+   "slug": "bedside-table-african-cherry",
+   "brand": "Furniture Co.",
+   "summary": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.",
+   "description": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.",
+   "code": "FUR-FUR-BED-013",
+   "barcode": "6441287925979",
+   "priceHt": 756303,
+   "discount": 20,
+   "stock": 64,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp",
+    "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/2.webp",
+    "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/3.webp"
+   ]
+  },
+  {
+   "category": "furniture",
+   "label": "Knoll Saarinen Executive Conference Chair",
+   "slug": "knoll-saarinen-executive-conference-chair",
+   "brand": "Knoll",
+   "summary": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.",
+   "description": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.",
+   "code": "FUR-KNO-KNO-014",
+   "barcode": "8919386859966",
+   "priceHt": 1260504,
+   "discount": null,
+   "stock": 26,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp",
+    "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/2.webp",
+    "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/3.webp"
+   ]
+  },
+  {
+   "category": "furniture",
+   "label": "Wooden Bathroom Sink With Mirror",
+   "slug": "wooden-bathroom-sink-with-mirror",
+   "brand": "Bath Trends",
+   "summary": "The Wooden Bathroom Sink with Mirror is a unique and stylish addition to your bathroom, featuring a wooden sink countertop and a matching mirror.",
+   "description": "The Wooden Bathroom Sink with Mirror is a unique and stylish addition to your bathroom, featuring a wooden sink countertop and a matching mirror.",
+   "code": "FUR-BAT-WOO-015",
+   "barcode": "1958104402873",
+   "priceHt": 2016807,
+   "discount": null,
+   "stock": 7,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/1.webp",
+    "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/2.webp",
+    "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/3.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Apple",
+   "slug": "apple",
+   "brand": null,
+   "summary": "Fresh and crisp apples, perfect for snacking or incorporating into various recipes.",
+   "description": "Fresh and crisp apples, perfect for snacking or incorporating into various recipes.",
+   "code": "GRO-BRD-APP-016",
+   "barcode": "7962803553314",
+   "priceHt": 5042,
+   "discount": 15,
+   "stock": 8,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/apple/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Beef Steak",
+   "slug": "beef-steak",
+   "brand": null,
+   "summary": "High-quality beef steak, great for grilling or cooking to your preferred level of doneness.",
+   "description": "High-quality beef steak, great for grilling or cooking to your preferred level of doneness.",
+   "code": "GRO-BRD-BEE-017",
+   "barcode": "5640063409695",
+   "priceHt": 32773,
+   "discount": null,
+   "stock": 86,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/beef-steak/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Cat Food",
+   "slug": "cat-food",
+   "brand": null,
+   "summary": "Nutritious cat food formulated to meet the dietary needs of your feline friend.",
+   "description": "Nutritious cat food formulated to meet the dietary needs of your feline friend.",
+   "code": "GRO-BRD-FOO-018",
+   "barcode": "1483991328610",
+   "priceHt": 22689,
+   "discount": null,
+   "stock": 46,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/cat-food/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Chicken Meat",
+   "slug": "chicken-meat",
+   "brand": null,
+   "summary": "Fresh and tender chicken meat, suitable for various culinary preparations.",
+   "description": "Fresh and tender chicken meat, suitable for various culinary preparations.",
+   "code": "GRO-BRD-CHI-019",
+   "barcode": "8829514594521",
+   "priceHt": 25210,
+   "discount": 15,
+   "stock": 97,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/1.webp",
+    "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/2.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Cooking Oil",
+   "slug": "cooking-oil",
+   "brand": null,
+   "summary": "Versatile cooking oil suitable for frying, sautéing, and various culinary applications.",
+   "description": "Versatile cooking oil suitable for frying, sautéing, and various culinary applications.",
+   "code": "GRO-BRD-COO-020",
+   "barcode": "4874727824518",
+   "priceHt": 12605,
+   "discount": null,
+   "stock": 10,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Cucumber",
+   "slug": "cucumber",
+   "brand": null,
+   "summary": "Crisp and hydrating cucumbers, ideal for salads, snacks, or as a refreshing side.",
+   "description": "Crisp and hydrating cucumbers, ideal for salads, snacks, or as a refreshing side.",
+   "code": "GRO-BRD-CUC-021",
+   "barcode": "5300066378225",
+   "priceHt": 3782,
+   "discount": null,
+   "stock": 84,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/cucumber/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Dog Food",
+   "slug": "dog-food",
+   "brand": null,
+   "summary": "Specially formulated dog food designed to provide essential nutrients for your canine companion.",
+   "description": "Specially formulated dog food designed to provide essential nutrients for your canine companion.",
+   "code": "GRO-BRD-FOO-022",
+   "barcode": "5906686116469",
+   "priceHt": 27731,
+   "discount": null,
+   "stock": 71,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/dog-food/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Eggs",
+   "slug": "eggs",
+   "brand": null,
+   "summary": "Fresh eggs, a versatile ingredient for baking, cooking, or breakfast.",
+   "description": "Fresh eggs, a versatile ingredient for baking, cooking, or breakfast.",
+   "code": "GRO-BRD-EGG-023",
+   "barcode": "3478638588469",
+   "priceHt": 7563,
+   "discount": null,
+   "stock": 9,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/eggs/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Fish Steak",
+   "slug": "fish-steak",
+   "brand": null,
+   "summary": "Quality fish steak, suitable for grilling, baking, or pan-searing.",
+   "description": "Quality fish steak, suitable for grilling, baking, or pan-searing.",
+   "code": "GRO-BRD-FIS-024",
+   "barcode": "9595036192098",
+   "priceHt": 37815,
+   "discount": null,
+   "stock": 74,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/fish-steak/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Green Bell Pepper",
+   "slug": "green-bell-pepper",
+   "brand": null,
+   "summary": "Fresh and vibrant green bell pepper, perfect for adding color and flavor to your dishes.",
+   "description": "Fresh and vibrant green bell pepper, perfect for adding color and flavor to your dishes.",
+   "code": "GRO-BRD-GRE-025",
+   "barcode": "2365227493323",
+   "priceHt": 3277,
+   "discount": null,
+   "stock": 33,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Green Chili Pepper",
+   "slug": "green-chili-pepper",
+   "brand": null,
+   "summary": "Spicy green chili pepper, ideal for adding heat to your favorite recipes.",
+   "description": "Spicy green chili pepper, ideal for adding heat to your favorite recipes.",
+   "code": "GRO-BRD-GRE-026",
+   "barcode": "9335000538563",
+   "priceHt": 2521,
+   "discount": null,
+   "stock": 3,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Honey Jar",
+   "slug": "honey-jar",
+   "brand": null,
+   "summary": "Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.",
+   "description": "Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.",
+   "code": "GRO-BRD-HON-027",
+   "barcode": "6354306346329",
+   "priceHt": 17647,
+   "discount": 15,
+   "stock": 34,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/honey-jar/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Ice Cream",
+   "slug": "ice-cream",
+   "brand": null,
+   "summary": "Creamy and delicious ice cream, available in various flavors for a delightful treat.",
+   "description": "Creamy and delicious ice cream, available in various flavors for a delightful treat.",
+   "code": "GRO-BRD-CRE-028",
+   "barcode": "0788954559076",
+   "priceHt": 13866,
+   "discount": null,
+   "stock": 27,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/ice-cream/1.webp",
+    "https://cdn.dummyjson.com/product-images/groceries/ice-cream/2.webp",
+    "https://cdn.dummyjson.com/product-images/groceries/ice-cream/3.webp",
+    "https://cdn.dummyjson.com/product-images/groceries/ice-cream/4.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Juice",
+   "slug": "juice",
+   "brand": null,
+   "summary": "Refreshing fruit juice, packed with vitamins and great for staying hydrated.",
+   "description": "Refreshing fruit juice, packed with vitamins and great for staying hydrated.",
+   "code": "GRO-BRD-JUI-029",
+   "barcode": "6936112580956",
+   "priceHt": 10084,
+   "discount": 10,
+   "stock": 50,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/juice/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Kiwi",
+   "slug": "kiwi",
+   "brand": null,
+   "summary": "Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dishes.",
+   "description": "Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dishes.",
+   "code": "GRO-BRD-KIW-030",
+   "barcode": "2530169917252",
+   "priceHt": 6303,
+   "discount": 15,
+   "stock": 99,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/kiwi/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Lemon",
+   "slug": "lemon",
+   "brand": null,
+   "summary": "Zesty and tangy lemons, versatile for cooking, baking, or making refreshing beverages.",
+   "description": "Zesty and tangy lemons, versatile for cooking, baking, or making refreshing beverages.",
+   "code": "GRO-BRD-LEM-031",
+   "barcode": "4871812433378",
+   "priceHt": 2017,
+   "discount": null,
+   "stock": 31,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/lemon/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Milk",
+   "slug": "milk",
+   "brand": null,
+   "summary": "Fresh and nutritious milk, a staple for various recipes and daily consumption.",
+   "description": "Fresh and nutritious milk, a staple for various recipes and daily consumption.",
+   "code": "GRO-BRD-MIL-032",
+   "barcode": "9835034508303",
+   "priceHt": 8824,
+   "discount": 15,
+   "stock": 27,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/milk/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Mulberry",
+   "slug": "mulberry",
+   "brand": null,
+   "summary": "Sweet and juicy mulberries, perfect for snacking or adding to desserts and cereals.",
+   "description": "Sweet and juicy mulberries, perfect for snacking or adding to desserts and cereals.",
+   "code": "GRO-BRD-MUL-033",
+   "barcode": "2206629068605",
+   "priceHt": 12605,
+   "discount": 15,
+   "stock": 99,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/mulberry/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Nescafe Coffee",
+   "slug": "nescafe-coffee",
+   "brand": null,
+   "summary": "Quality coffee from Nescafe, available in various blends for a rich and satisfying cup.",
+   "description": "Quality coffee from Nescafe, available in various blends for a rich and satisfying cup.",
+   "code": "GRO-BRD-NES-034",
+   "barcode": "8572637994159",
+   "priceHt": 20168,
+   "discount": null,
+   "stock": 57,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Potatoes",
+   "slug": "potatoes",
+   "brand": null,
+   "summary": "Versatile and starchy potatoes, great for roasting, mashing, or as a side dish.",
+   "description": "Versatile and starchy potatoes, great for roasting, mashing, or as a side dish.",
+   "code": "GRO-BRD-POT-035",
+   "barcode": "3590399655074",
+   "priceHt": 5798,
+   "discount": null,
+   "stock": 13,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/potatoes/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Protein Powder",
+   "slug": "protein-powder",
+   "brand": null,
+   "summary": "Nutrient-packed protein powder, ideal for supplementing your diet with essential proteins.",
+   "description": "Nutrient-packed protein powder, ideal for supplementing your diet with essential proteins.",
+   "code": "GRO-BRD-PRO-036",
+   "barcode": "0435397154434",
+   "priceHt": 50420,
+   "discount": null,
+   "stock": 80,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/protein-powder/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Red Onions",
+   "slug": "red-onions",
+   "brand": null,
+   "summary": "Flavorful and aromatic red onions, perfect for adding depth to your savory dishes.",
+   "description": "Flavorful and aromatic red onions, perfect for adding depth to your savory dishes.",
+   "code": "GRO-BRD-ONI-037",
+   "barcode": "4716374115631",
+   "priceHt": 5042,
+   "discount": null,
+   "stock": 82,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/red-onions/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Rice",
+   "slug": "rice",
+   "brand": null,
+   "summary": "High-quality rice, a staple for various cuisines and a versatile base for many dishes.",
+   "description": "High-quality rice, a staple for various cuisines and a versatile base for many dishes.",
+   "code": "GRO-BRD-RIC-038",
+   "barcode": "7339757397015",
+   "priceHt": 15126,
+   "discount": null,
+   "stock": 59,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/rice/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Soft Drinks",
+   "slug": "soft-drinks",
+   "brand": null,
+   "summary": "Assorted soft drinks in various flavors, perfect for refreshing beverages.",
+   "description": "Assorted soft drinks in various flavors, perfect for refreshing beverages.",
+   "code": "GRO-BRD-SOF-039",
+   "barcode": "2991169581178",
+   "priceHt": 5042,
+   "discount": 15,
+   "stock": 53,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Strawberry",
+   "slug": "strawberry",
+   "brand": null,
+   "summary": "Sweet and succulent strawberries, great for snacking, desserts, or blending into smoothies.",
+   "description": "Sweet and succulent strawberries, great for snacking, desserts, or blending into smoothies.",
+   "code": "GRO-BRD-STR-040",
+   "barcode": "0792647462295",
+   "priceHt": 10084,
+   "discount": null,
+   "stock": 46,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/strawberry/1.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Tissue Paper Box",
+   "slug": "tissue-paper-box",
+   "brand": null,
+   "summary": "Convenient tissue paper box for everyday use, providing soft and absorbent tissues.",
+   "description": "Convenient tissue paper box for everyday use, providing soft and absorbent tissues.",
+   "code": "GRO-BRD-TIS-041",
+   "barcode": "9446468291745",
+   "priceHt": 6303,
+   "discount": 15,
+   "stock": 86,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/1.webp",
+    "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/2.webp"
+   ]
+  },
+  {
+   "category": "groceries",
+   "label": "Water",
+   "slug": "water",
+   "brand": null,
+   "summary": "Pure and refreshing bottled water, essential for staying hydrated throughout the day.",
+   "description": "Pure and refreshing bottled water, essential for staying hydrated throughout the day.",
+   "code": "GRO-BRD-WAT-042",
+   "barcode": "2409829645213",
+   "priceHt": 2521,
+   "discount": 15,
+   "stock": 53,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/groceries/water/1.webp"
+   ]
+  },
+  {
+   "category": "home-decoration",
+   "label": "Decoration Swing",
+   "slug": "decoration-swing",
+   "brand": null,
+   "summary": "The Decoration Swing is a charming addition to your home decor.",
+   "description": "The Decoration Swing is a charming addition to your home decor. Crafted with intricate details, it adds a touch of elegance and whimsy to any room.",
+   "code": "HOM-BRD-DEC-043",
+   "barcode": "9646971048759",
+   "priceHt": 151261,
+   "discount": null,
+   "stock": 47,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/1.webp",
+    "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/2.webp",
+    "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/3.webp"
+   ]
+  },
+  {
+   "category": "home-decoration",
+   "label": "Family Tree Photo Frame",
+   "slug": "family-tree-photo-frame",
+   "brand": null,
+   "summary": "The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories.",
+   "description": "The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories. With multiple photo slots, it tells the story of your loved ones.",
+   "code": "HOM-BRD-FAM-044",
+   "barcode": "5398738320864",
+   "priceHt": 75630,
+   "discount": 15,
+   "stock": 77,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/1.webp"
+   ]
+  },
+  {
+   "category": "home-decoration",
+   "label": "House Showpiece Plant",
+   "slug": "house-showpiece-plant",
+   "brand": null,
+   "summary": "The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need for maintenance.",
+   "description": "The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need for maintenance. It adds greenery and style to any space.",
+   "code": "HOM-BRD-HOU-045",
+   "barcode": "8433795204995",
+   "priceHt": 100840,
+   "discount": null,
+   "stock": 28,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/1.webp",
+    "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/2.webp",
+    "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/3.webp"
+   ]
+  },
+  {
+   "category": "home-decoration",
+   "label": "Plant Pot",
+   "slug": "plant-pot",
+   "brand": null,
+   "summary": "The Plant Pot is a stylish container for your favorite plants.",
+   "description": "The Plant Pot is a stylish container for your favorite plants. With a sleek design, it complements your indoor or outdoor garden, adding a modern touch to your plant display.",
+   "code": "HOM-BRD-PLA-046",
+   "barcode": "8477070578398",
+   "priceHt": 37815,
+   "discount": null,
+   "stock": 59,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp",
+    "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/2.webp",
+    "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/3.webp",
+    "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/4.webp"
+   ]
+  },
+  {
+   "category": "home-decoration",
+   "label": "Table Lamp",
+   "slug": "table-lamp",
+   "brand": null,
+   "summary": "The Table Lamp is a functional and decorative lighting solution for your living space.",
+   "description": "The Table Lamp is a functional and decorative lighting solution for your living space. With a modern design, it provides both ambient and task lighting, enhancing the atmosphere.",
+   "code": "HOM-BRD-TAB-047",
+   "barcode": "8806138916048",
+   "priceHt": 126050,
+   "discount": null,
+   "stock": 9,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Bamboo Spatula",
+   "slug": "bamboo-spatula",
+   "brand": null,
+   "summary": "The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo.",
+   "description": "The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo. Ideal for flipping, stirring, and serving various dishes.",
+   "code": "KIT-BRD-BAM-048",
+   "barcode": "3988181417733",
+   "priceHt": 20168,
+   "discount": null,
+   "stock": 37,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Black Aluminium Cup",
+   "slug": "black-aluminium-cup",
+   "brand": null,
+   "summary": "The Black Aluminium Cup is a stylish and durable cup suitable for both hot and cold beverages.",
+   "description": "The Black Aluminium Cup is a stylish and durable cup suitable for both hot and cold beverages. Its sleek black design adds a modern touch to your drinkware collection.",
+   "code": "KIT-BRD-BLA-049",
+   "barcode": "5606164195748",
+   "priceHt": 15126,
+   "discount": 15,
+   "stock": 75,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp",
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/2.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Black Whisk",
+   "slug": "black-whisk",
+   "brand": null,
+   "summary": "The Black Whisk is a kitchen essential for whisking and beating ingredients.",
+   "description": "The Black Whisk is a kitchen essential for whisking and beating ingredients. Its ergonomic handle and sleek design make it a practical and stylish tool.",
+   "code": "KIT-BRD-BLA-050",
+   "barcode": "3112495795209",
+   "priceHt": 25210,
+   "discount": null,
+   "stock": 73,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Boxed Blender",
+   "slug": "boxed-blender",
+   "brand": null,
+   "summary": "The Boxed Blender is a powerful and compact blender perfect for smoothies, shakes, and more.",
+   "description": "The Boxed Blender is a powerful and compact blender perfect for smoothies, shakes, and more. Its convenient design and multiple functions make it a versatile kitchen appliance.",
+   "code": "KIT-BRD-BOX-051",
+   "barcode": "4823087836817",
+   "priceHt": 100840,
+   "discount": null,
+   "stock": 9,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/1.webp",
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/2.webp",
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/3.webp",
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/4.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Carbon Steel Wok",
+   "slug": "carbon-steel-wok",
+   "brand": null,
+   "summary": "The Carbon Steel Wok is a versatile cooking pan suitable for stir-frying, sautéing, and deep frying.",
+   "description": "The Carbon Steel Wok is a versatile cooking pan suitable for stir-frying, sautéing, and deep frying. Its sturdy construction ensures even heat distribution for delicious meals.",
+   "code": "KIT-BRD-CAR-052",
+   "barcode": "1810862118199",
+   "priceHt": 75630,
+   "discount": null,
+   "stock": 40,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Chopping Board",
+   "slug": "chopping-board",
+   "brand": null,
+   "summary": "The Chopping Board is an essential kitchen accessory for food preparation.",
+   "description": "The Chopping Board is an essential kitchen accessory for food preparation. Made from durable material, it provides a safe and hygienic surface for cutting and chopping.",
+   "code": "KIT-BRD-CHO-053",
+   "barcode": "0085585730728",
+   "priceHt": 32773,
+   "discount": null,
+   "stock": 14,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Citrus Squeezer Yellow",
+   "slug": "citrus-squeezer-yellow",
+   "brand": null,
+   "summary": "The Citrus Squeezer in Yellow is a handy tool for extracting juice from citrus fruits.",
+   "description": "The Citrus Squeezer in Yellow is a handy tool for extracting juice from citrus fruits. Its vibrant color adds a cheerful touch to your kitchen gadgets.",
+   "code": "KIT-BRD-CIT-054",
+   "barcode": "2231952604189",
+   "priceHt": 22689,
+   "discount": 10,
+   "stock": 22,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Egg Slicer",
+   "slug": "egg-slicer",
+   "brand": null,
+   "summary": "The Egg Slicer is a convenient tool for slicing boiled eggs evenly.",
+   "description": "The Egg Slicer is a convenient tool for slicing boiled eggs evenly. It's perfect for salads, sandwiches, and other dishes where sliced eggs are desired.",
+   "code": "KIT-BRD-SLI-055",
+   "barcode": "6456249953517",
+   "priceHt": 17647,
+   "discount": 15,
+   "stock": 40,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Electric Stove",
+   "slug": "electric-stove",
+   "brand": null,
+   "summary": "The Electric Stove provides a portable and efficient cooking solution.",
+   "description": "The Electric Stove provides a portable and efficient cooking solution. Ideal for small kitchens or as an additional cooking surface for various culinary needs.",
+   "code": "KIT-BRD-ELE-056",
+   "barcode": "7534096777716",
+   "priceHt": 126050,
+   "discount": 15,
+   "stock": 21,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/1.webp",
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/2.webp",
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/3.webp",
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/4.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Fine Mesh Strainer",
+   "slug": "fine-mesh-strainer",
+   "brand": null,
+   "summary": "The Fine Mesh Strainer is a versatile tool for straining liquids and sifting dry ingredients.",
+   "description": "The Fine Mesh Strainer is a versatile tool for straining liquids and sifting dry ingredients. Its fine mesh ensures efficient filtering for smooth cooking and baking.",
+   "code": "KIT-BRD-FIN-057",
+   "barcode": "8181672477425",
+   "priceHt": 25210,
+   "discount": null,
+   "stock": 85,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Fork",
+   "slug": "fork",
+   "brand": null,
+   "summary": "The Fork is a classic utensil for various dining and serving purposes.",
+   "description": "The Fork is a classic utensil for various dining and serving purposes. Its durable and ergonomic design makes it a reliable choice for everyday use.",
+   "code": "KIT-BRD-FOR-058",
+   "barcode": "2851192866410",
+   "priceHt": 10084,
+   "discount": null,
+   "stock": 7,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Glass",
+   "slug": "glass",
+   "brand": null,
+   "summary": "The Glass is a versatile and elegant drinking vessel suitable for a variety of beverages.",
+   "description": "The Glass is a versatile and elegant drinking vessel suitable for a variety of beverages. Its clear design allows you to enjoy the colors and textures of your drinks.",
+   "code": "KIT-BRD-GLA-059",
+   "barcode": "4900880403720",
+   "priceHt": 12605,
+   "discount": null,
+   "stock": 46,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Grater Black",
+   "slug": "grater-black",
+   "brand": null,
+   "summary": "The Grater in Black is a handy kitchen tool for grating cheese, vegetables, and more.",
+   "description": "The Grater in Black is a handy kitchen tool for grating cheese, vegetables, and more. Its sleek design and sharp blades make food preparation efficient and easy.",
+   "code": "KIT-BRD-GRA-060",
+   "barcode": "2542647841284",
+   "priceHt": 27731,
+   "discount": null,
+   "stock": 84,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/grater-black/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Hand Blender",
+   "slug": "hand-blender",
+   "brand": null,
+   "summary": "The Hand Blender is a versatile kitchen appliance for blending, pureeing, and mixing.",
+   "description": "The Hand Blender is a versatile kitchen appliance for blending, pureeing, and mixing. Its compact design and powerful motor make it a convenient tool for various recipes.",
+   "code": "KIT-BRD-HAN-061",
+   "barcode": "1980575898457",
+   "priceHt": 88235,
+   "discount": 15,
+   "stock": 84,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/hand-blender/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Ice Cube Tray",
+   "slug": "ice-cube-tray",
+   "brand": null,
+   "summary": "The Ice Cube Tray is a practical accessory for making ice cubes in various shapes.",
+   "description": "The Ice Cube Tray is a practical accessory for making ice cubes in various shapes. Perfect for keeping your drinks cool and adding a fun element to your beverages.",
+   "code": "KIT-BRD-CUB-062",
+   "barcode": "9123541111825",
+   "priceHt": 15126,
+   "discount": null,
+   "stock": 13,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Kitchen Sieve",
+   "slug": "kitchen-sieve",
+   "brand": null,
+   "summary": "The Kitchen Sieve is a versatile tool for sifting and straining dry and wet ingredients.",
+   "description": "The Kitchen Sieve is a versatile tool for sifting and straining dry and wet ingredients. Its fine mesh design ensures smooth results in your cooking and baking.",
+   "code": "KIT-BRD-KIT-063",
+   "barcode": "7119606190291",
+   "priceHt": 20168,
+   "discount": 20,
+   "stock": 68,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Knife",
+   "slug": "knife",
+   "brand": null,
+   "summary": "The Knife is an essential kitchen tool for chopping, slicing, and dicing.",
+   "description": "The Knife is an essential kitchen tool for chopping, slicing, and dicing. Its sharp blade and ergonomic handle make it a reliable choice for food preparation.",
+   "code": "KIT-BRD-KNI-064",
+   "barcode": "2258278927819",
+   "priceHt": 37815,
+   "discount": 20,
+   "stock": 7,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Lunch Box",
+   "slug": "lunch-box",
+   "brand": null,
+   "summary": "The Lunch Box is a convenient and portable container for packing and carrying your meals.",
+   "description": "The Lunch Box is a convenient and portable container for packing and carrying your meals. With compartments for different foods, it's perfect for on-the-go dining.",
+   "code": "KIT-BRD-LUN-065",
+   "barcode": "3287134465440",
+   "priceHt": 32773,
+   "discount": null,
+   "stock": 94,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Microwave Oven",
+   "slug": "microwave-oven",
+   "brand": null,
+   "summary": "The Microwave Oven is a versatile kitchen appliance for quick and efficient cooking, reheating, and defrosting.",
+   "description": "The Microwave Oven is a versatile kitchen appliance for quick and efficient cooking, reheating, and defrosting. Its compact size makes it suitable for various kitchen setups.",
+   "code": "KIT-BRD-MIC-066",
+   "barcode": "7578271198951",
+   "priceHt": 226891,
+   "discount": 10,
+   "stock": 59,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/1.webp",
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/2.webp",
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/3.webp",
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/4.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Mug Tree Stand",
+   "slug": "mug-tree-stand",
+   "brand": null,
+   "summary": "The Mug Tree Stand is a stylish and space-saving solution for organizing your mugs.",
+   "description": "The Mug Tree Stand is a stylish and space-saving solution for organizing your mugs. Keep your favorite mugs easily accessible and neatly displayed in your kitchen.",
+   "code": "KIT-BRD-TRE-067",
+   "barcode": "4136081478055",
+   "priceHt": 40336,
+   "discount": null,
+   "stock": 88,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/1.webp",
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/2.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Pan",
+   "slug": "pan",
+   "brand": null,
+   "summary": "The Pan is a versatile and essential cookware item for frying, sautéing, and cooking various dishes.",
+   "description": "The Pan is a versatile and essential cookware item for frying, sautéing, and cooking various dishes. Its non-stick coating ensures easy food release and cleanup.",
+   "code": "KIT-BRD-PRD-068",
+   "barcode": "5159803862015",
+   "priceHt": 63025,
+   "discount": null,
+   "stock": 90,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/pan/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Plate",
+   "slug": "plate",
+   "brand": null,
+   "summary": "The Plate is a classic and essential dishware item for serving meals.",
+   "description": "The Plate is a classic and essential dishware item for serving meals. Its durable and stylish design makes it suitable for everyday use or special occasions.",
+   "code": "KIT-BRD-PLA-069",
+   "barcode": "8084753475328",
+   "priceHt": 10084,
+   "discount": null,
+   "stock": 66,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Red Tongs",
+   "slug": "red-tongs",
+   "brand": null,
+   "summary": "The Red Tongs are versatile kitchen tongs suitable for various cooking and serving tasks.",
+   "description": "The Red Tongs are versatile kitchen tongs suitable for various cooking and serving tasks. Their vibrant color adds a pop of excitement to your kitchen utensils.",
+   "code": "KIT-BRD-TON-070",
+   "barcode": "1919888449594",
+   "priceHt": 17647,
+   "discount": 15,
+   "stock": 82,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Silver Pot With Glass Cap",
+   "slug": "silver-pot-with-glass-cap",
+   "brand": null,
+   "summary": "The Silver Pot with Glass Cap is a stylish and functional cookware item for boiling, simmering, and preparing delicious meals.",
+   "description": "The Silver Pot with Glass Cap is a stylish and functional cookware item for boiling, simmering, and preparing delicious meals. Its glass cap allows you to monitor cooking progress.",
+   "code": "KIT-BRD-SIL-071",
+   "barcode": "9757232943842",
+   "priceHt": 100840,
+   "discount": null,
+   "stock": 40,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Slotted Turner",
+   "slug": "slotted-turner",
+   "brand": null,
+   "summary": "The Slotted Turner is a kitchen utensil designed for flipping and turning food items.",
+   "description": "The Slotted Turner is a kitchen utensil designed for flipping and turning food items. Its slotted design allows excess liquid to drain, making it ideal for frying and sautéing.",
+   "code": "KIT-BRD-SLO-072",
+   "barcode": "4396291569672",
+   "priceHt": 22689,
+   "discount": 15,
+   "stock": 88,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Spice Rack",
+   "slug": "spice-rack",
+   "brand": null,
+   "summary": "The Spice Rack is a convenient organizer for your spices and seasonings.",
+   "description": "The Spice Rack is a convenient organizer for your spices and seasonings. Keep your kitchen essentials within reach and neatly arranged with this stylish spice rack.",
+   "code": "KIT-BRD-SPI-073",
+   "barcode": "6149284465708",
+   "priceHt": 50420,
+   "discount": 10,
+   "stock": 79,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Spoon",
+   "slug": "spoon",
+   "brand": null,
+   "summary": "The Spoon is a versatile kitchen utensil for stirring, serving, and tasting.",
+   "description": "The Spoon is a versatile kitchen utensil for stirring, serving, and tasting. Its ergonomic design and durable construction make it an essential tool for every kitchen.",
+   "code": "KIT-BRD-SPO-074",
+   "barcode": "7769627934740",
+   "priceHt": 12605,
+   "discount": null,
+   "stock": 59,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Tray",
+   "slug": "tray",
+   "brand": null,
+   "summary": "The Tray is a functional and decorative item for serving snacks, appetizers, or drinks.",
+   "description": "The Tray is a functional and decorative item for serving snacks, appetizers, or drinks. Its stylish design makes it a versatile accessory for entertaining guests.",
+   "code": "KIT-BRD-TRA-075",
+   "barcode": "5239514403214",
+   "priceHt": 42857,
+   "discount": null,
+   "stock": 71,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/tray/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Wooden Rolling Pin",
+   "slug": "wooden-rolling-pin",
+   "brand": null,
+   "summary": "The Wooden Rolling Pin is a classic kitchen tool for rolling out dough for baking.",
+   "description": "The Wooden Rolling Pin is a classic kitchen tool for rolling out dough for baking. Its smooth surface and sturdy handles make it easy to achieve uniform thickness.",
+   "code": "KIT-BRD-WOO-076",
+   "barcode": "6934305212813",
+   "priceHt": 30252,
+   "discount": null,
+   "stock": 80,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/1.webp"
+   ]
+  },
+  {
+   "category": "kitchen",
+   "label": "Yellow Peeler",
+   "slug": "yellow-peeler",
+   "brand": null,
+   "summary": "The Yellow Peeler is a handy tool for peeling fruits and vegetables with ease.",
+   "description": "The Yellow Peeler is a handy tool for peeling fruits and vegetables with ease. Its bright yellow color adds a cheerful touch to your kitchen gadgets.",
+   "code": "KIT-BRD-YEL-077",
+   "barcode": "8946155386929",
+   "priceHt": 15126,
+   "discount": 10,
+   "stock": 35,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/1.webp"
+   ]
+  },
+  {
+   "category": "laptops",
+   "label": "Apple MacBook Pro 14 Inch Space Grey",
+   "slug": "apple-macbook-pro-14-inch-space-grey",
+   "brand": "Apple",
+   "summary": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.",
+   "description": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.",
+   "code": "LAP-APP-APP-078",
+   "barcode": "5275211560367",
+   "priceHt": 5042017,
+   "discount": null,
+   "stock": 24,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
+    "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/2.webp",
+    "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/3.webp"
+   ]
+  },
+  {
+   "category": "laptops",
+   "label": "Asus Zenbook Pro Dual Screen Laptop",
+   "slug": "asus-zenbook-pro-dual-screen-laptop",
+   "brand": "Asus",
+   "summary": "The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity and versatility for creative professionals.",
+   "description": "The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity and versatility for creative professionals.",
+   "code": "LAP-ASU-ASU-079",
+   "barcode": "7392988535158",
+   "priceHt": 4537815,
+   "discount": null,
+   "stock": 45,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp",
+    "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/2.webp",
+    "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/3.webp"
+   ]
+  },
+  {
+   "category": "laptops",
+   "label": "Huawei Matebook X Pro",
+   "slug": "huawei-matebook-x-pro",
+   "brand": "Huawei",
+   "summary": "The Huawei Matebook X Pro is a slim and stylish laptop with a high-resolution touchscreen display, offering a premium experience for users on the go.",
+   "description": "The Huawei Matebook X Pro is a slim and stylish laptop with a high-resolution touchscreen display, offering a premium experience for users on the go.",
+   "code": "LAP-HUA-HUA-080",
+   "barcode": "0592296671061",
+   "priceHt": 3529412,
+   "discount": null,
+   "stock": 75,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/1.webp",
+    "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/2.webp",
+    "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/3.webp"
+   ]
+  },
+  {
+   "category": "laptops",
+   "label": "Lenovo Yoga 920",
+   "slug": "lenovo-yoga-920",
+   "brand": "Lenovo",
+   "summary": "The Lenovo Yoga 920 is a 2-in-1 convertible laptop with a flexible hinge, allowing you to use it as a laptop or tablet, offering versatility and portability.",
+   "description": "The Lenovo Yoga 920 is a 2-in-1 convertible laptop with a flexible hinge, allowing you to use it as a laptop or tablet, offering versatility and portability.",
+   "code": "LAP-LEN-LEN-081",
+   "barcode": "5506742916764",
+   "priceHt": 2773109,
+   "discount": null,
+   "stock": 40,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp",
+    "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/2.webp",
+    "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/3.webp"
+   ]
+  },
+  {
+   "category": "laptops",
+   "label": "New DELL XPS 13 9300 Laptop",
+   "slug": "new-dell-xps-13-9300-laptop",
+   "brand": "Dell",
+   "summary": "The New DELL XPS 13 9300 Laptop is a compact and powerful device, featuring a virtually borderless InfinityEdge display and high-end performance for various tasks.",
+   "description": "The New DELL XPS 13 9300 Laptop is a compact and powerful device, featuring a virtually borderless InfinityEdge display and high-end performance for various tasks.",
+   "code": "LAP-DEL-DEL-082",
+   "barcode": "5963805976904",
+   "priceHt": 3781513,
+   "discount": null,
+   "stock": 74,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp",
+    "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/2.webp",
+    "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/3.webp"
+   ]
+  },
+  {
+   "category": "men-shirts",
+   "label": "Blue & Black Check Shirt",
+   "slug": "blue-and-black-check-shirt",
+   "brand": "Fashion Trends",
+   "summary": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern.",
+   "description": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made from high-quality fabric, it's suitable for both casual and semi-formal occasions.",
+   "code": "MEN-FAS-BLU-083",
+   "barcode": "7148674604957",
+   "priceHt": 75630,
+   "discount": 15,
+   "stock": 38,
+   "sizeAttribute": "Size",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/1.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/2.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/3.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/4.webp"
+   ]
+  },
+  {
+   "category": "men-shirts",
+   "label": "Gigabyte Aorus Men Tshirt",
+   "slug": "gigabyte-aorus-men-tshirt",
+   "brand": "Gigabyte",
+   "summary": "The Gigabyte Aorus Men Tshirt is a cool and casual shirt for gaming enthusiasts.",
+   "description": "The Gigabyte Aorus Men Tshirt is a cool and casual shirt for gaming enthusiasts. With the Aorus logo and sleek design, it's perfect for expressing your gaming style.",
+   "code": "MEN-GIG-GIG-084",
+   "barcode": "1654388837068",
+   "priceHt": 63025,
+   "discount": null,
+   "stock": 90,
+   "sizeAttribute": "Size",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/1.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/2.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/3.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/4.webp"
+   ]
+  },
+  {
+   "category": "men-shirts",
+   "label": "Man Plaid Shirt",
+   "slug": "man-plaid-shirt",
+   "brand": "Classic Wear",
+   "summary": "The Man Plaid Shirt is a timeless and versatile men's shirt with a classic plaid pattern.",
+   "description": "The Man Plaid Shirt is a timeless and versatile men's shirt with a classic plaid pattern. Its comfortable fit and casual style make it a wardrobe essential for various occasions.",
+   "code": "MEN-CLA-PLA-085",
+   "barcode": "2821496314023",
+   "priceHt": 88235,
+   "discount": 20,
+   "stock": 82,
+   "sizeAttribute": "Size",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/1.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/2.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/3.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/4.webp"
+   ]
+  },
+  {
+   "category": "men-shirts",
+   "label": "Man Short Sleeve Shirt",
+   "slug": "man-short-sleeve-shirt",
+   "brand": "Casual Comfort",
+   "summary": "The Man Short Sleeve Shirt is a breezy and stylish option for warm days.",
+   "description": "The Man Short Sleeve Shirt is a breezy and stylish option for warm days. With a comfortable fit and short sleeves, it's perfect for a laid-back yet polished look.",
+   "code": "MEN-CAS-SHO-086",
+   "barcode": "9995865660204",
+   "priceHt": 50420,
+   "discount": null,
+   "stock": 2,
+   "sizeAttribute": "Size",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/1.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/2.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/3.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/4.webp"
+   ]
+  },
+  {
+   "category": "men-shirts",
+   "label": "Men Check Shirt",
+   "slug": "men-check-shirt",
+   "brand": "Urban Chic",
+   "summary": "The Men Check Shirt is a classic and versatile shirt featuring a stylish check pattern.",
+   "description": "The Men Check Shirt is a classic and versatile shirt featuring a stylish check pattern. Suitable for various occasions, it adds a smart and polished touch to your wardrobe.",
+   "code": "MEN-URB-CHE-087",
+   "barcode": "9680331363394",
+   "priceHt": 70588,
+   "discount": null,
+   "stock": 95,
+   "sizeAttribute": "Size",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/1.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/2.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/3.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/4.webp"
+   ]
+  },
+  {
+   "category": "men-shoes",
+   "label": "Nike Air Jordan 1 Red And Black",
+   "slug": "nike-air-jordan-1-red-and-black",
+   "brand": "Nike",
+   "summary": "The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-performance features, making it a favorite among sneaker enthusiasts and athletes.",
+   "description": "The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-performance features, making it a favorite among sneaker enthusiasts and athletes.",
+   "code": "MEN-NIK-NIK-088",
+   "barcode": "7631625812393",
+   "priceHt": 378151,
+   "discount": null,
+   "stock": 7,
+   "sizeAttribute": "Shoe size",
+   "sizes": [
+    "41",
+    "42",
+    "43",
+    "44"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/1.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/2.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/3.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/4.webp"
+   ]
+  },
+  {
+   "category": "men-shoes",
+   "label": "Nike Baseball Cleats",
+   "slug": "nike-baseball-cleats",
+   "brand": "Nike",
+   "summary": "Nike Baseball Cleats are designed for maximum traction and performance on the baseball field.",
+   "description": "Nike Baseball Cleats are designed for maximum traction and performance on the baseball field. They provide stability and support for players during games and practices.",
+   "code": "MEN-NIK-NIK-089",
+   "barcode": "2449851358796",
+   "priceHt": 201681,
+   "discount": 20,
+   "stock": 12,
+   "sizeAttribute": "Shoe size",
+   "sizes": [
+    "41",
+    "42",
+    "43",
+    "44"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/1.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/2.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/3.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/4.webp"
+   ]
+  },
+  {
+   "category": "men-shoes",
+   "label": "Puma Future Rider Trainers",
+   "slug": "puma-future-rider-trainers",
+   "brand": "Puma",
+   "summary": "The Puma Future Rider Trainers offer a blend of retro style and modern comfort.",
+   "description": "The Puma Future Rider Trainers offer a blend of retro style and modern comfort. Perfect for casual wear, these trainers provide a fashionable and comfortable option for everyday use.",
+   "code": "MEN-PUM-PUM-090",
+   "barcode": "9715091831404",
+   "priceHt": 226891,
+   "discount": null,
+   "stock": 90,
+   "sizeAttribute": "Shoe size",
+   "sizes": [
+    "41",
+    "42",
+    "43",
+    "44"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/1.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/2.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/3.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/4.webp"
+   ]
+  },
+  {
+   "category": "men-shoes",
+   "label": "Sports Sneakers Off White & Red",
+   "slug": "sports-sneakers-off-white-and-red",
+   "brand": "Off White",
+   "summary": "The Sports Sneakers in Off White and Red combine style and functionality, making them a fashionable choice for sports enthusiasts.",
+   "description": "The Sports Sneakers in Off White and Red combine style and functionality, making them a fashionable choice for sports enthusiasts. The red and off-white color combination adds a bold and energetic touch.",
+   "code": "MEN-OFF-SPO-091",
+   "barcode": "6740319943645",
+   "priceHt": 302521,
+   "discount": null,
+   "stock": 17,
+   "sizeAttribute": "Shoe size",
+   "sizes": [
+    "41",
+    "42",
+    "43",
+    "44"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/1.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/2.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/3.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/4.webp"
+   ]
+  },
+  {
+   "category": "men-shoes",
+   "label": "Sports Sneakers Off White Red",
+   "slug": "sports-sneakers-off-white-red",
+   "brand": "Off White",
+   "summary": "Another variant of the Sports Sneakers in Off White Red, featuring a unique design.",
+   "description": "Another variant of the Sports Sneakers in Off White Red, featuring a unique design. These sneakers offer style and comfort for casual occasions.",
+   "code": "MEN-OFF-SPO-092",
+   "barcode": "0430266023617",
+   "priceHt": 277311,
+   "discount": null,
+   "stock": 62,
+   "sizeAttribute": "Shoe size",
+   "sizes": [
+    "41",
+    "42",
+    "43",
+    "44"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/1.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/2.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/3.webp",
+    "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/4.webp"
+   ]
+  },
+  {
+   "category": "men-watches",
+   "label": "Brown Leather Belt Watch",
+   "slug": "brown-leather-belt-watch",
+   "brand": "Fashion Timepieces",
+   "summary": "The Brown Leather Belt Watch is a stylish timepiece with a classic design.",
+   "description": "The Brown Leather Belt Watch is a stylish timepiece with a classic design. Featuring a genuine leather strap and a sleek dial, it adds a touch of sophistication to your look.",
+   "code": "MEN-FAS-BRO-093",
+   "barcode": "4027206714862",
+   "priceHt": 226891,
+   "discount": null,
+   "stock": 32,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp",
+    "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/2.webp",
+    "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/3.webp"
+   ]
+  },
+  {
+   "category": "men-watches",
+   "label": "Longines Master Collection",
+   "slug": "longines-master-collection",
+   "brand": "Longines",
+   "summary": "The Longines Master Collection is an elegant and refined watch known for its precision and craftsmanship.",
+   "description": "The Longines Master Collection is an elegant and refined watch known for its precision and craftsmanship. With a timeless design, it's a symbol of luxury and sophistication.",
+   "code": "MEN-LON-LON-094",
+   "barcode": "5984080925625",
+   "priceHt": 3781513,
+   "discount": 15,
+   "stock": 100,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/1.webp",
+    "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/2.webp",
+    "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/3.webp"
+   ]
+  },
+  {
+   "category": "men-watches",
+   "label": "Rolex Cellini Date Black Dial",
+   "slug": "rolex-cellini-date-black-dial",
+   "brand": "Rolex",
+   "summary": "The Rolex Cellini Date with Black Dial is a classic and prestigious watch.",
+   "description": "The Rolex Cellini Date with Black Dial is a classic and prestigious watch. With a black dial and date complication, it exudes sophistication and is a symbol of Rolex's heritage.",
+   "code": "MEN-ROL-ROL-095",
+   "barcode": "9663455783895",
+   "priceHt": 22689076,
+   "discount": null,
+   "stock": 40,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/1.webp",
+    "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/2.webp",
+    "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/3.webp"
+   ]
+  },
+  {
+   "category": "men-watches",
+   "label": "Rolex Cellini Moonphase",
+   "slug": "rolex-cellini-moonphase",
+   "brand": "Rolex",
+   "summary": "The Rolex Cellini Moonphase is a masterpiece of horology, featuring a moon phase complication and exquisite design.",
+   "description": "The Rolex Cellini Moonphase is a masterpiece of horology, featuring a moon phase complication and exquisite design. It reflects Rolex's commitment to precision and elegance.",
+   "code": "MEN-ROL-ROL-096",
+   "barcode": "1957304538726",
+   "priceHt": 32773109,
+   "discount": 20,
+   "stock": 36,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/1.webp",
+    "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/2.webp",
+    "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/3.webp"
+   ]
+  },
+  {
+   "category": "men-watches",
+   "label": "Rolex Datejust",
+   "slug": "rolex-datejust",
+   "brand": "Rolex",
+   "summary": "The Rolex Datejust is an iconic and versatile timepiece with a date window.",
+   "description": "The Rolex Datejust is an iconic and versatile timepiece with a date window. Known for its timeless design and reliability, it's a symbol of Rolex's watchmaking excellence.",
+   "code": "MEN-ROL-ROL-097",
+   "barcode": "8893788734644",
+   "priceHt": 27731092,
+   "discount": null,
+   "stock": 86,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/1.webp",
+    "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/2.webp",
+    "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/3.webp"
+   ]
+  },
+  {
+   "category": "men-watches",
+   "label": "Rolex Submariner Watch",
+   "slug": "rolex-submariner-watch",
+   "brand": "Rolex",
+   "summary": "The Rolex Submariner is a legendary dive watch with a rich history.",
+   "description": "The Rolex Submariner is a legendary dive watch with a rich history. Known for its durability and water resistance, it's a symbol of adventure and exploration.",
+   "code": "MEN-ROL-ROL-098",
+   "barcode": "7133320173118",
+   "priceHt": 35294118,
+   "discount": null,
+   "stock": 55,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/1.webp",
+    "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/2.webp",
+    "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/3.webp"
+   ]
+  },
+  {
+   "category": "mobile-accessories",
+   "label": "Amazon Echo Plus",
+   "slug": "amazon-echo-plus",
+   "brand": "Amazon",
+   "summary": "The Amazon Echo Plus is a smart speaker with built-in Alexa voice control.",
+   "description": "The Amazon Echo Plus is a smart speaker with built-in Alexa voice control. It features premium sound quality and serves as a hub for controlling smart home devices.",
+   "code": "MOB-AMA-AMA-099",
+   "barcode": "2256117192038",
+   "priceHt": 252101,
+   "discount": 10,
+   "stock": 61,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp",
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/2.webp"
+   ]
+  },
+  {
+   "category": "mobile-accessories",
+   "label": "Apple Airpods",
+   "slug": "apple-airpods",
+   "brand": "Apple",
+   "summary": "The Apple Airpods offer a seamless wireless audio experience.",
+   "description": "The Apple Airpods offer a seamless wireless audio experience. With easy pairing, high-quality sound, and Siri integration, they are perfect for on-the-go listening.",
+   "code": "MOB-APP-APP-100",
+   "barcode": "1104115683955",
+   "priceHt": 327731,
+   "discount": 15,
+   "stock": 67,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp",
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/2.webp",
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/3.webp"
+   ]
+  },
+  {
+   "category": "mobile-accessories",
+   "label": "Apple AirPods Max Silver",
+   "slug": "apple-airpods-max-silver",
+   "brand": "Apple",
+   "summary": "The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and active noise cancellation.",
+   "description": "The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and active noise cancellation. Experience immersive sound in style.",
+   "code": "MOB-APP-APP-101",
+   "barcode": "4062176053732",
+   "priceHt": 1386555,
+   "discount": 15,
+   "stock": 59,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp"
+   ]
+  },
+  {
+   "category": "mobile-accessories",
+   "label": "Apple Airpower Wireless Charger",
+   "slug": "apple-airpower-wireless-charger",
+   "brand": "Apple",
+   "summary": "The Apple AirPower Wireless Charger provides a convenient way to charge your compatible Apple devices wirelessly.",
+   "description": "The Apple AirPower Wireless Charger provides a convenient way to charge your compatible Apple devices wirelessly. Simply place your devices on the charging mat for effortless charging.",
+   "code": "MOB-APP-APP-102",
+   "barcode": "3323662242939",
+   "priceHt": 201681,
+   "discount": null,
+   "stock": 1,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpower-wireless-charger/1.webp"
+   ]
+  },
+  {
+   "category": "mobile-accessories",
+   "label": "Apple HomePod Mini Cosmic Grey",
+   "slug": "apple-homepod-mini-cosmic-grey",
+   "brand": "Apple",
+   "summary": "The Apple HomePod Mini in Cosmic Grey is a compact smart speaker that delivers impressive audio and integrates seamlessly with the Apple ecosystem for a smart home experience.",
+   "description": "The Apple HomePod Mini in Cosmic Grey is a compact smart speaker that delivers impressive audio and integrates seamlessly with the Apple ecosystem for a smart home experience.",
+   "code": "MOB-APP-APP-103",
+   "barcode": "6135642608024",
+   "priceHt": 252101,
+   "discount": 20,
+   "stock": 27,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/1.webp"
+   ]
+  },
+  {
+   "category": "mobile-accessories",
+   "label": "Apple iPhone Charger",
+   "slug": "apple-iphone-charger",
+   "brand": "Apple",
+   "summary": "The Apple iPhone Charger is a high-quality charger designed for fast and efficient charging of your iPhone.",
+   "description": "The Apple iPhone Charger is a high-quality charger designed for fast and efficient charging of your iPhone. Ensure your device stays powered up and ready to go.",
+   "code": "MOB-APP-APP-104",
+   "barcode": "0879776541417",
+   "priceHt": 50420,
+   "discount": 20,
+   "stock": 31,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/1.webp",
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/2.webp"
+   ]
+  },
+  {
+   "category": "mobile-accessories",
+   "label": "Apple MagSafe Battery Pack",
+   "slug": "apple-magsafe-battery-pack",
+   "brand": "Apple",
+   "summary": "The Apple MagSafe Battery Pack is a portable and convenient way to add extra battery life to your MagSafe-compatible iPhone.",
+   "description": "The Apple MagSafe Battery Pack is a portable and convenient way to add extra battery life to your MagSafe-compatible iPhone. Attach it magnetically for a secure connection.",
+   "code": "MOB-APP-APP-105",
+   "barcode": "5157424897794",
+   "priceHt": 252101,
+   "discount": 15,
+   "stock": 1,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/1.webp",
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/2.webp"
+   ]
+  },
+  {
+   "category": "mobile-accessories",
+   "label": "Apple Watch Series 4 Gold",
+   "slug": "apple-watch-series-4-gold",
+   "brand": "Apple",
+   "summary": "The Apple Watch Series 4 in Gold is a stylish and advanced smartwatch with features like heart rate monitoring, fitness tracking, and a beautiful Retina display.",
+   "description": "The Apple Watch Series 4 in Gold is a stylish and advanced smartwatch with features like heart rate monitoring, fitness tracking, and a beautiful Retina display.",
+   "code": "MOB-APP-APP-106",
+   "barcode": "3921248718888",
+   "priceHt": 882353,
+   "discount": 10,
+   "stock": 33,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp",
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/2.webp",
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/3.webp"
+   ]
+  },
+  {
+   "category": "mobile-accessories",
+   "label": "Beats Flex Wireless Earphones",
+   "slug": "beats-flex-wireless-earphones",
+   "brand": "Beats",
+   "summary": "The Beats Flex Wireless Earphones offer a comfortable and versatile audio experience.",
+   "description": "The Beats Flex Wireless Earphones offer a comfortable and versatile audio experience. With magnetic earbuds and up to 12 hours of battery life, they are ideal for everyday use.",
+   "code": "MOB-BEA-BEA-107",
+   "barcode": "1741271692174",
+   "priceHt": 126050,
+   "discount": null,
+   "stock": 50,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp"
+   ]
+  },
+  {
+   "category": "mobile-accessories",
+   "label": "iPhone 12 Silicone Case with MagSafe Plum",
+   "slug": "iphone-12-silicone-case-with-magsafe-plum",
+   "brand": "Apple",
+   "summary": "The iPhone 12 Silicone Case with MagSafe in Plum is a stylish and protective case designed for the iPhone 12.",
+   "description": "The iPhone 12 Silicone Case with MagSafe in Plum is a stylish and protective case designed for the iPhone 12. It features MagSafe technology for easy attachment of accessories.",
+   "code": "MOB-APP-IPH-108",
+   "barcode": "8156838251449",
+   "priceHt": 75630,
+   "discount": 15,
+   "stock": 69,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/1.webp",
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/2.webp",
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/3.webp",
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/4.webp"
+   ]
+  },
+  {
+   "category": "mobile-accessories",
+   "label": "Monopod",
+   "slug": "monopod",
+   "brand": "TechGear",
+   "summary": "The Monopod is a versatile camera accessory for stable and adjustable shooting.",
+   "description": "The Monopod is a versatile camera accessory for stable and adjustable shooting. Perfect for capturing selfies, group photos, and videos with ease.",
+   "code": "MOB-TEC-MON-109",
+   "barcode": "2915346477518",
+   "priceHt": 50420,
+   "discount": null,
+   "stock": 48,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/1.webp",
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/2.webp"
+   ]
+  },
+  {
+   "category": "mobile-accessories",
+   "label": "Selfie Lamp with iPhone",
+   "slug": "selfie-lamp-with-iphone",
+   "brand": "GadgetMaster",
+   "summary": "The Selfie Lamp with iPhone is a portable and adjustable LED light designed to enhance your selfies and video calls.",
+   "description": "The Selfie Lamp with iPhone is a portable and adjustable LED light designed to enhance your selfies and video calls. Attach it to your iPhone for well-lit photos.",
+   "code": "MOB-GAD-SEL-110",
+   "barcode": "4372781189895",
+   "priceHt": 37815,
+   "discount": 20,
+   "stock": 58,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/1.webp"
+   ]
+  },
+  {
+   "category": "mobile-accessories",
+   "label": "Selfie Stick Monopod",
+   "slug": "selfie-stick-monopod",
+   "brand": "SnapTech",
+   "summary": "The Selfie Stick Monopod is a extendable and foldable device for capturing the perfect selfie or group photo.",
+   "description": "The Selfie Stick Monopod is a extendable and foldable device for capturing the perfect selfie or group photo. Compatible with smartphones and cameras.",
+   "code": "MOB-SNA-SEL-111",
+   "barcode": "7063982050226",
+   "priceHt": 32773,
+   "discount": 20,
+   "stock": 11,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/1.webp"
+   ]
+  },
+  {
+   "category": "mobile-accessories",
+   "label": "TV Studio Camera Pedestal",
+   "slug": "tv-studio-camera-pedestal",
+   "brand": "ProVision",
+   "summary": "The TV Studio Camera Pedestal is a professional-grade camera support system for smooth and precise camera movements in a studio setting.",
+   "description": "The TV Studio Camera Pedestal is a professional-grade camera support system for smooth and precise camera movements in a studio setting. Ideal for broadcast and production.",
+   "code": "MOB-PRO-STU-112",
+   "barcode": "1488782082307",
+   "priceHt": 1260504,
+   "discount": null,
+   "stock": 15,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/1.webp"
+   ]
+  },
+  {
+   "category": "skin-care",
+   "label": "Attitude Super Leaves Hand Soap",
+   "slug": "attitude-super-leaves-hand-soap",
+   "brand": "Attitude",
+   "summary": "Attitude Super Leaves Hand Soap is a natural and nourishing hand soap enriched with the goodness of super leaves.",
+   "description": "Attitude Super Leaves Hand Soap is a natural and nourishing hand soap enriched with the goodness of super leaves. It cleanses and moisturizes your hands, leaving them feeling fresh and soft.",
+   "code": "SKI-ATT-ATT-118",
+   "barcode": "3566048905322",
+   "priceHt": 22689,
+   "discount": 20,
+   "stock": 94,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/1.webp",
+    "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/2.webp",
+    "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/3.webp"
+   ]
+  },
+  {
+   "category": "skin-care",
+   "label": "Olay Ultra Moisture Shea Butter Body Wash",
+   "slug": "olay-ultra-moisture-shea-butter-body-wash",
+   "brand": "Olay",
+   "summary": "Olay Ultra Moisture Shea Butter Body Wash is a luxurious body wash that hydrates and nourishes your skin with the moisturizing power of shea butter.",
+   "description": "Olay Ultra Moisture Shea Butter Body Wash is a luxurious body wash that hydrates and nourishes your skin with the moisturizing power of shea butter. Enjoy a rich lather and silky-smooth skin.",
+   "code": "SKI-OLA-OLA-119",
+   "barcode": "6532659691643",
+   "priceHt": 32773,
+   "discount": 15,
+   "stock": 34,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/1.webp",
+    "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/2.webp",
+    "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/3.webp"
+   ]
+  },
+  {
+   "category": "skin-care",
+   "label": "Vaseline Men Body and Face Lotion",
+   "slug": "vaseline-men-body-and-face-lotion",
+   "brand": "Vaseline",
+   "summary": "Vaseline Men Body and Face Lotion is a specially formulated lotion designed to provide long-lasting moisture to men's skin.",
+   "description": "Vaseline Men Body and Face Lotion is a specially formulated lotion designed to provide long-lasting moisture to men's skin. It absorbs quickly and helps keep the skin hydrated and healthy.",
+   "code": "SKI-VAS-VAS-120",
+   "barcode": "8483207319090",
+   "priceHt": 25210,
+   "discount": 15,
+   "stock": 95,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/1.webp",
+    "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/2.webp",
+    "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/3.webp"
+   ]
+  },
+  {
+   "category": "smartphones",
+   "label": "iPhone 5s",
+   "slug": "iphone-5s",
+   "brand": "Apple",
+   "summary": "The iPhone 5s is a classic smartphone known for its compact design and advanced features during its release.",
+   "description": "The iPhone 5s is a classic smartphone known for its compact design and advanced features during its release. While it's an older model, it still provides a reliable user experience.",
+   "code": "SMA-APP-IPH-121",
+   "barcode": "8814683940853",
+   "priceHt": 504202,
+   "discount": 15,
+   "stock": 25,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/1.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/2.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/3.webp"
+   ]
+  },
+  {
+   "category": "smartphones",
+   "label": "iPhone 6",
+   "slug": "iphone-6",
+   "brand": "Apple",
+   "summary": "The iPhone 6 is a stylish and capable smartphone with a larger display and improved performance.",
+   "description": "The iPhone 6 is a stylish and capable smartphone with a larger display and improved performance. It introduced new features and design elements, making it a popular choice in its time.",
+   "code": "SMA-APP-IPH-122",
+   "barcode": "9922357685013",
+   "priceHt": 756303,
+   "discount": null,
+   "stock": 60,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/1.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/2.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/3.webp"
+   ]
+  },
+  {
+   "category": "smartphones",
+   "label": "iPhone 13 Pro",
+   "slug": "iphone-13-pro",
+   "brand": "Apple",
+   "summary": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display.",
+   "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
+   "code": "SMA-APP-IPH-123",
+   "barcode": "4998438802308",
+   "priceHt": 2773109,
+   "discount": null,
+   "stock": 56,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/2.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/3.webp"
+   ]
+  },
+  {
+   "category": "smartphones",
+   "label": "iPhone X",
+   "slug": "iphone-x",
+   "brand": "Apple",
+   "summary": "The iPhone X is a flagship smartphone featuring a bezel-less OLED display, facial recognition technology (Face ID), and impressive performance.",
+   "description": "The iPhone X is a flagship smartphone featuring a bezel-less OLED display, facial recognition technology (Face ID), and impressive performance. It represents a milestone in iPhone design and innovation.",
+   "code": "SMA-APP-IPH-124",
+   "barcode": "3034949322264",
+   "priceHt": 2268908,
+   "discount": 20,
+   "stock": 37,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/1.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/2.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/3.webp"
+   ]
+  },
+  {
+   "category": "smartphones",
+   "label": "Oppo A57",
+   "slug": "oppo-a57",
+   "brand": "Oppo",
+   "summary": "The Oppo A57 is a mid-range smartphone known for its sleek design and capable features.",
+   "description": "The Oppo A57 is a mid-range smartphone known for its sleek design and capable features. It offers a balance of performance and affordability, making it a popular choice.",
+   "code": "SMA-OPP-OPP-125",
+   "barcode": "0651223722522",
+   "priceHt": 630252,
+   "discount": null,
+   "stock": 19,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/1.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/2.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/3.webp"
+   ]
+  },
+  {
+   "category": "smartphones",
+   "label": "Oppo F19 Pro Plus",
+   "slug": "oppo-f19-pro-plus",
+   "brand": "Oppo",
+   "summary": "The Oppo F19 Pro Plus is a feature-rich smartphone with a focus on camera capabilities.",
+   "description": "The Oppo F19 Pro Plus is a feature-rich smartphone with a focus on camera capabilities. It boasts advanced photography features and a powerful performance for a premium user experience.",
+   "code": "SMA-OPP-OPP-126",
+   "barcode": "8576893968169",
+   "priceHt": 1008403,
+   "discount": 20,
+   "stock": 78,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/1.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/2.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/3.webp"
+   ]
+  },
+  {
+   "category": "smartphones",
+   "label": "Oppo K1",
+   "slug": "oppo-k1",
+   "brand": "Oppo",
+   "summary": "The Oppo K1 series offers a range of smartphones with various features and specifications.",
+   "description": "The Oppo K1 series offers a range of smartphones with various features and specifications. Known for their stylish design and reliable performance, the Oppo K1 series caters to diverse user preferences.",
+   "code": "SMA-OPP-OPP-127",
+   "barcode": "3106827888743",
+   "priceHt": 756303,
+   "discount": 20,
+   "stock": 55,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/1.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/2.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/3.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/4.webp"
+   ]
+  },
+  {
+   "category": "smartphones",
+   "label": "Realme C35",
+   "slug": "realme-c35",
+   "brand": "Realme",
+   "summary": "The Realme C35 is a budget-friendly smartphone with a focus on providing essential features for everyday use.",
+   "description": "The Realme C35 is a budget-friendly smartphone with a focus on providing essential features for everyday use. It offers a reliable performance and user-friendly experience.",
+   "code": "SMA-REA-REA-128",
+   "barcode": "7825844344364",
+   "priceHt": 378151,
+   "discount": 15,
+   "stock": 48,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/1.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/2.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/3.webp"
+   ]
+  },
+  {
+   "category": "smartphones",
+   "label": "Realme X",
+   "slug": "realme-x",
+   "brand": "Realme",
+   "summary": "The Realme X is a mid-range smartphone known for its sleek design and impressive display.",
+   "description": "The Realme X is a mid-range smartphone known for its sleek design and impressive display. It offers a good balance of performance and camera capabilities for users seeking a quality device.",
+   "code": "SMA-REA-REA-129",
+   "barcode": "4948452391831",
+   "priceHt": 756303,
+   "discount": null,
+   "stock": 12,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/smartphones/realme-x/1.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/realme-x/2.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/realme-x/3.webp"
+   ]
+  },
+  {
+   "category": "smartphones",
+   "label": "Realme XT",
+   "slug": "realme-xt",
+   "brand": "Realme",
+   "summary": "The Realme XT is a feature-rich smartphone with a focus on camera technology.",
+   "description": "The Realme XT is a feature-rich smartphone with a focus on camera technology. It comes equipped with advanced camera sensors, delivering high-quality photos and videos for photography enthusiasts.",
+   "code": "SMA-REA-REA-130",
+   "barcode": "6151817227632",
+   "priceHt": 882353,
+   "discount": null,
+   "stock": 80,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/1.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/2.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/3.webp"
+   ]
+  },
+  {
+   "category": "smartphones",
+   "label": "Samsung Galaxy S7",
+   "slug": "samsung-galaxy-s7",
+   "brand": "Samsung",
+   "summary": "The Samsung Galaxy S7 is a flagship smartphone known for its sleek design and advanced features.",
+   "description": "The Samsung Galaxy S7 is a flagship smartphone known for its sleek design and advanced features. It features a high-resolution display, powerful camera, and robust performance.",
+   "code": "SMA-SAM-SAM-131",
+   "barcode": "7557912146622",
+   "priceHt": 756303,
+   "discount": 20,
+   "stock": 67,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/1.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/2.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/3.webp"
+   ]
+  },
+  {
+   "category": "smartphones",
+   "label": "Samsung Galaxy S8",
+   "slug": "samsung-galaxy-s8",
+   "brand": "Samsung",
+   "summary": "The Samsung Galaxy S8 is a premium smartphone with an Infinity Display, offering a stunning visual experience.",
+   "description": "The Samsung Galaxy S8 is a premium smartphone with an Infinity Display, offering a stunning visual experience. It boasts advanced camera capabilities and cutting-edge technology.",
+   "code": "SMA-SAM-SAM-132",
+   "barcode": "5995499013336",
+   "priceHt": 1260504,
+   "discount": 20,
+   "stock": 0,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/1.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/2.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/3.webp"
+   ]
+  },
+  {
+   "category": "smartphones",
+   "label": "Samsung Galaxy S10",
+   "slug": "samsung-galaxy-s10",
+   "brand": "Samsung",
+   "summary": "The Samsung Galaxy S10 is a flagship device featuring a dynamic AMOLED display, versatile camera system, and powerful performance.",
+   "description": "The Samsung Galaxy S10 is a flagship device featuring a dynamic AMOLED display, versatile camera system, and powerful performance. It represents innovation and excellence in smartphone technology.",
+   "code": "SMA-SAM-SAM-133",
+   "barcode": "4676898229465",
+   "priceHt": 1764706,
+   "discount": null,
+   "stock": 19,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/1.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/2.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/3.webp"
+   ]
+  },
+  {
+   "category": "smartphones",
+   "label": "Vivo S1",
+   "slug": "vivo-s1",
+   "brand": "Vivo",
+   "summary": "The Vivo S1 is a stylish and mid-range smartphone offering a blend of design and performance.",
+   "description": "The Vivo S1 is a stylish and mid-range smartphone offering a blend of design and performance. It features a vibrant display, capable camera system, and reliable functionality.",
+   "code": "SMA-VIV-VIV-134",
+   "barcode": "8575699153333",
+   "priceHt": 630252,
+   "discount": null,
+   "stock": 50,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/1.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/2.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/3.webp"
+   ]
+  },
+  {
+   "category": "smartphones",
+   "label": "Vivo V9",
+   "slug": "vivo-v9",
+   "brand": "Vivo",
+   "summary": "The Vivo V9 is a smartphone known for its sleek design and emphasis on capturing high-quality selfies.",
+   "description": "The Vivo V9 is a smartphone known for its sleek design and emphasis on capturing high-quality selfies. It features a notch display, dual-camera setup, and a modern design.",
+   "code": "SMA-VIV-VIV-135",
+   "barcode": "4295398764784",
+   "priceHt": 756303,
+   "discount": 20,
+   "stock": 82,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/1.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/2.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/3.webp"
+   ]
+  },
+  {
+   "category": "smartphones",
+   "label": "Vivo X21",
+   "slug": "vivo-x21",
+   "brand": "Vivo",
+   "summary": "The Vivo X21 is a premium smartphone with a focus on cutting-edge technology.",
+   "description": "The Vivo X21 is a premium smartphone with a focus on cutting-edge technology. It features an in-display fingerprint sensor, a high-resolution display, and advanced camera capabilities.",
+   "code": "SMA-VIV-VIV-136",
+   "barcode": "9944308291810",
+   "priceHt": 1260504,
+   "discount": 15,
+   "stock": 7,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/1.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/2.webp",
+    "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/3.webp"
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "American Football",
+   "slug": "american-football",
+   "brand": null,
+   "summary": "The American Football is a classic ball used in American football games.",
+   "description": "The American Football is a classic ball used in American football games. It is designed for throwing and catching, making it an essential piece of equipment for the sport.",
+   "code": "SPO-BRD-AME-137",
+   "barcode": "0984311727547",
+   "priceHt": 50420,
+   "discount": null,
+   "stock": 53,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/1.webp"
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "Baseball Ball",
+   "slug": "baseball-ball",
+   "brand": null,
+   "summary": "The Baseball Ball is a standard baseball used in baseball games.",
+   "description": "The Baseball Ball is a standard baseball used in baseball games. It features a durable leather cover and is designed for pitching, hitting, and fielding in the game of baseball.",
+   "code": "SPO-BRD-BAS-138",
+   "barcode": "8981184448425",
+   "priceHt": 22689,
+   "discount": null,
+   "stock": 100,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/1.webp"
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "Baseball Glove",
+   "slug": "baseball-glove",
+   "brand": null,
+   "summary": "The Baseball Glove is a protective glove worn by baseball players.",
+   "description": "The Baseball Glove is a protective glove worn by baseball players. It is designed to catch and field the baseball, providing players with comfort and control during the game.",
+   "code": "SPO-BRD-BAS-139",
+   "barcode": "1607433635330",
+   "priceHt": 63025,
+   "discount": null,
+   "stock": 22,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/1.webp",
+    "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/2.webp",
+    "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/3.webp"
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "Basketball",
+   "slug": "basketball",
+   "brand": null,
+   "summary": "The Basketball is a standard ball used in basketball games.",
+   "description": "The Basketball is a standard ball used in basketball games. It is designed for dribbling, shooting, and passing in the game of basketball, suitable for both indoor and outdoor play.",
+   "code": "SPO-BRD-BAS-140",
+   "barcode": "3219724919696",
+   "priceHt": 37815,
+   "discount": null,
+   "stock": 75,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/1.webp"
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "Basketball Rim",
+   "slug": "basketball-rim",
+   "brand": null,
+   "summary": "The Basketball Rim is a sturdy hoop and net assembly mounted on a basketball backboard.",
+   "description": "The Basketball Rim is a sturdy hoop and net assembly mounted on a basketball backboard. It provides a target for shooting and scoring in the game of basketball.",
+   "code": "SPO-BRD-BAS-141",
+   "barcode": "6916173283925",
+   "priceHt": 100840,
+   "discount": null,
+   "stock": 43,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/1.webp"
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "Cricket Ball",
+   "slug": "cricket-ball",
+   "brand": null,
+   "summary": "The Cricket Ball is a hard leather ball used in the sport of cricket.",
+   "description": "The Cricket Ball is a hard leather ball used in the sport of cricket. It is bowled and batted in the game, and its hardness and seam contribute to the dynamics of cricket play.",
+   "code": "SPO-BRD-CRI-142",
+   "barcode": "0027512125380",
+   "priceHt": 32773,
+   "discount": null,
+   "stock": 30,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/1.webp"
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "Cricket Bat",
+   "slug": "cricket-bat",
+   "brand": null,
+   "summary": "The Cricket Bat is an essential piece of cricket equipment used by batsmen to hit the cricket ball.",
+   "description": "The Cricket Bat is an essential piece of cricket equipment used by batsmen to hit the cricket ball. It is made of wood and comes in various sizes and designs.",
+   "code": "SPO-BRD-CRI-143",
+   "barcode": "1225217575490",
+   "priceHt": 75630,
+   "discount": null,
+   "stock": 98,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/1.webp"
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "Cricket Helmet",
+   "slug": "cricket-helmet",
+   "brand": null,
+   "summary": "The Cricket Helmet is a protective headgear worn by cricket players, especially batsmen and wicketkeepers.",
+   "description": "The Cricket Helmet is a protective headgear worn by cricket players, especially batsmen and wicketkeepers. It provides protection against fast bowling and bouncers.",
+   "code": "SPO-BRD-CRI-144",
+   "barcode": "2192738034162",
+   "priceHt": 113445,
+   "discount": null,
+   "stock": 10,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/1.webp",
+    "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/2.webp",
+    "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/3.webp",
+    "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/4.webp"
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "Cricket Wicket",
+   "slug": "cricket-wicket",
+   "brand": null,
+   "summary": "The Cricket Wicket is a set of three stumps and two bails, forming a wicket used in the sport of cricket.",
+   "description": "The Cricket Wicket is a set of three stumps and two bails, forming a wicket used in the sport of cricket. Batsmen aim to protect the wicket while scoring runs.",
+   "code": "SPO-BRD-CRI-145",
+   "barcode": "9514466946651",
+   "priceHt": 75630,
+   "discount": 15,
+   "stock": 25,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/1.webp"
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "Feather Shuttlecock",
+   "slug": "feather-shuttlecock",
+   "brand": null,
+   "summary": "The Feather Shuttlecock is used in the sport of badminton.",
+   "description": "The Feather Shuttlecock is used in the sport of badminton. It features natural feathers and is designed for high-speed play, providing stability and accuracy during matches.",
+   "code": "SPO-BRD-FEA-146",
+   "barcode": "5360325610488",
+   "priceHt": 15126,
+   "discount": null,
+   "stock": 95,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/1.webp"
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "Football",
+   "slug": "football",
+   "brand": null,
+   "summary": "The Football, also known as a soccer ball, is the standard ball used in the sport of football (soccer).",
+   "description": "The Football, also known as a soccer ball, is the standard ball used in the sport of football (soccer). It is designed for kicking and passing in the game.",
+   "code": "SPO-BRD-FOO-147",
+   "barcode": "7605305555987",
+   "priceHt": 45378,
+   "discount": null,
+   "stock": 96,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sports-accessories/football/1.webp"
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "Golf Ball",
+   "slug": "golf-ball",
+   "brand": null,
+   "summary": "The Golf Ball is a small ball used in the sport of golf.",
+   "description": "The Golf Ball is a small ball used in the sport of golf. It features dimples on its surface, providing aerodynamic lift and distance when struck by a golf club.",
+   "code": "SPO-BRD-GOL-148",
+   "barcode": "6940117186155",
+   "priceHt": 25210,
+   "discount": 15,
+   "stock": 84,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/1.webp"
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "Iron Golf",
+   "slug": "iron-golf",
+   "brand": null,
+   "summary": "The Iron Golf is a type of golf club designed for various golf shots.",
+   "description": "The Iron Golf is a type of golf club designed for various golf shots. It features a solid metal head and is used for approach shots, chipping, and other golfing techniques.",
+   "code": "SPO-BRD-IRO-149",
+   "barcode": "4196059523236",
+   "priceHt": 126050,
+   "discount": null,
+   "stock": 90,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/1.webp"
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "Metal Baseball Bat",
+   "slug": "metal-baseball-bat",
+   "brand": null,
+   "summary": "The Metal Baseball Bat is a durable and lightweight baseball bat made from metal alloys.",
+   "description": "The Metal Baseball Bat is a durable and lightweight baseball bat made from metal alloys. It is commonly used in baseball games for hitting and batting practice.",
+   "code": "SPO-BRD-MET-150",
+   "barcode": "7296388268295",
+   "priceHt": 75630,
+   "discount": 20,
+   "stock": 16,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/1.webp"
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "Tennis Ball",
+   "slug": "tennis-ball",
+   "brand": null,
+   "summary": "The Tennis Ball is a standard ball used in the sport of tennis.",
+   "description": "The Tennis Ball is a standard ball used in the sport of tennis. It is designed for bouncing and hitting with tennis rackets during matches or practice sessions.",
+   "code": "SPO-BRD-TEN-151",
+   "barcode": "2793132647969",
+   "priceHt": 17647,
+   "discount": null,
+   "stock": 28,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/1.webp"
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "Tennis Racket",
+   "slug": "tennis-racket",
+   "brand": null,
+   "summary": "The Tennis Racket is an essential piece of equipment used in the sport of tennis.",
+   "description": "The Tennis Racket is an essential piece of equipment used in the sport of tennis. It features a frame with strings and a grip, allowing players to hit the tennis ball.",
+   "code": "SPO-BRD-TEN-152",
+   "barcode": "5611498376196",
+   "priceHt": 126050,
+   "discount": 20,
+   "stock": 6,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/1.webp"
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "Volleyball",
+   "slug": "volleyball",
+   "brand": null,
+   "summary": "The Volleyball is a standard ball used in the sport of volleyball.",
+   "description": "The Volleyball is a standard ball used in the sport of volleyball. It is designed for passing, setting, and spiking over the net during volleyball matches.",
+   "code": "SPO-BRD-VOL-153",
+   "barcode": "6348576170594",
+   "priceHt": 30252,
+   "discount": 10,
+   "stock": 0,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/1.webp"
+   ]
+  },
+  {
+   "category": "sunglasses",
+   "label": "Black Sun Glasses",
+   "slug": "black-sun-glasses",
+   "brand": "Fashion Shades",
+   "summary": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses.",
+   "description": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look.",
+   "code": "SUN-FAS-BLA-154",
+   "barcode": "1045032983803",
+   "priceHt": 75630,
+   "discount": null,
+   "stock": 60,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp",
+    "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/2.webp",
+    "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/3.webp"
+   ]
+  },
+  {
+   "category": "sunglasses",
+   "label": "Classic Sun Glasses",
+   "slug": "classic-sun-glasses",
+   "brand": "Fashion Shades",
+   "summary": "The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses.",
+   "description": "The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses. These sunglasses are versatile and suitable for various occasions.",
+   "code": "SUN-FAS-CLA-155",
+   "barcode": "5771263118885",
+   "priceHt": 63025,
+   "discount": null,
+   "stock": 1,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/1.webp",
+    "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/2.webp",
+    "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/3.webp"
+   ]
+  },
+  {
+   "category": "sunglasses",
+   "label": "Green and Black Glasses",
+   "slug": "green-and-black-glasses",
+   "brand": "Fashion Shades",
+   "summary": "The Green and Black Glasses feature a bold combination of green and black colors, adding a touch of vibrancy to your eyewear collection.",
+   "description": "The Green and Black Glasses feature a bold combination of green and black colors, adding a touch of vibrancy to your eyewear collection. They are both stylish and eye-catching.",
+   "code": "SUN-FAS-GRE-156",
+   "barcode": "0635466237296",
+   "priceHt": 88235,
+   "discount": null,
+   "stock": 24,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/1.webp",
+    "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/2.webp",
+    "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/3.webp"
+   ]
+  },
+  {
+   "category": "sunglasses",
+   "label": "Party Glasses",
+   "slug": "party-glasses",
+   "brand": "Fashion Fun",
+   "summary": "The Party Glasses are designed to add flair to your party outfit.",
+   "description": "The Party Glasses are designed to add flair to your party outfit. With unique shapes or colorful frames, they're perfect for adding a playful touch to your look during celebrations.",
+   "code": "SUN-FAS-PAR-157",
+   "barcode": "8806276971112",
+   "priceHt": 50420,
+   "discount": null,
+   "stock": 86,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/1.webp",
+    "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/2.webp",
+    "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/3.webp"
+   ]
+  },
+  {
+   "category": "sunglasses",
+   "label": "Sunglasses",
+   "slug": "sunglasses",
+   "brand": "Fashion Shades",
+   "summary": "The Sunglasses offer a classic and simple design with a focus on functionality.",
+   "description": "The Sunglasses offer a classic and simple design with a focus on functionality. These sunglasses provide essential UV protection while maintaining a timeless look.",
+   "code": "SUN-FAS-SUN-158",
+   "barcode": "8850931201716",
+   "priceHt": 57983,
+   "discount": null,
+   "stock": 27,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/1.webp",
+    "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/2.webp",
+    "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/3.webp"
+   ]
+  },
+  {
+   "category": "tablets",
+   "label": "iPad Mini 2021 Starlight",
+   "slug": "ipad-mini-2021-starlight",
+   "brand": "Apple",
+   "summary": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple.",
+   "description": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple. Featuring a stunning Retina display, powerful A-series chip, and a sleek design, it offers a premium tablet experience.",
+   "code": "TAB-APP-IPA-159",
+   "barcode": "6267995330420",
+   "priceHt": 1260504,
+   "discount": null,
+   "stock": 47,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/1.webp",
+    "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/2.webp",
+    "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/3.webp",
+    "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/4.webp"
+   ]
+  },
+  {
+   "category": "tablets",
+   "label": "Samsung Galaxy Tab S8 Plus Grey",
+   "slug": "samsung-galaxy-tab-s8-plus-grey",
+   "brand": "Samsung",
+   "summary": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung.",
+   "description": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung. With a large AMOLED display, powerful processor, and S Pen support, it's ideal for productivity and entertainment.",
+   "code": "TAB-SAM-SAM-160",
+   "barcode": "5021907981204",
+   "priceHt": 1512605,
+   "discount": 15,
+   "stock": 62,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/1.webp",
+    "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/2.webp",
+    "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/3.webp",
+    "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/4.webp"
+   ]
+  },
+  {
+   "category": "tablets",
+   "label": "Samsung Galaxy Tab White",
+   "slug": "samsung-galaxy-tab-white",
+   "brand": "Samsung",
+   "summary": "The Samsung Galaxy Tab in White is a sleek and versatile Android tablet.",
+   "description": "The Samsung Galaxy Tab in White is a sleek and versatile Android tablet. With a vibrant display, long-lasting battery, and a range of features, it offers a great user experience for various tasks.",
+   "code": "TAB-SAM-SAM-161",
+   "barcode": "3477850755498",
+   "priceHt": 882353,
+   "discount": 20,
+   "stock": 92,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/1.webp",
+    "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/2.webp",
+    "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/3.webp",
+    "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/4.webp"
+   ]
+  },
+  {
+   "category": "women-tops",
+   "label": "Blue Frock",
+   "slug": "blue-frock",
+   "brand": null,
+   "summary": "The Blue Frock is a charming and stylish dress for various occasions.",
+   "description": "The Blue Frock is a charming and stylish dress for various occasions. With a vibrant blue color and a comfortable design, it adds a touch of elegance to your wardrobe.",
+   "code": "TOP-BRD-BLU-162",
+   "barcode": "6410441827139",
+   "priceHt": 75630,
+   "discount": 10,
+   "stock": 52,
+   "sizeAttribute": "Size",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/tops/blue-frock/1.webp",
+    "https://cdn.dummyjson.com/product-images/tops/blue-frock/2.webp",
+    "https://cdn.dummyjson.com/product-images/tops/blue-frock/3.webp",
+    "https://cdn.dummyjson.com/product-images/tops/blue-frock/4.webp"
+   ]
+  },
+  {
+   "category": "women-tops",
+   "label": "Girl Summer Dress",
+   "slug": "girl-summer-dress",
+   "brand": null,
+   "summary": "The Girl Summer Dress is a cute and breezy dress designed for warm weather.",
+   "description": "The Girl Summer Dress is a cute and breezy dress designed for warm weather. With playful patterns and lightweight fabric, it's perfect for keeping cool and stylish during the summer.",
+   "code": "TOP-BRD-GIR-163",
+   "barcode": "6273976484433",
+   "priceHt": 50420,
+   "discount": 20,
+   "stock": 43,
+   "sizeAttribute": "Size",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/1.webp",
+    "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/2.webp",
+    "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/3.webp",
+    "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/4.webp"
+   ]
+  },
+  {
+   "category": "women-tops",
+   "label": "Gray Dress",
+   "slug": "gray-dress",
+   "brand": null,
+   "summary": "The Gray Dress is a versatile and chic option for various occasions.",
+   "description": "The Gray Dress is a versatile and chic option for various occasions. With a neutral gray color, it can be dressed up or down, making it a wardrobe staple for any fashion-forward individual.",
+   "code": "TOP-BRD-GRA-164",
+   "barcode": "5201099489825",
+   "priceHt": 88235,
+   "discount": 15,
+   "stock": 55,
+   "sizeAttribute": "Size",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/tops/gray-dress/1.webp",
+    "https://cdn.dummyjson.com/product-images/tops/gray-dress/2.webp",
+    "https://cdn.dummyjson.com/product-images/tops/gray-dress/3.webp",
+    "https://cdn.dummyjson.com/product-images/tops/gray-dress/4.webp"
+   ]
+  },
+  {
+   "category": "women-tops",
+   "label": "Short Frock",
+   "slug": "short-frock",
+   "brand": null,
+   "summary": "The Short Frock is a playful and trendy dress with a shorter length.",
+   "description": "The Short Frock is a playful and trendy dress with a shorter length. Ideal for casual outings or special occasions, it combines style and comfort for a fashionable look.",
+   "code": "TOP-BRD-SHO-165",
+   "barcode": "2022014761829",
+   "priceHt": 63025,
+   "discount": 15,
+   "stock": 22,
+   "sizeAttribute": "Size",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/tops/short-frock/1.webp",
+    "https://cdn.dummyjson.com/product-images/tops/short-frock/2.webp",
+    "https://cdn.dummyjson.com/product-images/tops/short-frock/3.webp",
+    "https://cdn.dummyjson.com/product-images/tops/short-frock/4.webp"
+   ]
+  },
+  {
+   "category": "women-tops",
+   "label": "Tartan Dress",
+   "slug": "tartan-dress",
+   "brand": null,
+   "summary": "The Tartan Dress features a classic tartan pattern, bringing a timeless and sophisticated touch to your wardrobe.",
+   "description": "The Tartan Dress features a classic tartan pattern, bringing a timeless and sophisticated touch to your wardrobe. Perfect for fall and winter, it adds a hint of traditional charm.",
+   "code": "TOP-BRD-TAR-166",
+   "barcode": "3383823083995",
+   "priceHt": 100840,
+   "discount": 15,
+   "stock": 73,
+   "sizeAttribute": "Size",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/tops/tartan-dress/1.webp",
+    "https://cdn.dummyjson.com/product-images/tops/tartan-dress/2.webp",
+    "https://cdn.dummyjson.com/product-images/tops/tartan-dress/3.webp",
+    "https://cdn.dummyjson.com/product-images/tops/tartan-dress/4.webp"
+   ]
+  },
+  {
+   "category": "women-bags",
+   "label": "Blue Women's Handbag",
+   "slug": "blue-women-s-handbag",
+   "brand": "Fashionista",
+   "summary": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use.",
+   "description": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality.",
+   "code": "WOM-FAS-BLU-172",
+   "barcode": "0558998280008",
+   "priceHt": 126050,
+   "discount": 20,
+   "stock": 76,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/3.webp"
+   ]
+  },
+  {
+   "category": "women-bags",
+   "label": "Heshe Women's Leather Bag",
+   "slug": "heshe-women-s-leather-bag",
+   "brand": "Heshe",
+   "summary": "The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman.",
+   "description": "The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman. With a timeless design and durable craftsmanship, it's a versatile accessory.",
+   "code": "WOM-HES-HES-173",
+   "barcode": "4616258239513",
+   "priceHt": 327731,
+   "discount": null,
+   "stock": 99,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/3.webp"
+   ]
+  },
+  {
+   "category": "women-bags",
+   "label": "Prada Women Bag",
+   "slug": "prada-women-bag",
+   "brand": "Prada",
+   "summary": "The Prada Women Bag is an iconic designer bag that exudes elegance and luxury.",
+   "description": "The Prada Women Bag is an iconic designer bag that exudes elegance and luxury. Crafted with precision and featuring the Prada logo, it's a statement piece for fashion enthusiasts.",
+   "code": "WOM-PRA-PRA-174",
+   "barcode": "9614237439330",
+   "priceHt": 1512605,
+   "discount": 15,
+   "stock": 75,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/3.webp"
+   ]
+  },
+  {
+   "category": "women-bags",
+   "label": "White Faux Leather Backpack",
+   "slug": "white-faux-leather-backpack",
+   "brand": "Urban Chic",
+   "summary": "The White Faux Leather Backpack is a trendy and practical backpack for the modern woman.",
+   "description": "The White Faux Leather Backpack is a trendy and practical backpack for the modern woman. With a sleek white design and ample storage space, it's perfect for both casual and on-the-go styles.",
+   "code": "WOM-URB-WHI-175",
+   "barcode": "8983558170212",
+   "priceHt": 100840,
+   "discount": 15,
+   "stock": 39,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/3.webp"
+   ]
+  },
+  {
+   "category": "women-bags",
+   "label": "Women Handbag Black",
+   "slug": "women-handbag-black",
+   "brand": "Elegance Collection",
+   "summary": "The Women Handbag in Black is a classic and versatile accessory that complements various outfits.",
+   "description": "The Women Handbag in Black is a classic and versatile accessory that complements various outfits. With a timeless black color and functional design, it's a must-have in every woman's wardrobe.",
+   "code": "WOM-ELE-WOM-176",
+   "barcode": "4283648448769",
+   "priceHt": 151261,
+   "discount": null,
+   "stock": 11,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/3.webp"
+   ]
+  },
+  {
+   "category": "women-dresses",
+   "label": "Black Women's Gown",
+   "slug": "black-women-s-gown",
+   "brand": null,
+   "summary": "The Black Women's Gown is an elegant and timeless evening gown.",
+   "description": "The Black Women's Gown is an elegant and timeless evening gown. With a sleek black design, it's perfect for formal events and special occasions, exuding sophistication and style.",
+   "code": "WOM-BRD-BLA-177",
+   "barcode": "0630346013554",
+   "priceHt": 327731,
+   "discount": null,
+   "stock": 25,
+   "sizeAttribute": "Size",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/3.webp",
+    "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/4.webp"
+   ]
+  },
+  {
+   "category": "women-dresses",
+   "label": "Corset Leather With Skirt",
+   "slug": "corset-leather-with-skirt",
+   "brand": null,
+   "summary": "The Corset Leather With Skirt is a bold and edgy ensemble that combines a stylish corset with a matching skirt.",
+   "description": "The Corset Leather With Skirt is a bold and edgy ensemble that combines a stylish corset with a matching skirt. Ideal for fashion-forward individuals, it makes a statement at any event.",
+   "code": "WOM-BRD-COR-178",
+   "barcode": "2931500162745",
+   "priceHt": 226891,
+   "discount": 15,
+   "stock": 30,
+   "sizeAttribute": "Size",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/3.webp",
+    "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/4.webp"
+   ]
+  },
+  {
+   "category": "women-dresses",
+   "label": "Corset With Black Skirt",
+   "slug": "corset-with-black-skirt",
+   "brand": null,
+   "summary": "The Corset With Black Skirt is a chic and versatile outfit that pairs a fashionable corset with a classic black skirt.",
+   "description": "The Corset With Black Skirt is a chic and versatile outfit that pairs a fashionable corset with a classic black skirt. It offers a trendy and coordinated look for various occasions.",
+   "code": "WOM-BRD-COR-179",
+   "barcode": "9336695899390",
+   "priceHt": 201681,
+   "discount": 15,
+   "stock": 33,
+   "sizeAttribute": "Size",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/3.webp",
+    "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/4.webp"
+   ]
+  },
+  {
+   "category": "women-dresses",
+   "label": "Dress Pea",
+   "slug": "dress-pea",
+   "brand": null,
+   "summary": "The Dress Pea is a stylish and comfortable dress with a pea pattern.",
+   "description": "The Dress Pea is a stylish and comfortable dress with a pea pattern. Perfect for casual outings, it adds a playful and fun element to your wardrobe, making it a great choice for day-to-day wear.",
+   "code": "WOM-BRD-DRE-180",
+   "barcode": "8142375980193",
+   "priceHt": 126050,
+   "discount": 20,
+   "stock": 6,
+   "sizeAttribute": "Size",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/3.webp",
+    "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/4.webp"
+   ]
+  },
+  {
+   "category": "women-dresses",
+   "label": "Marni Red & Black Suit",
+   "slug": "marni-red-and-black-suit",
+   "brand": null,
+   "summary": "The Marni Red & Black Suit is a sophisticated and fashion-forward suit ensemble.",
+   "description": "The Marni Red & Black Suit is a sophisticated and fashion-forward suit ensemble. With a combination of red and black tones, it showcases a modern design for a bold and confident look.",
+   "code": "WOM-BRD-MAR-181",
+   "barcode": "7479689140965",
+   "priceHt": 453782,
+   "discount": 20,
+   "stock": 62,
+   "sizeAttribute": "Size",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/3.webp",
+    "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/4.webp"
+   ]
+  },
+  {
+   "category": "women-jewellery",
+   "label": "Green Crystal Earring",
+   "slug": "green-crystal-earring",
+   "brand": null,
+   "summary": "The Green Crystal Earring is a dazzling accessory that features a vibrant green crystal.",
+   "description": "The Green Crystal Earring is a dazzling accessory that features a vibrant green crystal. With a classic design, it adds a touch of elegance to your ensemble, perfect for formal or special occasions.",
+   "code": "WOM-BRD-GRE-182",
+   "barcode": "1680580323411",
+   "priceHt": 75630,
+   "discount": 15,
+   "stock": 54,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/3.webp"
+   ]
+  },
+  {
+   "category": "women-jewellery",
+   "label": "Green Oval Earring",
+   "slug": "green-oval-earring",
+   "brand": null,
+   "summary": "The Green Oval Earring is a stylish and versatile accessory with a unique oval shape.",
+   "description": "The Green Oval Earring is a stylish and versatile accessory with a unique oval shape. Whether for casual or dressy occasions, its green hue and contemporary design make it a standout piece.",
+   "code": "WOM-BRD-GRE-183",
+   "barcode": "4782555577213",
+   "priceHt": 63025,
+   "discount": 15,
+   "stock": 73,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/3.webp"
+   ]
+  },
+  {
+   "category": "women-jewellery",
+   "label": "Tropical Earring",
+   "slug": "tropical-earring",
+   "brand": null,
+   "summary": "The Tropical Earring is a fun and playful accessory inspired by tropical elements.",
+   "description": "The Tropical Earring is a fun and playful accessory inspired by tropical elements. Featuring vibrant colors and a lively design, it's perfect for adding a touch of summer to your look.",
+   "code": "WOM-BRD-TRO-184",
+   "barcode": "7759380216135",
+   "priceHt": 50420,
+   "discount": null,
+   "stock": 1,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/3.webp"
+   ]
+  },
+  {
+   "category": "women-shoes",
+   "label": "Black & Brown Slipper",
+   "slug": "black-and-brown-slipper",
+   "brand": "Comfort Trends",
+   "summary": "The Black & Brown Slipper is a comfortable and stylish choice for casual wear.",
+   "description": "The Black & Brown Slipper is a comfortable and stylish choice for casual wear. Featuring a blend of black and brown colors, it adds a touch of sophistication to your relaxation.",
+   "code": "WOM-COM-BLA-185",
+   "barcode": "5732146194724",
+   "priceHt": 50420,
+   "discount": null,
+   "stock": 3,
+   "sizeAttribute": "Shoe size",
+   "sizes": [
+    "37",
+    "38",
+    "39",
+    "40"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/3.webp",
+    "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/4.webp"
+   ]
+  },
+  {
+   "category": "women-shoes",
+   "label": "Calvin Klein Heel Shoes",
+   "slug": "calvin-klein-heel-shoes",
+   "brand": "Calvin Klein",
+   "summary": "Calvin Klein Heel Shoes are elegant and sophisticated, designed for formal occasions.",
+   "description": "Calvin Klein Heel Shoes are elegant and sophisticated, designed for formal occasions. With a classic design and high-quality materials, they complement your stylish ensemble.",
+   "code": "WOM-CAL-CAL-186",
+   "barcode": "0196443645959",
+   "priceHt": 201681,
+   "discount": null,
+   "stock": 93,
+   "sizeAttribute": "Shoe size",
+   "sizes": [
+    "37",
+    "38",
+    "39",
+    "40"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/3.webp",
+    "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/4.webp"
+   ]
+  },
+  {
+   "category": "women-shoes",
+   "label": "Golden Shoes Woman",
+   "slug": "golden-shoes-woman",
+   "brand": "Fashion Diva",
+   "summary": "The Golden Shoes for Women are a glamorous choice for special occasions.",
+   "description": "The Golden Shoes for Women are a glamorous choice for special occasions. Featuring a golden hue and stylish design, they add a touch of luxury to your outfit.",
+   "code": "WOM-FAS-GOL-187",
+   "barcode": "0365072601388",
+   "priceHt": 126050,
+   "discount": 15,
+   "stock": 88,
+   "sizeAttribute": "Shoe size",
+   "sizes": [
+    "37",
+    "38",
+    "39",
+    "40"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/3.webp",
+    "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/4.webp"
+   ]
+  },
+  {
+   "category": "women-shoes",
+   "label": "Pampi Shoes",
+   "slug": "pampi-shoes",
+   "brand": "Pampi",
+   "summary": "Pampi Shoes offer a blend of comfort and style for everyday use.",
+   "description": "Pampi Shoes offer a blend of comfort and style for everyday use. With a versatile design, they are suitable for various casual occasions, providing a trendy and relaxed look.",
+   "code": "WOM-PAM-PAM-188",
+   "barcode": "9686058230535",
+   "priceHt": 75630,
+   "discount": 15,
+   "stock": 49,
+   "sizeAttribute": "Shoe size",
+   "sizes": [
+    "37",
+    "38",
+    "39",
+    "40"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/3.webp",
+    "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/4.webp"
+   ]
+  },
+  {
+   "category": "women-shoes",
+   "label": "Red Shoes",
+   "slug": "red-shoes",
+   "brand": "Fashion Express",
+   "summary": "The Red Shoes make a bold statement with their vibrant red color.",
+   "description": "The Red Shoes make a bold statement with their vibrant red color. Whether for a party or a casual outing, these shoes add a pop of color and style to your wardrobe.",
+   "code": "WOM-FAS-SHO-189",
+   "barcode": "5817762883655",
+   "priceHt": 88235,
+   "discount": 20,
+   "stock": 7,
+   "sizeAttribute": "Shoe size",
+   "sizes": [
+    "37",
+    "38",
+    "39",
+    "40"
+   ],
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/3.webp",
+    "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/4.webp"
+   ]
+  },
+  {
+   "category": "women-watches",
+   "label": "IWC Ingenieur Automatic Steel",
+   "slug": "iwc-ingenieur-automatic-steel",
+   "brand": "IWC",
+   "summary": "The IWC Ingenieur Automatic Steel watch is a durable and sophisticated timepiece.",
+   "description": "The IWC Ingenieur Automatic Steel watch is a durable and sophisticated timepiece. With a stainless steel case and automatic movement, it combines precision and style for watch enthusiasts.",
+   "code": "WOM-IWC-ING-190",
+   "barcode": "7438522857639",
+   "priceHt": 12605042,
+   "discount": null,
+   "stock": 90,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/3.webp"
+   ]
+  },
+  {
+   "category": "women-watches",
+   "label": "Rolex Cellini Moonphase",
+   "slug": "rolex-cellini-moonphase-2",
+   "brand": "Rolex",
+   "summary": "The Rolex Cellini Moonphase watch is a masterpiece of horology.",
+   "description": "The Rolex Cellini Moonphase watch is a masterpiece of horology. Featuring a moon phase complication, it showcases the craftsmanship and elegance that Rolex is renowned for.",
+   "code": "WOM-ROL-ROL-191",
+   "barcode": "4608359670564",
+   "priceHt": 40336134,
+   "discount": null,
+   "stock": 52,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-watches/rolex-cellini-moonphase/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-watches/rolex-cellini-moonphase/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-watches/rolex-cellini-moonphase/3.webp"
+   ]
+  },
+  {
+   "category": "women-watches",
+   "label": "Rolex Datejust Women",
+   "slug": "rolex-datejust-women",
+   "brand": "Rolex",
+   "summary": "The Rolex Datejust Women's watch is an iconic timepiece designed for women.",
+   "description": "The Rolex Datejust Women's watch is an iconic timepiece designed for women. With a timeless design and a date complication, it offers both elegance and functionality.",
+   "code": "WOM-ROL-ROL-192",
+   "barcode": "1265605585958",
+   "priceHt": 27731092,
+   "discount": 15,
+   "stock": 4,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/3.webp"
+   ]
+  },
+  {
+   "category": "women-watches",
+   "label": "Watch Gold for Women",
+   "slug": "watch-gold-for-women",
+   "brand": "Fashion Gold",
+   "summary": "The Gold Women's Watch is a stunning accessory that combines luxury and style.",
+   "description": "The Gold Women's Watch is a stunning accessory that combines luxury and style. Featuring a gold-plated case and a chic design, it adds a touch of glamour to any outfit.",
+   "code": "WOM-FAS-WAT-193",
+   "barcode": "8333241081413",
+   "priceHt": 2016807,
+   "discount": 20,
+   "stock": 0,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/3.webp"
+   ]
+  },
+  {
+   "category": "women-watches",
+   "label": "Women's Wrist Watch",
+   "slug": "women-s-wrist-watch",
+   "brand": "Fashion Co.",
+   "summary": "The Women's Wrist Watch is a versatile and fashionable timepiece for everyday wear.",
+   "description": "The Women's Wrist Watch is a versatile and fashionable timepiece for everyday wear. With a comfortable strap and a simple yet elegant design, it complements various styles.",
+   "code": "WOM-FAS-WOM-194",
+   "barcode": "2093537854573",
+   "priceHt": 327731,
+   "discount": 15,
+   "stock": 12,
+   "sizeAttribute": null,
+   "sizes": null,
+   "images": [
+    "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/1.webp",
+    "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/2.webp",
+    "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/3.webp"
+   ]
+  }
+ ]
+}
