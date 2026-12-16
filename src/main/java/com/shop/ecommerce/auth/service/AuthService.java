@@ -5,11 +5,13 @@ import com.shop.ecommerce.auth.dto.RefreshRequest;
 import com.shop.ecommerce.auth.dto.RegisterRequest;
 import com.shop.ecommerce.auth.dto.TokenResponse;
 import com.shop.ecommerce.common.exception.ConflictException;
+import com.shop.ecommerce.common.exception.ForbiddenException;
 import com.shop.ecommerce.common.exception.UnauthorizedException;
 import com.shop.ecommerce.customer.session.service.SessionService;
 import com.shop.ecommerce.customer.user.dto.UserResponse;
 import com.shop.ecommerce.customer.user.entity.User;
 import com.shop.ecommerce.customer.user.repository.UserRepository;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -25,18 +27,25 @@ public class AuthService {
     private final JwtService jwtService;
     private final SessionService sessionService;
     private final String fakeHash;
+    // false on the public demo server: nobody can create an account there
+    private final boolean registrationOpen;
 
     public AuthService(UserRepository userRepository, PasswordEncoder passwordEncoder,
-                       JwtService jwtService, SessionService sessionService) {
+                       JwtService jwtService, SessionService sessionService,
+                       @Value("${app.registration-open:false}") boolean registrationOpen) {
         this.userRepository = userRepository;
         this.passwordEncoder = passwordEncoder;
         this.jwtService = jwtService;
         this.sessionService = sessionService;
         this.fakeHash = passwordEncoder.encode("nobody has this password");
+        this.registrationOpen = registrationOpen;
     }
 
     @Transactional
     public UserResponse register(RegisterRequest request) {
+        if (!registrationOpen) {
+            throw new ForbiddenException("Registration is closed");
+        }
         String email = request.email().toLowerCase(Locale.ROOT);
         if (userRepository.existsByEmail(email)) {
             throw new ConflictException("Email already exists");
