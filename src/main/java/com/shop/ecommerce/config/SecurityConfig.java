@@ -45,6 +45,8 @@ public class SecurityConfig {
                         .requestMatchers("/api/admin/users/**").hasRole("SUPERADMIN")
                         .requestMatchers("/api/admin/**").hasAnyRole("ADMIN", "SUPERADMIN")
                         // the rest: any logged-in user, but a VIEWER only reads (no cart, no order, no review)
+                        // all visitors share the demo account: its sessions are the IPs of other people
+                        .requestMatchers("/api/me/sessions/**").access(loggedInButNotViewer())
                         .requestMatchers(HttpMethod.GET, "/**").authenticated()
                         .anyRequest().access(loggedInButNotViewer()))
                 .oauth2ResourceServer(oauth2 -> oauth2.jwt(Customizer.withDefaults()));
